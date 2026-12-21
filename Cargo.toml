@@ -1,0 +1,12 @@
+[package]
+name = "choros"
+version = "0.1.0"
+edition = "2024"
+description = "Experimental Rust port of Choros's offline country and currency catalogs"
+readme = "README.md"
+repository = "https://github.com/tabularium-orbis/choros-rs"
+license = "MIT AND LGPL-2.1-or-later"
+
+[lib]
+name = "choros"
+path = "src/lib.rs"

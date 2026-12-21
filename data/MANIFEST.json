@@ -1,0 +1,19 @@
+{
+  "source": "iso-codes",
+  "release": "4.20.1",
+  "commit": "0fa2d0bfa4a5e7e35c10dc26a892f359f42f22a4",
+  "license": "LGPL-2.1-or-later",
+  "copyright": "Copyright (C) 2016 Dr. Tobias Quathamer.",
+  "files": {
+    "iso_3166-1.json": {
+      "url": "https://salsa.debian.org/iso-codes-team/iso-codes/-/raw/0fa2d0bfa4a5e7e35c10dc26a892f359f42f22a4/data/iso_3166-1.json",
+      "sha256": "f01b812b57fba9f31ff621bf33e7c7570a01964dbeb5be2167e94decf538c89f",
+      "size": 43284
+    },
+    "iso_4217.json": {
+      "url": "https://salsa.debian.org/iso-codes-team/iso-codes/-/raw/0fa2d0bfa4a5e7e35c10dc26a892f359f42f22a4/data/iso_4217.json",
+      "sha256": "a84a5b83c38591e87569b2e0ba184ed867386e00f2b5a93349a0cd1ded6b6ccf",
+      "size": 16319
+    }
+  }
+}
