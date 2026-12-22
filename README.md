@@ -1,4 +1,10 @@
-# Choros
+<p align="center">
+  <a href="https://github.com/tabularium-orbis">
+    <img src="https://raw.githubusercontent.com/tabularium-orbis/.github/main/brand/tabularium-orbis.svg" width="80" alt="Tabularium Orbis">
+  </a>
+</p>
+
+<h1 align="center">Choros for Rust</h1>
 
 An experimental Rust implementation using Choros's pinned ISO snapshots. This
 first slice provides offline country and currency lookups with no runtime
