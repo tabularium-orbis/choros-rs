@@ -60,3 +60,45 @@ fn catalogs_are_sorted_and_versioned() {
     assert!(currencies().is_sorted_by_key(|c| c.code));
     assert!(DATA_VERSION.starts_with("v1."));
 }
+
+#[test]
+fn country_details() {
+    let brazil = by_alpha2("BR").unwrap();
+    assert_eq!(brazil.capital, Some("Brasília"));
+    assert_eq!(
+        (brazil.region_name, brazil.subregion_name),
+        ("Americas", "South America")
+    );
+    assert_eq!(brazil.currencies, ["BRL"]);
+    assert_eq!(brazil.languages, ["pt"]);
+    assert_eq!(brazil.calling_codes, ["55"]);
+    assert_eq!(brazil.tld, Some(".br"));
+    assert!(brazil.independent && !brazil.user_assigned);
+    assert!(by_alpha2("XK").unwrap().user_assigned);
+    assert_eq!(by_alpha2("AQ").unwrap().capital, None);
+}
+
+#[test]
+fn currency_details() {
+    let real = by_currency_code("BRL").unwrap();
+    assert_eq!((real.symbol, real.minor_units), (Some("R$"), 2));
+    assert_eq!(real.countries, ["BR"]);
+    assert_eq!(by_currency_code("JPY").unwrap().minor_units, 0);
+    assert_eq!(by_currency_code("XAU").unwrap().symbol, None);
+}
+
+#[test]
+fn countries_and_currencies_refer_to_each_other() {
+    for country in countries() {
+        for code in country.currencies {
+            let currency = by_currency_code(code).unwrap();
+            assert!(currency.countries.contains(&country.alpha2), "{code}");
+        }
+    }
+    for currency in currencies() {
+        for code in currency.countries {
+            let country = by_alpha2(code).unwrap();
+            assert!(country.currencies.contains(&currency.code), "{code}");
+        }
+    }
+}
