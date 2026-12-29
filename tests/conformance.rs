@@ -1,7 +1,8 @@
 //! Runs every test case of the data export, which record the results of the Go library.
 
 use choros::{
-    Coordinates, Date, Subdivision, country, currency, holidays, names, subdivision, timezone,
+    Coordinates, Date, Subdivision, country, currency, holidays, names, search, subdivision,
+    timezone,
 };
 use serde_json::{Value, json};
 
@@ -165,6 +166,27 @@ fn call(function: &str, args: &[Value]) -> (Value, Option<&'static str>) {
             None,
         ),
         "names.native_country" => (json!(names::native_country(str_arg(args, 0))), None),
+        "search.countries" => (
+            search::countries(str_arg(args, 0))
+                .into_iter()
+                .map(|c| c.alpha2)
+                .collect(),
+            None,
+        ),
+        "search.currencies" => (
+            search::currencies(str_arg(args, 0))
+                .into_iter()
+                .map(|c| c.code)
+                .collect(),
+            None,
+        ),
+        "search.timezones" => (
+            search::timezones(str_arg(args, 0))
+                .into_iter()
+                .map(|z| z.id)
+                .collect(),
+            None,
+        ),
         _ => panic!("no test for {function} with {args:?}"),
     }
 }

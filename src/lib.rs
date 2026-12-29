@@ -13,8 +13,11 @@ mod generated_holidays;
 mod generated_timezones;
 #[rustfmt::skip]
 mod generated_names;
+#[rustfmt::skip]
+mod generated_search;
 pub mod holidays;
 pub mod names;
+pub mod search;
 pub mod subdivision;
 pub mod timezone;
 
