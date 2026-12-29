@@ -1,7 +1,9 @@
 //! Countries from ISO 3166-1, plus Kosovo.
 //!
-//! Lookups ignore surrounding space and ASCII letter case.
+//! Lookups ignore surrounding space and letter case. Name lookups also ignore Latin
+//! diacritics.
 
+use crate::fold::fold;
 use crate::generated::COUNTRIES;
 
 /// Country data from ISO 3166-1, plus Kosovo under its user-assigned code `XK`.
@@ -82,4 +84,27 @@ pub fn by_numeric(code: &str) -> Option<&'static Country> {
     COUNTRIES
         .iter()
         .find(|country| !code.is_empty() && country.numeric == code)
+}
+
+/// Finds a country by its name, official name or an alias, ignoring case and Latin
+/// diacritics.
+///
+/// ```
+/// use choros::country;
+///
+/// assert_eq!(country::by_name("cote d'ivoire").unwrap().alpha2, "CI");
+/// assert_eq!(country::by_name("Czech Republic").unwrap().alpha2, "CZ");
+/// ```
+pub fn by_name(name: &str) -> Option<&'static Country> {
+    let key = fold(name);
+    if key.is_empty() {
+        return None;
+    }
+    COUNTRIES.iter().find(|country| {
+        [country.name]
+            .into_iter()
+            .chain(country.official_name)
+            .chain(country.aliases.iter().copied())
+            .any(|name| fold(name) == key)
+    })
 }

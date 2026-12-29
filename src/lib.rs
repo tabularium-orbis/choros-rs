@@ -4,6 +4,7 @@
 
 pub mod country;
 pub mod currency;
+mod fold;
 #[rustfmt::skip]
 mod generated;
 pub mod subdivision;
