@@ -5,6 +5,8 @@ All notable changes to this crate are documented in this file. Versions follow
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-29
+
 ### Added
 - The `country` and `currency` modules, with ISO 3166-1 and ISO 4217 lookups by code.
 - `country::by_name` and `currency::by_name`, ignoring case and Latin diacritics. A country matches its name, official name and aliases.
