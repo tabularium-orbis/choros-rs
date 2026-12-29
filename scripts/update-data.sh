@@ -7,7 +7,7 @@
 # data/choros-data.sha256 is the pin: the archive name and its SHA-256.
 set -euo pipefail
 
-files=(manifest.json countries.json currencies.json subdivisions.json holidays.json conformance.json)
+files=(manifest.json countries.json currencies.json subdivisions.json holidays.json timezones.json conformance.json)
 releases=https://github.com/tabularium-orbis/choros/releases/download
 
 cd "$(dirname "$0")/.."

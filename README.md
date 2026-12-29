@@ -10,8 +10,8 @@
 <h1 align="center">Choros for Rust</h1>
 
 An experimental Rust implementation using a pinned Choros data export. It
-provides offline country, currency, subdivision and holiday lookups with no runtime
-dependencies.
+provides offline country, currency, subdivision, holiday and timezone lookups
+with no runtime dependencies.
 
 ## Installation
 
@@ -67,6 +67,11 @@ The `holidays` module provides offline national and regional holiday calendars a
 `holiday_on`, `next_holiday`, `between`, `is_business_day`, `add_business_days`, and
 `business_days_between`) using a zero-dependency civil `Date`. A year without data
 returns `Err(NoCoverage)` rather than an empty result.
+
+The `timezone` module provides 312 canonical IANA zones (`zone1970.tab`), 237 legacy
+aliases (`backward`), and 141 CLDR Windows timezone mappings (`by_id`, `canonical`,
+`resolve`, `is_alias`, `aliases`, `by_country`, `countries_for`, `from_windows`,
+`to_windows`, `nearest`, and `is_valid`).
 
 ## Data generation
 
