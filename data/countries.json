@@ -24,11 +24,11 @@
    "ca"
   ],
   "capital": "Andorra la Vella",
+  "independent": true,
   "coordinates": {
    "latitude": 42.5,
    "longitude": 1.5167
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "AE",
@@ -57,11 +57,11 @@
    "ar"
   ],
   "capital": "Abu Dhabi",
+  "independent": true,
   "coordinates": {
    "latitude": 25.3,
    "longitude": 55.3
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "AF",
@@ -89,11 +89,11 @@
    "ps"
   ],
   "capital": "Kabul",
+  "independent": true,
   "coordinates": {
    "latitude": 34.5167,
    "longitude": 69.2
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "AG",
@@ -119,11 +119,11 @@
    "en"
   ],
   "capital": "Saint John's",
+  "independent": true,
   "coordinates": {
    "latitude": 17.05,
    "longitude": -61.8
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "AI",
@@ -147,11 +147,11 @@
    "en"
   ],
   "capital": "The Valley",
+  "independent": false,
   "coordinates": {
    "latitude": 18.2,
    "longitude": -63.0667
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "AL",
@@ -178,11 +178,11 @@
    "sq"
   ],
   "capital": "Tirana",
+  "independent": true,
   "coordinates": {
    "latitude": 41.3333,
    "longitude": 19.8333
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "AM",
@@ -209,11 +209,11 @@
    "hy"
   ],
   "capital": "Yerevan",
+  "independent": true,
   "coordinates": {
    "latitude": 40.1833,
    "longitude": 44.5
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "AO",
@@ -240,11 +240,11 @@
    "pt"
   ],
   "capital": "Luanda",
+  "independent": true,
   "coordinates": {
    "latitude": -8.8,
    "longitude": 13.2333
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "AQ",
@@ -259,11 +259,11 @@
   "calling_codes": [
    "672"
   ],
+  "independent": false,
   "coordinates": {
    "latitude": -66.2833,
    "longitude": 110.5167
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "AR",
@@ -290,11 +290,11 @@
    "es"
   ],
   "capital": "Buenos Aires",
+  "independent": true,
   "coordinates": {
    "latitude": -34.6,
    "longitude": -58.45
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "AS",
@@ -320,11 +320,11 @@
    "sm"
   ],
   "capital": "Pago Pago",
+  "independent": false,
   "coordinates": {
    "latitude": -14.2667,
    "longitude": -170.7
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "AT",
@@ -351,11 +351,11 @@
    "de"
   ],
   "capital": "Vienna",
+  "independent": true,
   "coordinates": {
    "latitude": 48.2167,
    "longitude": 16.3333
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "AU",
@@ -381,11 +381,11 @@
    "en"
   ],
   "capital": "Canberra",
+  "independent": true,
   "coordinates": {
-   "latitude": -31.55,
-   "longitude": 159.0833
-  },
-  "independent": true
+   "latitude": -33.8667,
+   "longitude": 151.2167
+  }
  },
  {
   "alpha2": "AW",
@@ -411,11 +411,11 @@
    "pap"
   ],
   "capital": "Oranjestad",
+  "independent": false,
   "coordinates": {
    "latitude": 12.5,
    "longitude": -69.9667
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "AX",
@@ -441,11 +441,11 @@
    "sv"
   ],
   "capital": "Mariehamn",
+  "independent": false,
   "coordinates": {
    "latitude": 60.1,
    "longitude": 19.95
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "AZ",
@@ -472,11 +472,11 @@
    "az"
   ],
   "capital": "Baku",
+  "independent": true,
   "coordinates": {
    "latitude": 40.3833,
    "longitude": 49.85
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "BA",
@@ -505,11 +505,11 @@
    "sr"
   ],
   "capital": "Sarajevo",
+  "independent": true,
   "coordinates": {
    "latitude": 43.8667,
    "longitude": 18.4167
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "BB",
@@ -535,11 +535,11 @@
    "en"
   ],
   "capital": "Bridgetown",
+  "independent": true,
   "coordinates": {
    "latitude": 13.1,
    "longitude": -59.6167
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "BD",
@@ -566,11 +566,11 @@
    "bn"
   ],
   "capital": "Dhaka",
+  "independent": true,
   "coordinates": {
    "latitude": 23.7167,
    "longitude": 90.4167
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "BE",
@@ -599,11 +599,11 @@
    "nl"
   ],
   "capital": "Brussels",
+  "independent": true,
   "coordinates": {
    "latitude": 50.8333,
    "longitude": 4.3333
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "BF",
@@ -629,11 +629,11 @@
    "fr"
   ],
   "capital": "Ouagadougou",
+  "independent": true,
   "coordinates": {
    "latitude": 12.3667,
    "longitude": -1.5167
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "BG",
@@ -660,11 +660,11 @@
    "bg"
   ],
   "capital": "Sofia",
+  "independent": true,
   "coordinates": {
    "latitude": 42.6833,
    "longitude": 23.3167
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "BH",
@@ -691,11 +691,11 @@
    "ar"
   ],
   "capital": "Manama",
+  "independent": true,
   "coordinates": {
    "latitude": 26.3833,
    "longitude": 50.5833
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "BI",
@@ -724,11 +724,11 @@
    "rn"
   ],
   "capital": "Gitega",
+  "independent": true,
   "coordinates": {
    "latitude": -3.3833,
    "longitude": 29.3667
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "BJ",
@@ -755,11 +755,11 @@
    "fr"
   ],
   "capital": "Porto-Novo",
+  "independent": true,
   "coordinates": {
    "latitude": 6.4833,
    "longitude": 2.6167
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "BL",
@@ -781,11 +781,11 @@
    "fr"
   ],
   "capital": "Gustavia",
+  "independent": false,
   "coordinates": {
    "latitude": 17.8833,
    "longitude": -62.85
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "BM",
@@ -810,11 +810,11 @@
    "en"
   ],
   "capital": "Hamilton",
+  "independent": false,
   "coordinates": {
    "latitude": 32.2833,
    "longitude": -64.7667
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "BN",
@@ -843,11 +843,11 @@
    "ms"
   ],
   "capital": "Bandar Seri Begawan",
+  "independent": true,
   "coordinates": {
    "latitude": 4.9333,
    "longitude": 114.9167
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "BO",
@@ -880,11 +880,11 @@
    "qu"
   ],
   "capital": "Sucre",
+  "independent": true,
   "coordinates": {
    "latitude": -16.5,
    "longitude": -68.15
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "BQ",
@@ -910,11 +910,11 @@
    "nl"
   ],
   "capital": "Kralendijk",
+  "independent": false,
   "coordinates": {
    "latitude": 12.1508,
    "longitude": -68.2767
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "BR",
@@ -944,11 +944,11 @@
    "pt"
   ],
   "capital": "Brasília",
+  "independent": true,
   "coordinates": {
-   "latitude": -3.85,
-   "longitude": -32.4167
-  },
-  "independent": true
+   "latitude": -23.5333,
+   "longitude": -46.6167
+  }
  },
  {
   "alpha2": "BS",
@@ -975,11 +975,11 @@
    "en"
   ],
   "capital": "Nassau",
+  "independent": true,
   "coordinates": {
    "latitude": 25.0833,
    "longitude": -77.35
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "BT",
@@ -1006,11 +1006,11 @@
    "dz"
   ],
   "capital": "Thimphu",
+  "independent": true,
   "coordinates": {
    "latitude": 27.4667,
    "longitude": 89.65
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "BV",
@@ -1025,10 +1025,6 @@
   "currencies": [
    "NOK"
   ],
-  "coordinates": {
-   "latitude": 0,
-   "longitude": 0
-  },
   "independent": false
  },
  {
@@ -1057,11 +1053,11 @@
    "tn"
   ],
   "capital": "Gaborone",
+  "independent": true,
   "coordinates": {
    "latitude": -24.65,
    "longitude": 25.9167
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "BY",
@@ -1089,11 +1085,11 @@
    "ru"
   ],
   "capital": "Minsk",
+  "independent": true,
   "coordinates": {
    "latitude": 53.9,
    "longitude": 27.5667
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "BZ",
@@ -1119,11 +1115,11 @@
    "en"
   ],
   "capital": "Belmopan",
+  "independent": true,
   "coordinates": {
    "latitude": 17.5,
    "longitude": -88.2
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "CA",
@@ -1150,11 +1146,11 @@
    "fr"
   ],
   "capital": "Ottawa",
+  "independent": true,
   "coordinates": {
-   "latitude": 47.5667,
-   "longitude": -52.7167
-  },
-  "independent": true
+   "latitude": 43.65,
+   "longitude": -79.3833
+  }
  },
  {
   "alpha2": "CC",
@@ -1176,11 +1172,11 @@
    "en"
   ],
   "capital": "West Island",
+  "independent": false,
   "coordinates": {
    "latitude": -12.1667,
    "longitude": 96.9167
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "CD",
@@ -1210,11 +1206,11 @@
    "fr"
   ],
   "capital": "Kinshasa",
+  "independent": true,
   "coordinates": {
    "latitude": -4.3,
    "longitude": 15.3
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "CF",
@@ -1241,11 +1237,11 @@
    "sg"
   ],
   "capital": "Bangui",
+  "independent": true,
   "coordinates": {
    "latitude": 4.3667,
    "longitude": 18.5833
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "CG",
@@ -1275,11 +1271,11 @@
    "fr"
   ],
   "capital": "Brazzaville",
+  "independent": true,
   "coordinates": {
    "latitude": -4.2667,
    "longitude": 15.2833
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "CH",
@@ -1309,11 +1305,11 @@
    "it"
   ],
   "capital": "Bern",
+  "independent": true,
   "coordinates": {
    "latitude": 47.3833,
    "longitude": 8.5333
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "CI",
@@ -1343,11 +1339,11 @@
    "fr"
   ],
   "capital": "Yamoussoukro",
+  "independent": true,
   "coordinates": {
    "latitude": 5.3167,
    "longitude": -4.0333
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "CK",
@@ -1372,11 +1368,11 @@
    "en"
   ],
   "capital": "Avarua",
+  "independent": false,
   "coordinates": {
    "latitude": -21.2333,
    "longitude": -159.7667
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "CL",
@@ -1403,11 +1399,11 @@
    "es"
   ],
   "capital": "Santiago",
+  "independent": true,
   "coordinates": {
    "latitude": -33.45,
    "longitude": -70.6667
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "CM",
@@ -1435,11 +1431,11 @@
    "fr"
   ],
   "capital": "Yaoundé",
+  "independent": true,
   "coordinates": {
    "latitude": 4.05,
    "longitude": 9.7
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "CN",
@@ -1469,11 +1465,11 @@
    "zh"
   ],
   "capital": "Beijing",
+  "independent": true,
   "coordinates": {
    "latitude": 31.2333,
    "longitude": 121.4667
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "CO",
@@ -1500,11 +1496,11 @@
    "es"
   ],
   "capital": "Bogotá",
+  "independent": true,
   "coordinates": {
    "latitude": 4.6,
    "longitude": -74.0833
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "CR",
@@ -1531,11 +1527,11 @@
    "es"
   ],
   "capital": "San José",
+  "independent": true,
   "coordinates": {
    "latitude": 9.9333,
    "longitude": -84.0833
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "CU",
@@ -1562,11 +1558,11 @@
    "es"
   ],
   "capital": "Havana",
+  "independent": true,
   "coordinates": {
    "latitude": 23.1333,
    "longitude": -82.3667
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "CV",
@@ -1596,11 +1592,11 @@
    "pt"
   ],
   "capital": "Praia",
+  "independent": true,
   "coordinates": {
    "latitude": 14.9167,
    "longitude": -23.5167
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "CW",
@@ -1629,11 +1625,11 @@
    "pap"
   ],
   "capital": "Willemstad",
+  "independent": false,
   "coordinates": {
    "latitude": 12.1833,
    "longitude": -69
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "CX",
@@ -1655,11 +1651,11 @@
    "en"
   ],
   "capital": "Flying Fish Cove",
+  "independent": false,
   "coordinates": {
    "latitude": -10.4167,
    "longitude": 105.7167
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "CY",
@@ -1687,11 +1683,11 @@
    "tr"
   ],
   "capital": "Nicosia",
+  "independent": true,
   "coordinates": {
    "latitude": 35.1667,
    "longitude": 33.3667
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "CZ",
@@ -1721,11 +1717,11 @@
    "cs"
   ],
   "capital": "Prague",
+  "independent": true,
   "coordinates": {
    "latitude": 50.0833,
    "longitude": 14.4333
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "DE",
@@ -1752,11 +1748,11 @@
    "de"
   ],
   "capital": "Berlin",
+  "independent": true,
   "coordinates": {
    "latitude": 52.5,
    "longitude": 13.3667
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "DJ",
@@ -1784,11 +1780,11 @@
    "fr"
   ],
   "capital": "Djibouti",
+  "independent": true,
   "coordinates": {
    "latitude": 11.6,
    "longitude": 43.15
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "DK",
@@ -1815,11 +1811,11 @@
    "da"
   ],
   "capital": "Copenhagen",
+  "independent": true,
   "coordinates": {
    "latitude": 55.6667,
    "longitude": 12.5833
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "DM",
@@ -1846,11 +1842,11 @@
    "en"
   ],
   "capital": "Roseau",
+  "independent": true,
   "coordinates": {
    "latitude": 15.3,
    "longitude": -61.4
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "DO",
@@ -1876,11 +1872,11 @@
    "es"
   ],
   "capital": "Santo Domingo",
+  "independent": true,
   "coordinates": {
    "latitude": 18.4667,
    "longitude": -69.9
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "DZ",
@@ -1908,11 +1904,11 @@
    "fr"
   ],
   "capital": "Algiers",
+  "independent": true,
   "coordinates": {
    "latitude": 36.7833,
    "longitude": 3.05
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "EC",
@@ -1940,11 +1936,11 @@
    "qu"
   ],
   "capital": "Quito",
+  "independent": true,
   "coordinates": {
    "latitude": -2.1667,
    "longitude": -79.8333
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "EE",
@@ -1971,11 +1967,11 @@
    "et"
   ],
   "capital": "Tallinn",
+  "independent": true,
   "coordinates": {
    "latitude": 59.4167,
    "longitude": 24.75
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "EG",
@@ -2002,11 +1998,11 @@
    "ar"
   ],
   "capital": "Cairo",
+  "independent": true,
   "coordinates": {
    "latitude": 30.05,
    "longitude": 31.25
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "EH",
@@ -2029,11 +2025,11 @@
    "ar"
   ],
   "capital": "El Aaiún",
+  "independent": false,
   "coordinates": {
    "latitude": 27.15,
    "longitude": -13.2
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "ER",
@@ -2062,11 +2058,11 @@
    "ti"
   ],
   "capital": "Asmara",
+  "independent": true,
   "coordinates": {
    "latitude": 15.3333,
    "longitude": 38.8833
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "ES",
@@ -2093,11 +2089,11 @@
    "es"
   ],
   "capital": "Madrid",
+  "independent": true,
   "coordinates": {
    "latitude": 40.4,
    "longitude": -3.6833
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "ET",
@@ -2124,11 +2120,11 @@
    "am"
   ],
   "capital": "Addis Ababa",
+  "independent": true,
   "coordinates": {
    "latitude": 9.0333,
    "longitude": 38.7
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "FI",
@@ -2156,11 +2152,11 @@
    "sv"
   ],
   "capital": "Helsinki",
+  "independent": true,
   "coordinates": {
    "latitude": 60.1667,
    "longitude": 24.9667
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "FJ",
@@ -2189,11 +2185,11 @@
    "hif"
   ],
   "capital": "Suva",
+  "independent": true,
   "coordinates": {
    "latitude": -18.1333,
    "longitude": 178.4167
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "FK",
@@ -2219,11 +2215,11 @@
    "en"
   ],
   "capital": "Stanley",
+  "independent": false,
   "coordinates": {
    "latitude": -51.7,
    "longitude": -57.85
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "FM",
@@ -2251,11 +2247,11 @@
    "en"
   ],
   "capital": "Palikir",
+  "independent": true,
   "coordinates": {
-   "latitude": 5.3167,
-   "longitude": 162.9833
-  },
-  "independent": true
+   "latitude": 6.9667,
+   "longitude": 158.2167
+  }
  },
  {
   "alpha2": "FO",
@@ -2280,11 +2276,11 @@
    "fo"
   ],
   "capital": "Tórshavn",
+  "independent": false,
   "coordinates": {
    "latitude": 62.0167,
    "longitude": -6.7667
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "FR",
@@ -2311,11 +2307,11 @@
    "fr"
   ],
   "capital": "Paris",
+  "independent": true,
   "coordinates": {
    "latitude": 48.8667,
    "longitude": 2.3333
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "GA",
@@ -2342,11 +2338,11 @@
    "fr"
   ],
   "capital": "Libreville",
+  "independent": true,
   "coordinates": {
    "latitude": 0.3833,
    "longitude": 9.45
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "GB",
@@ -2377,11 +2373,11 @@
    "en"
   ],
   "capital": "London",
+  "independent": true,
   "coordinates": {
    "latitude": 51.5083,
    "longitude": -0.1253
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "GD",
@@ -2407,11 +2403,11 @@
    "en"
   ],
   "capital": "St. George's",
+  "independent": true,
   "coordinates": {
    "latitude": 12.05,
    "longitude": -61.75
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "GE",
@@ -2437,11 +2433,11 @@
    "ka"
   ],
   "capital": "Tbilisi",
+  "independent": true,
   "coordinates": {
    "latitude": 41.7167,
    "longitude": 44.8167
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "GF",
@@ -2464,11 +2460,11 @@
    "fr"
   ],
   "capital": "Cayenne",
+  "independent": false,
   "coordinates": {
    "latitude": 4.9333,
    "longitude": -52.3333
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "GG",
@@ -2491,11 +2487,11 @@
    "en"
   ],
   "capital": "St. Peter Port",
+  "independent": false,
   "coordinates": {
    "latitude": 49.4547,
    "longitude": -2.5361
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "GH",
@@ -2522,11 +2518,11 @@
    "en"
   ],
   "capital": "Accra",
+  "independent": true,
   "coordinates": {
    "latitude": 5.55,
    "longitude": -0.2167
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "GI",
@@ -2551,11 +2547,11 @@
    "en"
   ],
   "capital": "Gibraltar",
+  "independent": false,
   "coordinates": {
    "latitude": 36.1333,
    "longitude": -5.35
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "GL",
@@ -2578,11 +2574,11 @@
    "kl"
   ],
   "capital": "Nuuk",
+  "independent": false,
   "coordinates": {
    "latitude": 64.1833,
    "longitude": -51.7333
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "GM",
@@ -2609,11 +2605,11 @@
    "en"
   ],
   "capital": "Banjul",
+  "independent": true,
   "coordinates": {
    "latitude": 13.4667,
    "longitude": -16.65
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "GN",
@@ -2640,11 +2636,11 @@
    "fr"
   ],
   "capital": "Conakry",
+  "independent": true,
   "coordinates": {
    "latitude": 9.5167,
    "longitude": -13.7167
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "GP",
@@ -2667,11 +2663,11 @@
    "fr"
   ],
   "capital": "Basse-Terre",
+  "independent": false,
   "coordinates": {
    "latitude": 16.2333,
    "longitude": -61.5333
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "GQ",
@@ -2700,11 +2696,11 @@
    "pt"
   ],
   "capital": "Malabo",
+  "independent": true,
   "coordinates": {
    "latitude": 3.75,
    "longitude": 8.7833
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "GR",
@@ -2731,11 +2727,11 @@
    "el"
   ],
   "capital": "Athens",
+  "independent": true,
   "coordinates": {
    "latitude": 37.9667,
    "longitude": 23.7167
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "GS",
@@ -2757,11 +2753,11 @@
    "en"
   ],
   "capital": "King Edward Point",
+  "independent": false,
   "coordinates": {
    "latitude": -54.2667,
    "longitude": -36.5333
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "GT",
@@ -2788,11 +2784,11 @@
    "es"
   ],
   "capital": "Guatemala City",
+  "independent": true,
   "coordinates": {
    "latitude": 14.6333,
    "longitude": -90.5167
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "GU",
@@ -2818,11 +2814,11 @@
    "en"
   ],
   "capital": "Hagåtña",
+  "independent": false,
   "coordinates": {
    "latitude": 13.4667,
    "longitude": 144.75
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "GW",
@@ -2849,11 +2845,11 @@
    "pt"
   ],
   "capital": "Bissau",
+  "independent": true,
   "coordinates": {
    "latitude": 11.85,
    "longitude": -15.5833
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "GY",
@@ -2880,11 +2876,11 @@
    "en"
   ],
   "capital": "Georgetown",
+  "independent": true,
   "coordinates": {
    "latitude": 6.8,
    "longitude": -58.1667
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "HK",
@@ -2912,11 +2908,11 @@
    "zh"
   ],
   "capital": "Hong Kong",
+  "independent": false,
   "coordinates": {
    "latitude": 22.2833,
    "longitude": 114.15
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "HM",
@@ -2931,10 +2927,6 @@
   "currencies": [
    "AUD"
   ],
-  "coordinates": {
-   "latitude": 0,
-   "longitude": 0
-  },
   "independent": false
  },
  {
@@ -2962,11 +2954,11 @@
    "es"
   ],
   "capital": "Tegucigalpa",
+  "independent": true,
   "coordinates": {
    "latitude": 14.1,
    "longitude": -87.2167
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "HR",
@@ -2993,11 +2985,11 @@
    "hr"
   ],
   "capital": "Zagreb",
+  "independent": true,
   "coordinates": {
    "latitude": 45.8,
    "longitude": 15.9667
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "HT",
@@ -3026,11 +3018,11 @@
    "ht"
   ],
   "capital": "Port-au-Prince",
+  "independent": true,
   "coordinates": {
    "latitude": 18.5333,
    "longitude": -72.3333
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "HU",
@@ -3057,11 +3049,11 @@
    "hu"
   ],
   "capital": "Budapest",
+  "independent": true,
   "coordinates": {
    "latitude": 47.5,
    "longitude": 19.0833
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "ID",
@@ -3088,11 +3080,11 @@
    "id"
   ],
   "capital": "Jakarta",
+  "independent": true,
   "coordinates": {
    "latitude": -6.1667,
    "longitude": 106.8
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "IE",
@@ -3119,11 +3111,11 @@
    "ga"
   ],
   "capital": "Dublin",
+  "independent": true,
   "coordinates": {
    "latitude": 53.3333,
    "longitude": -6.25
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "IL",
@@ -3151,11 +3143,11 @@
    "he"
   ],
   "capital": "Jerusalem",
+  "independent": true,
   "coordinates": {
    "latitude": 31.7806,
    "longitude": 35.2239
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "IM",
@@ -3180,11 +3172,11 @@
    "gv"
   ],
   "capital": "Douglas",
+  "independent": false,
   "coordinates": {
    "latitude": 54.15,
    "longitude": -4.4667
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "IN",
@@ -3212,11 +3204,11 @@
    "hi"
   ],
   "capital": "New Delhi",
+  "independent": true,
   "coordinates": {
    "latitude": 22.5333,
    "longitude": 88.3667
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "IO",
@@ -3238,11 +3230,11 @@
    "en"
   ],
   "capital": "Diego Garcia",
+  "independent": false,
   "coordinates": {
    "latitude": -7.3333,
    "longitude": 72.4167
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "IQ",
@@ -3269,11 +3261,11 @@
    "ar"
   ],
   "capital": "Baghdad",
+  "independent": true,
   "coordinates": {
    "latitude": 33.35,
    "longitude": 44.4167
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "IR",
@@ -3304,11 +3296,11 @@
    "fa"
   ],
   "capital": "Tehran",
+  "independent": true,
   "coordinates": {
    "latitude": 35.6667,
    "longitude": 51.4333
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "IS",
@@ -3335,11 +3327,11 @@
    "is"
   ],
   "capital": "Reykjavik",
+  "independent": true,
   "coordinates": {
    "latitude": 64.15,
    "longitude": -21.85
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "IT",
@@ -3366,11 +3358,11 @@
    "it"
   ],
   "capital": "Rome",
+  "independent": true,
   "coordinates": {
    "latitude": 41.9,
    "longitude": 12.4833
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "JE",
@@ -3394,11 +3386,11 @@
    "en"
   ],
   "capital": "Saint Helier",
+  "independent": false,
   "coordinates": {
    "latitude": 49.1836,
    "longitude": -2.1067
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "JM",
@@ -3424,11 +3416,11 @@
    "en"
   ],
   "capital": "Kingston",
+  "independent": true,
   "coordinates": {
    "latitude": 17.9681,
    "longitude": -76.7933
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "JO",
@@ -3455,11 +3447,11 @@
    "ar"
   ],
   "capital": "Amman",
+  "independent": true,
   "coordinates": {
    "latitude": 31.95,
    "longitude": 35.9333
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "JP",
@@ -3485,11 +3477,11 @@
    "ja"
   ],
   "capital": "Tokyo",
+  "independent": true,
   "coordinates": {
    "latitude": 35.6544,
    "longitude": 139.7447
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "KE",
@@ -3517,11 +3509,11 @@
    "sw"
   ],
   "capital": "Nairobi",
+  "independent": true,
   "coordinates": {
    "latitude": -1.2833,
    "longitude": 36.8167
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "KG",
@@ -3549,11 +3541,11 @@
    "ru"
   ],
   "capital": "Bishkek",
+  "independent": true,
   "coordinates": {
    "latitude": 42.9,
    "longitude": 74.6
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "KH",
@@ -3580,11 +3572,11 @@
    "km"
   ],
   "capital": "Phnom Penh",
+  "independent": true,
   "coordinates": {
    "latitude": 11.55,
    "longitude": 104.9167
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "KI",
@@ -3610,11 +3602,11 @@
    "gil"
   ],
   "capital": "South Tarawa",
+  "independent": true,
   "coordinates": {
    "latitude": 1.4167,
    "longitude": 173
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "KM",
@@ -3644,11 +3636,11 @@
    "zdj"
   ],
   "capital": "Moroni",
+  "independent": true,
   "coordinates": {
    "latitude": -11.6833,
    "longitude": 43.2667
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "KN",
@@ -3674,11 +3666,11 @@
    "en"
   ],
   "capital": "Basseterre",
+  "independent": true,
   "coordinates": {
    "latitude": 17.3,
    "longitude": -62.7167
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "KP",
@@ -3709,11 +3701,11 @@
    "ko"
   ],
   "capital": "Pyongyang",
+  "independent": true,
   "coordinates": {
    "latitude": 39.0167,
    "longitude": 125.75
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "KR",
@@ -3743,11 +3735,11 @@
    "ko"
   ],
   "capital": "Seoul",
+  "independent": true,
   "coordinates": {
    "latitude": 37.55,
    "longitude": 126.9667
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "KW",
@@ -3774,11 +3766,11 @@
    "ar"
   ],
   "capital": "Kuwait City",
+  "independent": true,
   "coordinates": {
    "latitude": 29.3333,
    "longitude": 47.9833
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "KY",
@@ -3803,11 +3795,11 @@
    "en"
   ],
   "capital": "George Town",
+  "independent": false,
   "coordinates": {
    "latitude": 19.3,
    "longitude": -81.3833
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "KZ",
@@ -3835,11 +3827,11 @@
    "ru"
   ],
   "capital": "Astana",
+  "independent": true,
   "coordinates": {
    "latitude": 43.25,
    "longitude": 76.95
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "LA",
@@ -3869,11 +3861,11 @@
    "lo"
   ],
   "capital": "Vientiane",
+  "independent": true,
   "coordinates": {
    "latitude": 17.9667,
    "longitude": 102.6
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "LB",
@@ -3900,11 +3892,11 @@
    "ar"
   ],
   "capital": "Beirut",
+  "independent": true,
   "coordinates": {
    "latitude": 33.8833,
    "longitude": 35.5
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "LC",
@@ -3930,11 +3922,11 @@
    "en"
   ],
   "capital": "Castries",
+  "independent": true,
   "coordinates": {
    "latitude": 14.0167,
    "longitude": -61
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "LI",
@@ -3962,11 +3954,11 @@
    "gsw"
   ],
   "capital": "Vaduz",
+  "independent": true,
   "coordinates": {
    "latitude": 47.15,
    "longitude": 9.5167
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "LK",
@@ -3994,11 +3986,11 @@
    "ta"
   ],
   "capital": "Sri Jayawardenepura Kotte",
+  "independent": true,
   "coordinates": {
    "latitude": 6.9333,
    "longitude": 79.85
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "LR",
@@ -4025,11 +4017,11 @@
    "en"
   ],
   "capital": "Monrovia",
+  "independent": true,
   "coordinates": {
    "latitude": 6.3,
    "longitude": -10.7833
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "LS",
@@ -4058,11 +4050,11 @@
    "st"
   ],
   "capital": "Maseru",
+  "independent": true,
   "coordinates": {
    "latitude": -29.4667,
    "longitude": 27.5
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "LT",
@@ -4089,11 +4081,11 @@
    "lt"
   ],
   "capital": "Vilnius",
+  "independent": true,
   "coordinates": {
    "latitude": 54.6833,
    "longitude": 25.3167
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "LU",
@@ -4122,11 +4114,11 @@
    "lb"
   ],
   "capital": "Luxembourg",
+  "independent": true,
   "coordinates": {
    "latitude": 49.6,
    "longitude": 6.15
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "LV",
@@ -4153,11 +4145,11 @@
    "lv"
   ],
   "capital": "Riga",
+  "independent": true,
   "coordinates": {
    "latitude": 56.95,
    "longitude": 24.1
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "LY",
@@ -4184,11 +4176,11 @@
    "ar"
   ],
   "capital": "Tripoli",
+  "independent": true,
   "coordinates": {
    "latitude": 32.9,
    "longitude": 13.1833
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "MA",
@@ -4217,11 +4209,11 @@
    "tzm"
   ],
   "capital": "Rabat",
+  "independent": true,
   "coordinates": {
    "latitude": 33.65,
    "longitude": -7.5833
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "MC",
@@ -4247,11 +4239,11 @@
    "fr"
   ],
   "capital": "Monaco",
+  "independent": true,
   "coordinates": {
    "latitude": 43.7,
    "longitude": 7.3833
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "MD",
@@ -4282,11 +4274,11 @@
    "ro"
   ],
   "capital": "Chișinău",
+  "independent": true,
   "coordinates": {
    "latitude": 47,
    "longitude": 28.8333
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "ME",
@@ -4313,11 +4305,11 @@
    "sr"
   ],
   "capital": "Podgorica",
+  "independent": true,
   "coordinates": {
    "latitude": 42.4333,
    "longitude": 19.2667
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "MF",
@@ -4339,11 +4331,11 @@
    "fr"
   ],
   "capital": "Marigot",
+  "independent": false,
   "coordinates": {
    "latitude": 18.0667,
    "longitude": -63.0833
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "MG",
@@ -4372,11 +4364,11 @@
    "mg"
   ],
   "capital": "Antananarivo",
+  "independent": true,
   "coordinates": {
    "latitude": -18.9167,
    "longitude": 47.5167
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "MH",
@@ -4402,11 +4394,11 @@
    "mh"
   ],
   "capital": "Majuro",
+  "independent": true,
   "coordinates": {
-   "latitude": 9.0833,
-   "longitude": 167.3333
-  },
-  "independent": true
+   "latitude": 7.15,
+   "longitude": 171.2
+  }
  },
  {
   "alpha2": "MK",
@@ -4436,11 +4428,11 @@
    "mk"
   ],
   "capital": "Skopje",
+  "independent": true,
   "coordinates": {
    "latitude": 41.9833,
    "longitude": 21.4333
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "ML",
@@ -4467,11 +4459,11 @@
    "fr"
   ],
   "capital": "Bamako",
+  "independent": true,
   "coordinates": {
    "latitude": 12.65,
    "longitude": -8
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "MM",
@@ -4501,11 +4493,11 @@
    "my"
   ],
   "capital": "Naypyidaw",
+  "independent": true,
   "coordinates": {
    "latitude": 16.7833,
    "longitude": 96.1667
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "MN",
@@ -4531,11 +4523,11 @@
    "mn"
   ],
   "capital": "Ulaanbaatar",
+  "independent": true,
   "coordinates": {
    "latitude": 47.9167,
    "longitude": 106.8833
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "MO",
@@ -4566,11 +4558,11 @@
    "zh"
   ],
   "capital": "Macau",
+  "independent": false,
   "coordinates": {
    "latitude": 22.1972,
    "longitude": 113.5417
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "MP",
@@ -4593,11 +4585,11 @@
    "en"
   ],
   "capital": "Saipan",
+  "independent": false,
   "coordinates": {
    "latitude": 15.2,
    "longitude": 145.75
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "MQ",
@@ -4620,11 +4612,11 @@
    "fr"
   ],
   "capital": "Fort-de-France",
+  "independent": false,
   "coordinates": {
    "latitude": 14.6,
    "longitude": -61.0833
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "MR",
@@ -4651,11 +4643,11 @@
    "ar"
   ],
   "capital": "Nouakchott",
+  "independent": true,
   "coordinates": {
    "latitude": 18.1,
    "longitude": -15.95
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "MS",
@@ -4679,11 +4671,11 @@
    "en"
   ],
   "capital": "Plymouth",
+  "independent": false,
   "coordinates": {
    "latitude": 16.7167,
    "longitude": -62.2167
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "MT",
@@ -4711,11 +4703,11 @@
    "mt"
   ],
   "capital": "Valletta",
+  "independent": true,
   "coordinates": {
    "latitude": 35.9,
    "longitude": 14.5167
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "MU",
@@ -4743,11 +4735,11 @@
    "fr"
   ],
   "capital": "Port Louis",
+  "independent": true,
   "coordinates": {
    "latitude": -20.1667,
    "longitude": 57.5
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "MV",
@@ -4774,11 +4766,11 @@
    "dv"
   ],
   "capital": "Malé",
+  "independent": true,
   "coordinates": {
    "latitude": 4.1667,
    "longitude": 73.5
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "MW",
@@ -4806,11 +4798,11 @@
    "ny"
   ],
   "capital": "Lilongwe",
+  "independent": true,
   "coordinates": {
    "latitude": -15.7833,
    "longitude": 35
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "MX",
@@ -4837,11 +4829,11 @@
    "es"
   ],
   "capital": "Mexico City",
+  "independent": true,
   "coordinates": {
    "latitude": 19.4,
    "longitude": -99.15
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "MY",
@@ -4867,11 +4859,11 @@
    "ms"
   ],
   "capital": "Kuala Lumpur",
+  "independent": true,
   "coordinates": {
-   "latitude": 1.55,
-   "longitude": 110.3333
-  },
-  "independent": true
+   "latitude": 3.1667,
+   "longitude": 101.7
+  }
  },
  {
   "alpha2": "MZ",
@@ -4898,11 +4890,11 @@
    "pt"
   ],
   "capital": "Maputo",
+  "independent": true,
   "coordinates": {
    "latitude": -25.9667,
    "longitude": 32.5833
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "NA",
@@ -4930,11 +4922,11 @@
    "en"
   ],
   "capital": "Windhoek",
+  "independent": true,
   "coordinates": {
    "latitude": -22.5667,
    "longitude": 17.1
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "NC",
@@ -4958,11 +4950,11 @@
    "fr"
   ],
   "capital": "Nouméa",
+  "independent": false,
   "coordinates": {
    "latitude": -22.2667,
    "longitude": 166.45
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "NE",
@@ -4989,11 +4981,11 @@
    "fr"
   ],
   "capital": "Niamey",
+  "independent": true,
   "coordinates": {
    "latitude": 13.5167,
    "longitude": 2.1167
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "NF",
@@ -5015,11 +5007,11 @@
    "en"
   ],
   "capital": "Kingston",
+  "independent": false,
   "coordinates": {
    "latitude": -29.05,
    "longitude": 167.9667
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "NG",
@@ -5047,11 +5039,11 @@
    "yo"
   ],
   "capital": "Abuja",
+  "independent": true,
   "coordinates": {
    "latitude": 6.45,
    "longitude": 3.4
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "NI",
@@ -5078,11 +5070,11 @@
    "es"
   ],
   "capital": "Managua",
+  "independent": true,
   "coordinates": {
    "latitude": 12.15,
    "longitude": -86.2833
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "NL",
@@ -5112,11 +5104,11 @@
    "nl"
   ],
   "capital": "Amsterdam",
+  "independent": true,
   "coordinates": {
    "latitude": 52.3667,
    "longitude": 4.9
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "NO",
@@ -5145,11 +5137,11 @@
    "no"
   ],
   "capital": "Oslo",
+  "independent": true,
   "coordinates": {
    "latitude": 59.9167,
    "longitude": 10.75
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "NP",
@@ -5176,11 +5168,11 @@
    "ne"
   ],
   "capital": "Kathmandu",
+  "independent": true,
   "coordinates": {
    "latitude": 27.7167,
    "longitude": 85.3167
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "NR",
@@ -5206,11 +5198,11 @@
    "na"
   ],
   "capital": "Yaren",
+  "independent": true,
   "coordinates": {
    "latitude": -0.5167,
    "longitude": 166.9167
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "NU",
@@ -5235,11 +5227,11 @@
    "niu"
   ],
   "capital": "Alofi",
+  "independent": false,
   "coordinates": {
    "latitude": -19.0167,
    "longitude": -169.9167
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "NZ",
@@ -5266,11 +5258,11 @@
    "mi"
   ],
   "capital": "Wellington",
+  "independent": true,
   "coordinates": {
    "latitude": -36.8667,
    "longitude": 174.7667
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "OM",
@@ -5297,11 +5289,11 @@
    "ar"
   ],
   "capital": "Muscat",
+  "independent": true,
   "coordinates": {
    "latitude": 23.6,
    "longitude": 58.5833
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "PA",
@@ -5329,11 +5321,11 @@
    "es"
   ],
   "capital": "Panama City",
+  "independent": true,
   "coordinates": {
    "latitude": 8.9667,
    "longitude": -79.5333
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "PE",
@@ -5361,11 +5353,11 @@
    "qu"
   ],
   "capital": "Lima",
+  "independent": true,
   "coordinates": {
    "latitude": -12.05,
    "longitude": -77.05
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "PF",
@@ -5390,11 +5382,11 @@
    "ty"
   ],
   "capital": "Papeetē",
+  "independent": false,
   "coordinates": {
    "latitude": -17.5333,
    "longitude": -149.5667
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "PG",
@@ -5423,11 +5415,11 @@
    "tpi"
   ],
   "capital": "Port Moresby",
+  "independent": true,
   "coordinates": {
    "latitude": -9.5,
    "longitude": 147.1667
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "PH",
@@ -5455,11 +5447,11 @@
    "fil"
   ],
   "capital": "Manila",
+  "independent": true,
   "coordinates": {
    "latitude": 14.5867,
    "longitude": 120.9678
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "PK",
@@ -5487,11 +5479,11 @@
    "ur"
   ],
   "capital": "Islamabad",
+  "independent": true,
   "coordinates": {
    "latitude": 24.8667,
    "longitude": 67.05
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "PL",
@@ -5518,11 +5510,11 @@
    "pl"
   ],
   "capital": "Warsaw",
+  "independent": true,
   "coordinates": {
    "latitude": 52.25,
    "longitude": 21
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "PM",
@@ -5545,11 +5537,11 @@
    "fr"
   ],
   "capital": "Saint-Pierre",
+  "independent": false,
   "coordinates": {
    "latitude": 47.05,
    "longitude": -56.3333
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "PN",
@@ -5571,11 +5563,11 @@
    "en"
   ],
   "capital": "Adamstown",
+  "independent": false,
   "coordinates": {
    "latitude": -25.0667,
    "longitude": -130.0833
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "PR",
@@ -5601,11 +5593,11 @@
    "es"
   ],
   "capital": "San Juan",
+  "independent": false,
   "coordinates": {
    "latitude": 18.4683,
    "longitude": -66.1061
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "PS",
@@ -5636,11 +5628,11 @@
    "ar"
   ],
   "capital": "Ramallah",
+  "independent": true,
   "coordinates": {
    "latitude": 31.5,
    "longitude": 34.4667
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "PT",
@@ -5667,11 +5659,11 @@
    "pt"
   ],
   "capital": "Lisbon",
+  "independent": true,
   "coordinates": {
    "latitude": 38.7167,
    "longitude": -9.1333
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "PW",
@@ -5697,11 +5689,11 @@
    "pau"
   ],
   "capital": "Ngerulmud",
+  "independent": true,
   "coordinates": {
    "latitude": 7.3333,
    "longitude": 134.4833
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "PY",
@@ -5729,11 +5721,11 @@
    "gn"
   ],
   "capital": "Asunción",
+  "independent": true,
   "coordinates": {
    "latitude": -25.2667,
    "longitude": -57.6667
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "QA",
@@ -5760,11 +5752,11 @@
    "ar"
   ],
   "capital": "Doha",
+  "independent": true,
   "coordinates": {
    "latitude": 25.2833,
    "longitude": 51.5333
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "RE",
@@ -5790,11 +5782,11 @@
    "fr"
   ],
   "capital": "Saint-Denis",
+  "independent": false,
   "coordinates": {
    "latitude": -20.8667,
    "longitude": 55.4667
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "RO",
@@ -5820,11 +5812,11 @@
    "ro"
   ],
   "capital": "Bucharest",
+  "independent": true,
   "coordinates": {
    "latitude": 44.4333,
    "longitude": 26.1
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "RS",
@@ -5851,11 +5843,11 @@
    "sr"
   ],
   "capital": "Belgrade",
+  "independent": true,
   "coordinates": {
    "latitude": 44.8333,
    "longitude": 20.5
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "RU",
@@ -5884,11 +5876,11 @@
    "ru"
   ],
   "capital": "Moscow",
+  "independent": true,
   "coordinates": {
-   "latitude": 54.7167,
-   "longitude": 20.5
-  },
-  "independent": true
+   "latitude": 55.7558,
+   "longitude": 37.6178
+  }
  },
  {
   "alpha2": "RW",
@@ -5917,11 +5909,11 @@
    "rw"
   ],
   "capital": "Kigali",
+  "independent": true,
   "coordinates": {
    "latitude": -1.95,
    "longitude": 30.0667
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "SA",
@@ -5948,11 +5940,11 @@
    "ar"
   ],
   "capital": "Riyadh",
+  "independent": true,
   "coordinates": {
    "latitude": 24.6333,
    "longitude": 46.7167
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "SB",
@@ -5977,11 +5969,11 @@
    "en"
   ],
   "capital": "Honiara",
+  "independent": true,
   "coordinates": {
    "latitude": -9.5333,
    "longitude": 160.2
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "SC",
@@ -6009,11 +6001,11 @@
    "fr"
   ],
   "capital": "Victoria",
+  "independent": true,
   "coordinates": {
    "latitude": -4.6667,
    "longitude": 55.4667
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "SD",
@@ -6041,11 +6033,11 @@
    "en"
   ],
   "capital": "Khartoum",
+  "independent": true,
   "coordinates": {
    "latitude": 15.6,
    "longitude": 32.5333
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "SE",
@@ -6072,11 +6064,11 @@
    "sv"
   ],
   "capital": "Stockholm",
+  "independent": true,
   "coordinates": {
    "latitude": 59.3333,
    "longitude": 18.05
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "SG",
@@ -6106,11 +6098,11 @@
    "zh"
   ],
   "capital": "Singapore",
+  "independent": true,
   "coordinates": {
    "latitude": 1.2833,
    "longitude": 103.85
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "SH",
@@ -6133,11 +6125,11 @@
    "en"
   ],
   "capital": "Jamestown",
+  "independent": false,
   "coordinates": {
    "latitude": -15.9167,
    "longitude": -5.7
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "SI",
@@ -6164,11 +6156,11 @@
    "sl"
   ],
   "capital": "Ljubljana",
+  "independent": true,
   "coordinates": {
    "latitude": 46.05,
    "longitude": 14.5167
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "SJ",
@@ -6190,11 +6182,11 @@
    "nb"
   ],
   "capital": "Longyearbyen",
+  "independent": false,
   "coordinates": {
    "latitude": 78,
    "longitude": 16
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "SK",
@@ -6221,11 +6213,11 @@
    "sk"
   ],
   "capital": "Bratislava",
+  "independent": true,
   "coordinates": {
    "latitude": 48.15,
    "longitude": 17.1167
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "SL",
@@ -6252,11 +6244,11 @@
    "en"
   ],
   "capital": "Freetown",
+  "independent": true,
   "coordinates": {
    "latitude": 8.5,
    "longitude": -13.25
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "SM",
@@ -6283,11 +6275,11 @@
    "it"
   ],
   "capital": "City of San Marino",
+  "independent": true,
   "coordinates": {
    "latitude": 43.9167,
    "longitude": 12.4667
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "SN",
@@ -6315,11 +6307,11 @@
    "wo"
   ],
   "capital": "Dakar",
+  "independent": true,
   "coordinates": {
    "latitude": 14.6667,
    "longitude": -17.4333
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "SO",
@@ -6347,11 +6339,11 @@
    "so"
   ],
   "capital": "Mogadishu",
+  "independent": true,
   "coordinates": {
    "latitude": 2.0667,
    "longitude": 45.3667
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "SR",
@@ -6378,11 +6370,11 @@
    "nl"
   ],
   "capital": "Paramaribo",
+  "independent": true,
   "coordinates": {
    "latitude": 5.8333,
    "longitude": -55.1667
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "SS",
@@ -6408,11 +6400,11 @@
    "en"
   ],
   "capital": "Juba",
+  "independent": true,
   "coordinates": {
    "latitude": 4.85,
    "longitude": 31.6167
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "ST",
@@ -6439,11 +6431,11 @@
    "pt"
   ],
   "capital": "São Tomé",
+  "independent": true,
   "coordinates": {
    "latitude": 0.3333,
    "longitude": 6.7333
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "SV",
@@ -6470,11 +6462,11 @@
    "es"
   ],
   "capital": "San Salvador",
+  "independent": true,
   "coordinates": {
    "latitude": 13.7,
    "longitude": -89.2
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "SX",
@@ -6499,11 +6491,11 @@
    "nl"
   ],
   "capital": "Philipsburg",
+  "independent": false,
   "coordinates": {
    "latitude": 18.0514,
    "longitude": -63.0472
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "SY",
@@ -6533,11 +6525,11 @@
    "ar"
   ],
   "capital": "Damascus",
+  "independent": true,
   "coordinates": {
    "latitude": 33.5,
    "longitude": 36.3
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "SZ",
@@ -6568,11 +6560,11 @@
    "ss"
   ],
   "capital": "Lobamba",
+  "independent": true,
   "coordinates": {
    "latitude": -26.3,
    "longitude": 31.1
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "TC",
@@ -6596,11 +6588,11 @@
    "en"
   ],
   "capital": "Cockburn Town",
+  "independent": false,
   "coordinates": {
    "latitude": 21.4667,
    "longitude": -71.1333
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "TD",
@@ -6628,11 +6620,11 @@
    "fr"
   ],
   "capital": "N'Djamena",
+  "independent": true,
   "coordinates": {
    "latitude": 12.1167,
    "longitude": 15.05
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "TF",
@@ -6651,11 +6643,11 @@
    "fr"
   ],
   "capital": "Port-aux-Français",
+  "independent": false,
   "coordinates": {
    "latitude": -49.3528,
    "longitude": 70.2175
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "TG",
@@ -6682,11 +6674,11 @@
    "fr"
   ],
   "capital": "Lomé",
+  "independent": true,
   "coordinates": {
    "latitude": 6.1333,
    "longitude": 1.2167
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "TH",
@@ -6713,11 +6705,11 @@
    "th"
   ],
   "capital": "Bangkok",
+  "independent": true,
   "coordinates": {
    "latitude": 13.75,
    "longitude": 100.5167
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "TJ",
@@ -6744,11 +6736,11 @@
    "tg"
   ],
   "capital": "Dushanbe",
+  "independent": true,
   "coordinates": {
    "latitude": 38.5833,
    "longitude": 68.8
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "TK",
@@ -6772,11 +6764,11 @@
    "tkl"
   ],
   "capital": "Fakaofo",
+  "independent": false,
   "coordinates": {
    "latitude": -9.3667,
    "longitude": -171.2333
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "TL",
@@ -6806,11 +6798,11 @@
    "tet"
   ],
   "capital": "Dili",
+  "independent": true,
   "coordinates": {
    "latitude": -8.55,
    "longitude": 125.5833
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "TM",
@@ -6836,11 +6828,11 @@
    "tk"
   ],
   "capital": "Ashgabat",
+  "independent": true,
   "coordinates": {
    "latitude": 37.95,
    "longitude": 58.3833
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "TN",
@@ -6868,11 +6860,11 @@
    "fr"
   ],
   "capital": "Tunis",
+  "independent": true,
   "coordinates": {
    "latitude": 36.8,
    "longitude": 10.1833
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "TO",
@@ -6900,11 +6892,11 @@
    "to"
   ],
   "capital": "Nuku'alofa",
+  "independent": true,
   "coordinates": {
    "latitude": -21.1333,
    "longitude": -175.2
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "TR",
@@ -6935,11 +6927,11 @@
    "tr"
   ],
   "capital": "Ankara",
+  "independent": true,
   "coordinates": {
    "latitude": 41.0167,
    "longitude": 28.9667
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "TT",
@@ -6966,11 +6958,11 @@
    "en"
   ],
   "capital": "Port of Spain",
+  "independent": true,
   "coordinates": {
    "latitude": 10.65,
    "longitude": -61.5167
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "TV",
@@ -6995,11 +6987,11 @@
    "tvl"
   ],
   "capital": "Funafuti",
+  "independent": true,
   "coordinates": {
    "latitude": -8.5167,
    "longitude": 179.2167
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "TW",
@@ -7032,11 +7024,11 @@
    "zh"
   ],
   "capital": "Taipei",
+  "independent": true,
   "coordinates": {
    "latitude": 25.05,
    "longitude": 121.5
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "TZ",
@@ -7068,11 +7060,11 @@
    "sw"
   ],
   "capital": "Dodoma",
+  "independent": true,
   "coordinates": {
    "latitude": -6.8,
    "longitude": 39.2833
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "UA",
@@ -7099,11 +7091,11 @@
    "uk"
   ],
   "capital": "Kyiv",
+  "independent": true,
   "coordinates": {
    "latitude": 50.4333,
    "longitude": 30.5167
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "UG",
@@ -7131,11 +7123,11 @@
    "sw"
   ],
   "capital": "Kampala",
+  "independent": true,
   "coordinates": {
    "latitude": 0.3167,
    "longitude": 32.4167
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "UM",
@@ -7153,11 +7145,11 @@
   "languages": [
    "en"
   ],
+  "independent": false,
   "coordinates": {
    "latitude": 28.2167,
    "longitude": -177.3667
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "US",
@@ -7188,11 +7180,11 @@
    "en"
   ],
   "capital": "Washington, D.C.",
+  "independent": true,
   "coordinates": {
    "latitude": 40.7142,
    "longitude": -74.0064
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "UY",
@@ -7219,11 +7211,11 @@
    "es"
   ],
   "capital": "Montevideo",
+  "independent": true,
   "coordinates": {
    "latitude": -34.9092,
    "longitude": -56.2125
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "UZ",
@@ -7250,11 +7242,11 @@
    "uz"
   ],
   "capital": "Tashkent",
+  "independent": true,
   "coordinates": {
-   "latitude": 39.6667,
-   "longitude": 66.8
-  },
-  "independent": true
+   "latitude": 41.3333,
+   "longitude": 69.3
+  }
  },
  {
   "alpha2": "VA",
@@ -7281,11 +7273,11 @@
    "it"
   ],
   "capital": "Vatican City",
+  "independent": true,
   "coordinates": {
    "latitude": 41.9022,
    "longitude": 12.4531
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "VC",
@@ -7311,11 +7303,11 @@
    "en"
   ],
   "capital": "Kingstown",
+  "independent": true,
   "coordinates": {
    "latitude": 13.15,
    "longitude": -61.2333
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "VE",
@@ -7346,11 +7338,11 @@
    "es"
   ],
   "capital": "Caracas",
+  "independent": true,
   "coordinates": {
    "latitude": 10.5,
    "longitude": -66.9333
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "VG",
@@ -7376,11 +7368,11 @@
    "en"
   ],
   "capital": "Road Town",
+  "independent": false,
   "coordinates": {
    "latitude": 18.45,
    "longitude": -64.6167
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "VI",
@@ -7406,11 +7398,11 @@
    "en"
   ],
   "capital": "Charlotte Amalie",
+  "independent": false,
   "coordinates": {
    "latitude": 18.35,
    "longitude": -64.9333
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "VN",
@@ -7441,11 +7433,11 @@
    "vi"
   ],
   "capital": "Hanoi",
+  "independent": true,
   "coordinates": {
    "latitude": 10.75,
    "longitude": 106.6667
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "VU",
@@ -7473,11 +7465,11 @@
    "fr"
   ],
   "capital": "Port Vila",
+  "independent": true,
   "coordinates": {
    "latitude": -17.6667,
    "longitude": 168.4167
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "WF",
@@ -7500,11 +7492,11 @@
    "fr"
   ],
   "capital": "Mata-Utu",
+  "independent": false,
   "coordinates": {
    "latitude": -13.3,
    "longitude": -176.1667
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "WS",
@@ -7532,11 +7524,11 @@
    "sm"
   ],
   "capital": "Apia",
+  "independent": true,
   "coordinates": {
    "latitude": -13.8333,
    "longitude": -171.7333
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "XK",
@@ -7565,12 +7557,12 @@
    "sr"
   ],
   "capital": "Pristina",
+  "independent": true,
+  "user_assigned": true,
   "coordinates": {
    "latitude": 42.6629,
    "longitude": 21.1655
-  },
-  "independent": true,
-  "user_assigned": true
+  }
  },
  {
   "alpha2": "YE",
@@ -7597,11 +7589,11 @@
    "ar"
   ],
   "capital": "Sana'a",
+  "independent": true,
   "coordinates": {
    "latitude": 12.75,
    "longitude": 45.2
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "YT",
@@ -7624,11 +7616,11 @@
    "fr"
   ],
   "capital": "Mamoudzou",
+  "independent": false,
   "coordinates": {
    "latitude": -12.7833,
    "longitude": 45.2333
-  },
-  "independent": false
+  }
  },
  {
   "alpha2": "ZA",
@@ -7655,11 +7647,11 @@
    "en"
   ],
   "capital": "Pretoria",
+  "independent": true,
   "coordinates": {
    "latitude": -26.25,
    "longitude": 28
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "ZM",
@@ -7686,11 +7678,11 @@
    "en"
   ],
   "capital": "Lusaka",
+  "independent": true,
   "coordinates": {
    "latitude": -15.4167,
    "longitude": 28.2833
-  },
-  "independent": true
+  }
  },
  {
   "alpha2": "ZW",
@@ -7720,10 +7712,10 @@
    "sn"
   ],
   "capital": "Harare",
+  "independent": true,
   "coordinates": {
    "latitude": -17.8333,
    "longitude": 31.05
-  },
-  "independent": true
+  }
  }
 ]
