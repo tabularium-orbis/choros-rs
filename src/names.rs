@@ -3,9 +3,10 @@
 //! Locale tags use BCP 47 fallback, and country names also expose CLDR short forms.
 
 use crate::generated_names::{
-    ALIASES, COUNTRIES, CURRENCIES, LOCALES, NATIVE_COUNTRIES, PARENTS, REGIONS, SYMBOLS,
-    TIMEZONE_CITIES,
+    ALIASES, COUNTRIES, CURRENCIES, GROUPS, LANGUAGES, LOCALES, NATIVE_COUNTRIES, NATIVE_LANGUAGES,
+    PARENTS, REGIONS, SCRIPTS, SYMBOLS, TIMEZONE_CITIES,
 };
+use crate::locale;
 use crate::timezone;
 
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
@@ -146,6 +147,10 @@ pub fn country_short(code: &str, locale: &str) -> Option<&'static str> {
 pub fn region(code: &str, locale: &str) -> Option<&'static str> {
     lookup(REGIONS, code.trim(), locale).map(|e| e.name)
 }
+/// Returns a localized display name for a geopolitical or economic group code.
+pub fn group(code: &str, locale: &str) -> Option<&'static str> {
+    lookup(GROUPS, &normalize_code(code), locale).map(|e| e.name)
+}
 /// Returns a localized ISO 4217 currency name.
 pub fn currency(code: &str, locale: &str) -> Option<&'static str> {
     lookup(CURRENCIES, &normalize_code(code), locale).map(|e| e.name)
@@ -153,6 +158,33 @@ pub fn currency(code: &str, locale: &str) -> Option<&'static str> {
 /// Returns a localized currency symbol when CLDR defines one.
 pub fn currency_symbol(code: &str, locale: &str) -> Option<&'static str> {
     lookup(SYMBOLS, &normalize_code(code), locale).map(|e| e.name)
+}
+/// Returns a localized CLDR display name for an ISO 639 language code (resolving aliases).
+pub fn language(code: &str, locale: &str) -> Option<&'static str> {
+    if let Some(e) = lookup(LANGUAGES, code, locale) {
+        return Some(e.name);
+    }
+    let lang = locale::by_language(code)?;
+    if lang.code != code {
+        return lookup(LANGUAGES, lang.code, locale).map(|e| e.name);
+    }
+    None
+}
+/// Returns a localized CLDR display name for an ISO 15924 script code.
+pub fn script(code: &str, locale: &str) -> Option<&'static str> {
+    if let Some(e) = lookup(SCRIPTS, code, locale) {
+        return Some(e.name);
+    }
+    let trimmed = code.trim();
+    if trimmed.is_empty() || !trimmed.is_ascii() {
+        return None;
+    }
+    let mut norm = trimmed.to_ascii_lowercase();
+    norm[..1].make_ascii_uppercase();
+    if norm != code {
+        return lookup(SCRIPTS, &norm, locale).map(|e| e.name);
+    }
+    None
 }
 /// Returns a localized timezone exemplar city, deriving it from the canonical ID when omitted by CLDR.
 pub fn timezone_city(id: &str, locale: &str) -> Option<String> {
@@ -175,4 +207,15 @@ pub fn timezone_city(id: &str, locale: &str) -> Option<String> {
 pub fn native_country(code: &str) -> Option<&'static str> {
     let key = normalize_code(code);
     pair(NATIVE_COUNTRIES, &key).or_else(|| pair(NATIVE_COUNTRIES, &key.to_ascii_lowercase()))
+}
+/// Returns the CLDR native endonym for an ISO 639 language code (resolving aliases).
+pub fn native_language(code: &str) -> Option<&'static str> {
+    if let Some(name) = pair(NATIVE_LANGUAGES, code) {
+        return Some(name);
+    }
+    let lang = locale::by_language(code)?;
+    if lang.code != code {
+        return pair(NATIVE_LANGUAGES, lang.code);
+    }
+    None
 }

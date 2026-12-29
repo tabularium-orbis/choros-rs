@@ -9,12 +9,18 @@ use crate::country::{self, Country};
 use crate::currency::{self, Currency};
 use crate::fold::{cmp_ascii_upper, rune_mask, words};
 use crate::generated::{COUNTRIES, CURRENCIES};
+use crate::generated_groups::GROUPS;
+use crate::generated_locales::{LANGUAGES, SCRIPTS};
 use crate::generated_search::{
     COUNTRY_BY_CALLING_CODE, COUNTRY_BY_FIFA, COUNTRY_BY_IOC, COUNTRY_BY_TLD, COUNTRY_LABEL_RANGES,
     COUNTRY_LABELS, CURRENCY_BY_SYMBOL, CURRENCY_BY_SYMBOL_LOWER, CURRENCY_LABEL_RANGES,
-    CURRENCY_LABELS, TIMEZONE_COUNTRY_INDICES, TIMEZONE_LABEL_RANGES, TIMEZONE_LABELS,
+    CURRENCY_LABELS, GROUP_LABEL_RANGES, GROUP_LABELS, LANGUAGE_LABEL_RANGES, LANGUAGE_LABELS,
+    SCRIPT_LABEL_RANGES, SCRIPT_LABELS, TIMEZONE_COUNTRY_INDICES, TIMEZONE_LABEL_RANGES,
+    TIMEZONE_LABELS,
 };
 use crate::generated_timezones::ZONES;
+use crate::group::{self, Group};
+use crate::locale::{self, Language, Script};
 use crate::timezone::{self, Zone};
 
 const NO_MATCH: u8 = 5;
@@ -244,6 +250,93 @@ pub fn timezones(query: &str) -> Vec<&'static Zone> {
     }
     hits.sort_unstable_by(|a, b| a.0.cmp(&b.0).then_with(|| a.1.cmp(b.1)));
     hits.into_iter().map(|(_, _, idx)| &ZONES[idx]).collect()
+}
+
+/// Searches ISO 639 languages by exact 2- or 3-letter code (including aliases) or ranked
+/// multilingual text across English names, native endonyms, and all bundled CLDR locales.
+///
+/// Ties prefer shorter canonical codes, then sort by code.
+pub fn languages(query: &str) -> Vec<&'static Language> {
+    let raw = query.trim();
+    if raw.is_empty() {
+        return Vec::new();
+    }
+    if raw.len() == 2 || raw.len() == 3 {
+        if let Some(l) = locale::by_language(raw) {
+            return vec![l];
+        }
+    }
+    let q = words(raw);
+    if q.is_empty() {
+        return Vec::new();
+    }
+    let matcher = Matcher::new(&q);
+    let mut hits: Vec<(u8, usize, usize)> = Vec::new();
+    for (idx, &(start, end)) in LANGUAGE_LABEL_RANGES.iter().enumerate() {
+        let best = matcher.best(&LANGUAGE_LABELS[start as usize..end as usize]);
+        if best < NO_MATCH {
+            hits.push((best, LANGUAGES[idx].code.len(), idx));
+        }
+    }
+    hits.sort_unstable();
+    hits.into_iter()
+        .map(|(_, _, idx)| &LANGUAGES[idx])
+        .collect()
+}
+
+/// Searches ISO 15924 scripts by exact 4-letter code or ranked multilingual text across
+/// English names and all bundled CLDR locales. Ties sort by code.
+pub fn scripts(query: &str) -> Vec<&'static Script> {
+    let raw = query.trim();
+    if raw.is_empty() {
+        return Vec::new();
+    }
+    if raw.len() == 4 {
+        if let Some(sc) = locale::by_script(raw) {
+            return vec![sc];
+        }
+    }
+    let q = words(raw);
+    if q.is_empty() {
+        return Vec::new();
+    }
+    let matcher = Matcher::new(&q);
+    let mut hits: Vec<(u8, usize)> = Vec::new();
+    for (idx, &(start, end)) in SCRIPT_LABEL_RANGES.iter().enumerate() {
+        let best = matcher.best(&SCRIPT_LABELS[start as usize..end as usize]);
+        if best < NO_MATCH {
+            hits.push((best, idx));
+        }
+    }
+    hits.sort_unstable();
+    hits.into_iter().map(|(_, idx)| &SCRIPTS[idx]).collect()
+}
+
+/// Searches geopolitical and economic groups by exact code or ranked multilingual text
+/// across codes, English names, categories, and localized CLDR/Wikidata names.
+/// Ties sort by code.
+pub fn groups(query: &str) -> Vec<&'static Group> {
+    let raw = query.trim();
+    if raw.is_empty() {
+        return Vec::new();
+    }
+    if let Some(g) = group::by_code(raw) {
+        return vec![g];
+    }
+    let q = words(raw);
+    if q.is_empty() {
+        return Vec::new();
+    }
+    let matcher = Matcher::new(&q);
+    let mut hits: Vec<(u8, usize)> = Vec::new();
+    for (idx, &(start, end)) in GROUP_LABEL_RANGES.iter().enumerate() {
+        let best = matcher.best(&GROUP_LABELS[start as usize..end as usize]);
+        if best < NO_MATCH {
+            hits.push((best, idx));
+        }
+    }
+    hits.sort_unstable();
+    hits.into_iter().map(|(_, idx)| &GROUPS[idx]).collect()
 }
 
 struct Matcher<'a> {
