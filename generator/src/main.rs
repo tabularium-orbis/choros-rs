@@ -117,7 +117,7 @@ fn generate(export: &Export) -> Result<String> {
 // License: LGPL-2.1-or-later for iso-codes data, copyright (C) 2016 Dr. Tobias Quathamer;
 // Unicode-3.0 for Unicode CLDR data; Apache-2.0 for the rest.
 
-use super::{{Country, Currency, Subdivision}};
+use super::{{Coordinates, Country, Currency, Subdivision}};
 
 pub(crate) const DATA_VERSION: &str = {};
 ",
@@ -185,6 +185,7 @@ fn country(record: &Value) -> Result<Fields> {
         ("aliases", list(record, "aliases")?),
         ("demonym", maybe("demonym")?),
         ("capital", maybe("capital")?),
+        ("coordinates", coordinates(&record["coordinates"])?),
         ("region", text("region")?),
         ("region_name", text("region_name")?),
         ("subregion", text("subregion")?),
@@ -199,6 +200,24 @@ fn country(record: &Value) -> Result<Fields> {
         ("independent", flagged(record, "independent")?),
         ("user_assigned", flagged(record, "user_assigned")?),
     ])
+}
+
+fn coordinates(value: &Value) -> Result<String> {
+    let degrees = |name: &str, limit: f64| {
+        value[name]
+            .as_f64()
+            .filter(|degrees| degrees.abs() <= limit)
+            .ok_or_else(|| format!("coordinates: missing or invalid {name:?} in {value}"))
+    };
+    let (latitude, longitude) = (degrees("latitude", 90.0)?, degrees("longitude", 180.0)?);
+    // The export has no other mark for a country without a position.
+    if latitude == 0.0 && longitude == 0.0 {
+        return Ok("None".into());
+    }
+    // Debug keeps the decimal point that a Rust float literal needs.
+    Ok(format!(
+        "Some(Coordinates {{ latitude: {latitude:?}, longitude: {longitude:?} }})"
+    ))
 }
 
 fn currency(record: &Value) -> Result<Fields> {
@@ -332,6 +351,7 @@ mod tests {
             "region": "150", "region_name": "Europe",
             "subregion": "039", "subregion_name": "Southern Europe",
             "currencies": ["EUR"],
+            "coordinates": {"latitude": 42, "longitude": -20.5},
         });
         let out = generate(&export(vec![country], vec![])).unwrap();
         assert!(out.contains("DATA_VERSION: &str = \"v1.20260101.0\";"));
@@ -339,6 +359,7 @@ mod tests {
         assert!(out.contains("official_name: None,"));
         assert!(out.contains("flag: \"🇽🇰\","));
         assert!(out.contains("currencies: &[\"EUR\"], languages: &[],"));
+        assert!(out.contains("Coordinates { latitude: 42.0, longitude: -20.5 }"));
         assert!(out.contains("user_assigned: false }"));
     }
 
@@ -358,6 +379,10 @@ mod tests {
             let error = generate(&export(vec![], vec![currency])).unwrap_err();
             assert!(error.to_string().contains(want), "{error}");
         }
+        let origin = json!({"latitude": 0, "longitude": 0});
+        assert_eq!(coordinates(&origin).unwrap(), "None");
+        assert!(coordinates(&Value::Null).is_err());
+        assert!(coordinates(&json!({"latitude": 91, "longitude": 0})).is_err());
         assert!(flag("bra").is_err());
         assert!(flag("é").is_err());
     }

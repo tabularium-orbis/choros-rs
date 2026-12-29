@@ -6,8 +6,17 @@
 use crate::fold::fold;
 use crate::generated::COUNTRIES;
 
+/// A position in decimal degrees.
+#[derive(Clone, Copy, Debug, PartialEq)]
+pub struct Coordinates {
+    /// Degrees north of the equator; negative values are south.
+    pub latitude: f64,
+    /// Degrees east of Greenwich; negative values are west.
+    pub longitude: f64,
+}
+
 /// Country data from ISO 3166-1, plus Kosovo under its user-assigned code `XK`.
-#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+#[derive(Clone, Copy, Debug, PartialEq)]
 #[non_exhaustive]
 pub struct Country {
     /// Two-letter ISO 3166-1 code.
@@ -29,6 +38,11 @@ pub struct Country {
     pub demonym: Option<&'static str>,
     /// Capital city.
     pub capital: Option<&'static str>,
+    /// A reference position: usually the city of the first IANA time zone listed for the
+    /// country. It is not the country's centre and can be far from the capital: for
+    /// Brazil it is the island of Fernando de Noronha. `None` for the uninhabited Bouvet
+    /// Island and Heard Island and McDonald Islands, which have no time zone.
+    pub coordinates: Option<Coordinates>,
     /// UN M49 region code, such as `019`.
     pub region: &'static str,
     /// UN M49 region name, such as `Americas`.
