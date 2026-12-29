@@ -1,6 +1,8 @@
 //! Runs every test case of the data export, which record the results of the Go library.
 
-use choros::{Coordinates, Date, Subdivision, country, currency, holidays, subdivision, timezone};
+use choros::{
+    Coordinates, Date, Subdivision, country, currency, holidays, names, subdivision, timezone,
+};
 use serde_json::{Value, json};
 
 const CASES: &str = include_str!("../data/conformance.json");
@@ -138,6 +140,31 @@ fn call(function: &str, args: &[Value]) -> (Value, Option<&'static str>) {
             };
             (json!(timezone::nearest(coords).map(|(z, _)| z.id)), None)
         }
+        "names.country" => (
+            json!(names::country(str_arg(args, 0), str_arg(args, 1))),
+            None,
+        ),
+        "names.country_short" => (
+            json!(names::country_short(str_arg(args, 0), str_arg(args, 1))),
+            None,
+        ),
+        "names.region" => (
+            json!(names::region(str_arg(args, 0), str_arg(args, 1))),
+            None,
+        ),
+        "names.currency" => (
+            json!(names::currency(str_arg(args, 0), str_arg(args, 1))),
+            None,
+        ),
+        "names.currency_symbol" => (
+            json!(names::currency_symbol(str_arg(args, 0), str_arg(args, 1))),
+            None,
+        ),
+        "names.timezone_city" => (
+            json!(names::timezone_city(str_arg(args, 0), str_arg(args, 1))),
+            None,
+        ),
+        "names.native_country" => (json!(names::native_country(str_arg(args, 0))), None),
         _ => panic!("no test for {function} with {args:?}"),
     }
 }
