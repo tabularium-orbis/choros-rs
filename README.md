@@ -9,7 +9,7 @@
 
 <h1 align="center">Choros for Rust</h1>
 
-An experimental Rust implementation using Choros's pinned ISO snapshots. This
+An experimental Rust implementation using a pinned Choros data export. This
 first slice provides offline country and currency lookups with no runtime
 dependencies.
 
@@ -26,23 +26,34 @@ let usd = by_currency_code("usd").unwrap();
 assert_eq!(usd.name, "US Dollar");
 ```
 
+Countries cover ISO 3166-1 plus Kosovo, under its user-assigned code `XK`. Kosovo
+has no ISO numeric code, so its `numeric` is empty. `DATA_VERSION` is the Choros
+release that the data comes from.
+
 ## Data generation
 
-The generated tables are built from the pinned ISO JSON snapshots in `data/`.
-`data/MANIFEST.json` records the upstream commit, source URLs, and SHA-256
-checksums. From the repository root, run:
+The files in `data/` come from a [Choros](https://github.com/tabularium-orbis/choros)
+release. `data/choros-data.sha256` pins the release archive by checksum, and
+`data/manifest.json` records the checksum of each file and the upstream sources.
+To move to another release and rebuild the tables, run from the repository root:
 
 ```sh
+scripts/update-data.sh v1.20261228.2
 cargo run -p choros-gen
-cargo run -p choros-gen -- --check
 ```
+
+Without a version, `scripts/update-data.sh` downloads the pinned release again
+and checks it. The generator itself works offline.
 
 The generator in `generator/` is not published. Generated tables are checked in,
 so the `choros` crate has no dependencies and builds without network access.
+`cargo run -p choros-gen -- --check` fails if the tables are out of date.
 
 ## Licensing
 
-Choros-authored Rust code is licensed under Apache-2.0. The bundled ISO snapshots and the
-generated country and currency tables derive from iso-codes and are licensed
-under LGPL-2.1-or-later. The Cargo package declares both licenses. See
-`LICENSES/` and `data/MANIFEST.json` for license and provenance details.
+Choros-authored Rust code and data are licensed under Apache-2.0. The
+generated country and currency tables derive from `iso-codes` and are licensed
+under LGPL-2.1-or-later. The export files in `data/` also contain Unicode CLDR
+data under Unicode-3.0. The package metadata declares all three licenses. See
+`LICENSES/`, `data/data-licenses.md` and `data/manifest.json` for license and
+provenance details.

@@ -1,0 +1,62 @@
+{
+ "schema_version": 1,
+ "data_version": "v1.20261228.2",
+ "upstream": {
+  "source_releases": {
+   "cldr-json": "49.0.0",
+   "iso-codes": "4.20.1",
+   "libphonenumber": "9.0.46",
+   "tzdb": "2026f"
+  },
+  "iso_codes_ref": "0fa2d0bfa4a5e7e35c10dc26a892f359f42f22a4",
+  "cldr_ref": "7d2b9cb11cec08f4d333ad73209deb3df0711c3b",
+  "libphonenumber_ref": "48eba20d8b96f304d59d0a0f268949cb68b1103f",
+  "tz_ref": "8ddc342da873577625dd56cc5769dc168fc03907"
+ },
+ "files": {
+  "LICENSE": {
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "size": 11358
+  },
+  "LICENSES/Apache-2.0.txt": {
+   "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff",
+   "size": 10280
+  },
+  "LICENSES/LGPL-2.1-or-later.txt": {
+   "sha256": "5749785c8bdefafcb5d798270ed0a967036fe2ca63dcedade1627565dfef81d2",
+   "size": 26001
+  },
+  "LICENSES/Unicode-3.0.txt": {
+   "sha256": "220ba0e1c43b99530d2d5bdb892a99dca0989414f51ab695ecd90163eaa1ec3b",
+   "size": 2033
+  },
+  "NOTICE": {
+   "sha256": "3331b72b993c5c8aa2c9d3d00c3028c3b582bc25d29830c52dc6e87f03b34a97",
+   "size": 30
+  },
+  "conformance.json": {
+   "sha256": "299799301a59cca583b74e41a412437cfd3ab8073dae883c9167f53fb917eabc",
+   "size": 367697
+  },
+  "countries.json": {
+   "sha256": "7e736a2f6784607484b2a98436c74e620d141a6378990177e64bbc6fbee36e36",
+   "size": 134011
+  },
+  "currencies.json": {
+   "sha256": "a9fc5e8637add15df071774b190bfa18ae0081e86e9ff28df787206e771898d3",
+   "size": 24864
+  },
+  "docs/data-licenses.md": {
+   "sha256": "01e12510b3da1a7105215859ae2a84ce6894511c3ac8d8e02ac845d980ce80ac",
+   "size": 10245
+  },
+  "holidays.json": {
+   "sha256": "bd0bfeaaeb1e136943c081fd61d306a386a0908bdccb06a4efe78b5b88b9eb5f",
+   "size": 2429207
+  },
+  "subdivisions.json": {
+   "sha256": "bb5a0ca918bf6d2c01005a95a039c20b2e05fd491fe78954747ffc40f5603b31",
+   "size": 517416
+  }
+ }
+}
