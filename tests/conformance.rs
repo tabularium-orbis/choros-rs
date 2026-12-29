@@ -1,6 +1,6 @@
 //! Runs every test case of the data export, which record the results of the Go library.
 
-use choros::{Date, Subdivision, country, currency, holidays, subdivision};
+use choros::{Coordinates, Date, Subdivision, country, currency, holidays, subdivision, timezone};
 use serde_json::{Value, json};
 
 const CASES: &str = include_str!("../data/conformance.json");
@@ -107,6 +107,36 @@ fn call(function: &str, args: &[Value]) -> (Value, Option<&'static str>) {
                 Ok(h) => (json!(h.date.to_string()), None),
                 Err(_) => (Value::Null, Some("no_coverage")),
             }
+        }
+        "timezone.by_id" => (json!(timezone::by_id(str_arg(args, 0)).map(|z| z.id)), None),
+        "timezone.canonical" => (json!(timezone::canonical(str_arg(args, 0))), None),
+        "timezone.resolve" => (
+            json!(timezone::resolve(str_arg(args, 0)).map(|z| z.id)),
+            None,
+        ),
+        "timezone.is_alias" => (json!(timezone::is_alias(str_arg(args, 0))), None),
+        "timezone.aliases" => (json!(timezone::aliases(str_arg(args, 0))), None),
+        "timezone.countries_for" => (json!(timezone::countries_for(str_arg(args, 0))), None),
+        "timezone.by_country" => (
+            timezone::by_country(str_arg(args, 0))
+                .map(|z| z.id)
+                .collect(),
+            None,
+        ),
+        "timezone.from_windows" => {
+            let territory = args.get(1).and_then(Value::as_str);
+            (
+                json!(timezone::from_windows(str_arg(args, 0), territory)),
+                None,
+            )
+        }
+        "timezone.to_windows" => (json!(timezone::to_windows(str_arg(args, 0))), None),
+        "timezone.nearest" => {
+            let coords = Coordinates {
+                latitude: args[0].as_f64().unwrap(),
+                longitude: args[1].as_f64().unwrap(),
+            };
+            (json!(timezone::nearest(coords).map(|(z, _)| z.id)), None)
         }
         _ => panic!("no test for {function} with {args:?}"),
     }

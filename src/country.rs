@@ -15,6 +15,22 @@ pub struct Coordinates {
     pub longitude: f64,
 }
 
+impl Coordinates {
+    /// Great-circle distance in kilometers to `other` using the WGS-84 Haversine formula
+    /// (mean Earth radius `6371.0088` km).
+    pub fn distance_km(self, other: Coordinates) -> f64 {
+        const EARTH_RADIUS_KM: f64 = 6371.0088;
+        let lat1 = self.latitude.to_radians();
+        let lat2 = other.latitude.to_radians();
+        let dlat = (other.latitude - self.latitude).to_radians();
+        let dlon = (other.longitude - self.longitude).to_radians();
+        let sin_dlat = (dlat / 2.0).sin();
+        let sin_dlon = (dlon / 2.0).sin();
+        let a = (sin_dlat * sin_dlat + lat1.cos() * lat2.cos() * sin_dlon * sin_dlon).min(1.0);
+        2.0 * EARTH_RADIUS_KM * a.sqrt().asin()
+    }
+}
+
 /// Country data from ISO 3166-1, plus Kosovo under its user-assigned code `XK`.
 #[derive(Clone, Copy, Debug, PartialEq)]
 #[non_exhaustive]

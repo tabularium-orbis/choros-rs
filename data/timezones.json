@@ -1,0 +1,5056 @@
+{
+ "zones": [
+  {
+   "id": "Europe/Andorra",
+   "countries": [
+    "AD"
+   ],
+   "coordinates": {
+    "latitude": 42.5,
+    "longitude": 1.5167
+   },
+   "windows": "W. Europe Standard Time"
+  },
+  {
+   "id": "Asia/Dubai",
+   "countries": [
+    "AE",
+    "OM",
+    "RE",
+    "SC",
+    "TF"
+   ],
+   "coordinates": {
+    "latitude": 25.3,
+    "longitude": 55.3
+   },
+   "comment": "Crozet",
+   "aliases": [
+    "Asia/Muscat",
+    "Indian/Mahe",
+    "Indian/Reunion"
+   ],
+   "windows": "Arabian Standard Time"
+  },
+  {
+   "id": "Asia/Kabul",
+   "countries": [
+    "AF"
+   ],
+   "coordinates": {
+    "latitude": 34.5167,
+    "longitude": 69.2
+   },
+   "windows": "Afghanistan Standard Time"
+  },
+  {
+   "id": "Europe/Tirane",
+   "countries": [
+    "AL"
+   ],
+   "coordinates": {
+    "latitude": 41.3333,
+    "longitude": 19.8333
+   },
+   "windows": "Central Europe Standard Time"
+  },
+  {
+   "id": "Asia/Yerevan",
+   "countries": [
+    "AM"
+   ],
+   "coordinates": {
+    "latitude": 40.1833,
+    "longitude": 44.5
+   },
+   "windows": "Caucasus Standard Time"
+  },
+  {
+   "id": "Antarctica/Casey",
+   "countries": [
+    "AQ"
+   ],
+   "coordinates": {
+    "latitude": -66.2833,
+    "longitude": 110.5167
+   },
+   "comment": "Casey",
+   "windows": "Central Pacific Standard Time"
+  },
+  {
+   "id": "Antarctica/Davis",
+   "countries": [
+    "AQ"
+   ],
+   "coordinates": {
+    "latitude": -68.5833,
+    "longitude": 77.9667
+   },
+   "comment": "Davis",
+   "windows": "SE Asia Standard Time"
+  },
+  {
+   "id": "Antarctica/Mawson",
+   "countries": [
+    "AQ"
+   ],
+   "coordinates": {
+    "latitude": -67.6,
+    "longitude": 62.8833
+   },
+   "comment": "Mawson",
+   "windows": "West Asia Standard Time"
+  },
+  {
+   "id": "Antarctica/Palmer",
+   "countries": [
+    "AQ"
+   ],
+   "coordinates": {
+    "latitude": -64.8,
+    "longitude": -64.1
+   },
+   "comment": "Palmer",
+   "windows": "SA Eastern Standard Time"
+  },
+  {
+   "id": "Antarctica/Rothera",
+   "countries": [
+    "AQ"
+   ],
+   "coordinates": {
+    "latitude": -67.5667,
+    "longitude": -68.1333
+   },
+   "comment": "Rothera",
+   "windows": "SA Eastern Standard Time"
+  },
+  {
+   "id": "Antarctica/Troll",
+   "countries": [
+    "AQ"
+   ],
+   "coordinates": {
+    "latitude": -72.0114,
+    "longitude": 2.535
+   },
+   "comment": "Troll"
+  },
+  {
+   "id": "Antarctica/Vostok",
+   "countries": [
+    "AQ"
+   ],
+   "coordinates": {
+    "latitude": -78.4,
+    "longitude": 106.9
+   },
+   "comment": "Vostok",
+   "windows": "Central Asia Standard Time"
+  },
+  {
+   "id": "America/Argentina/Buenos_Aires",
+   "countries": [
+    "AR"
+   ],
+   "coordinates": {
+    "latitude": -34.6,
+    "longitude": -58.45
+   },
+   "comment": "Buenos Aires (BA, CF)",
+   "aliases": [
+    "America/Buenos_Aires"
+   ],
+   "windows": "Argentina Standard Time"
+  },
+  {
+   "id": "America/Argentina/Cordoba",
+   "countries": [
+    "AR"
+   ],
+   "coordinates": {
+    "latitude": -31.4,
+    "longitude": -64.1833
+   },
+   "comment": "most areas: CB, CC, CN, ER, FM, MN, SE, SF",
+   "aliases": [
+    "America/Cordoba",
+    "America/Rosario"
+   ],
+   "windows": "Argentina Standard Time"
+  },
+  {
+   "id": "America/Argentina/Salta",
+   "countries": [
+    "AR"
+   ],
+   "coordinates": {
+    "latitude": -24.7833,
+    "longitude": -65.4167
+   },
+   "comment": "Salta (SA, LP, NQ, RN)",
+   "windows": "Argentina Standard Time"
+  },
+  {
+   "id": "America/Argentina/Jujuy",
+   "countries": [
+    "AR"
+   ],
+   "coordinates": {
+    "latitude": -24.1833,
+    "longitude": -65.3
+   },
+   "comment": "Jujuy (JY)",
+   "aliases": [
+    "America/Jujuy"
+   ],
+   "windows": "Argentina Standard Time"
+  },
+  {
+   "id": "America/Argentina/Tucuman",
+   "countries": [
+    "AR"
+   ],
+   "coordinates": {
+    "latitude": -26.8167,
+    "longitude": -65.2167
+   },
+   "comment": "Tucumán (TM)",
+   "windows": "Argentina Standard Time"
+  },
+  {
+   "id": "America/Argentina/Catamarca",
+   "countries": [
+    "AR"
+   ],
+   "coordinates": {
+    "latitude": -28.4667,
+    "longitude": -65.7833
+   },
+   "comment": "Catamarca (CT), Chubut (CH)",
+   "aliases": [
+    "America/Argentina/ComodRivadavia",
+    "America/Catamarca"
+   ],
+   "windows": "Argentina Standard Time"
+  },
+  {
+   "id": "America/Argentina/La_Rioja",
+   "countries": [
+    "AR"
+   ],
+   "coordinates": {
+    "latitude": -29.4333,
+    "longitude": -66.85
+   },
+   "comment": "La Rioja (LR)",
+   "windows": "Argentina Standard Time"
+  },
+  {
+   "id": "America/Argentina/San_Juan",
+   "countries": [
+    "AR"
+   ],
+   "coordinates": {
+    "latitude": -31.5333,
+    "longitude": -68.5167
+   },
+   "comment": "San Juan (SJ)",
+   "windows": "Argentina Standard Time"
+  },
+  {
+   "id": "America/Argentina/Mendoza",
+   "countries": [
+    "AR"
+   ],
+   "coordinates": {
+    "latitude": -32.8833,
+    "longitude": -68.8167
+   },
+   "comment": "Mendoza (MZ)",
+   "aliases": [
+    "America/Mendoza"
+   ],
+   "windows": "Argentina Standard Time"
+  },
+  {
+   "id": "America/Argentina/San_Luis",
+   "countries": [
+    "AR"
+   ],
+   "coordinates": {
+    "latitude": -33.3167,
+    "longitude": -66.35
+   },
+   "comment": "San Luis (SL)",
+   "windows": "Argentina Standard Time"
+  },
+  {
+   "id": "America/Argentina/Rio_Gallegos",
+   "countries": [
+    "AR"
+   ],
+   "coordinates": {
+    "latitude": -51.6333,
+    "longitude": -69.2167
+   },
+   "comment": "Santa Cruz (SC)",
+   "windows": "Argentina Standard Time"
+  },
+  {
+   "id": "America/Argentina/Ushuaia",
+   "countries": [
+    "AR"
+   ],
+   "coordinates": {
+    "latitude": -54.8,
+    "longitude": -68.3
+   },
+   "comment": "Tierra del Fuego (TF)",
+   "windows": "Argentina Standard Time"
+  },
+  {
+   "id": "Pacific/Pago_Pago",
+   "countries": [
+    "AS",
+    "UM"
+   ],
+   "coordinates": {
+    "latitude": -14.2667,
+    "longitude": -170.7
+   },
+   "comment": "Midway",
+   "aliases": [
+    "Pacific/Midway",
+    "Pacific/Samoa",
+    "US/Samoa"
+   ],
+   "windows": "UTC-11"
+  },
+  {
+   "id": "Europe/Vienna",
+   "countries": [
+    "AT"
+   ],
+   "coordinates": {
+    "latitude": 48.2167,
+    "longitude": 16.3333
+   },
+   "windows": "W. Europe Standard Time"
+  },
+  {
+   "id": "Australia/Lord_Howe",
+   "countries": [
+    "AU"
+   ],
+   "coordinates": {
+    "latitude": -31.55,
+    "longitude": 159.0833
+   },
+   "comment": "Lord Howe Island",
+   "aliases": [
+    "Australia/LHI"
+   ],
+   "windows": "Lord Howe Standard Time"
+  },
+  {
+   "id": "Antarctica/Macquarie",
+   "countries": [
+    "AU"
+   ],
+   "coordinates": {
+    "latitude": -54.5,
+    "longitude": 158.95
+   },
+   "comment": "Macquarie Island",
+   "windows": "Tasmania Standard Time"
+  },
+  {
+   "id": "Australia/Hobart",
+   "countries": [
+    "AU"
+   ],
+   "coordinates": {
+    "latitude": -42.8833,
+    "longitude": 147.3167
+   },
+   "comment": "Tasmania",
+   "aliases": [
+    "Australia/Currie",
+    "Australia/Tasmania"
+   ],
+   "windows": "Tasmania Standard Time"
+  },
+  {
+   "id": "Australia/Melbourne",
+   "countries": [
+    "AU"
+   ],
+   "coordinates": {
+    "latitude": -37.8167,
+    "longitude": 144.9667
+   },
+   "comment": "Victoria",
+   "aliases": [
+    "Australia/Victoria"
+   ],
+   "windows": "AUS Eastern Standard Time"
+  },
+  {
+   "id": "Australia/Sydney",
+   "countries": [
+    "AU"
+   ],
+   "coordinates": {
+    "latitude": -33.8667,
+    "longitude": 151.2167
+   },
+   "comment": "New South Wales (most areas)",
+   "aliases": [
+    "Australia/ACT",
+    "Australia/Canberra",
+    "Australia/NSW"
+   ],
+   "windows": "AUS Eastern Standard Time"
+  },
+  {
+   "id": "Australia/Broken_Hill",
+   "countries": [
+    "AU"
+   ],
+   "coordinates": {
+    "latitude": -31.95,
+    "longitude": 141.45
+   },
+   "comment": "New South Wales (Yancowinna)",
+   "aliases": [
+    "Australia/Yancowinna"
+   ],
+   "windows": "Cen. Australia Standard Time"
+  },
+  {
+   "id": "Australia/Brisbane",
+   "countries": [
+    "AU"
+   ],
+   "coordinates": {
+    "latitude": -27.4667,
+    "longitude": 153.0333
+   },
+   "comment": "Queensland (most areas)",
+   "aliases": [
+    "Australia/Queensland"
+   ],
+   "windows": "E. Australia Standard Time"
+  },
+  {
+   "id": "Australia/Lindeman",
+   "countries": [
+    "AU"
+   ],
+   "coordinates": {
+    "latitude": -20.2667,
+    "longitude": 149
+   },
+   "comment": "Queensland (Whitsunday Islands)",
+   "windows": "E. Australia Standard Time"
+  },
+  {
+   "id": "Australia/Adelaide",
+   "countries": [
+    "AU"
+   ],
+   "coordinates": {
+    "latitude": -34.9167,
+    "longitude": 138.5833
+   },
+   "comment": "South Australia",
+   "aliases": [
+    "Australia/South"
+   ],
+   "windows": "Cen. Australia Standard Time"
+  },
+  {
+   "id": "Australia/Darwin",
+   "countries": [
+    "AU"
+   ],
+   "coordinates": {
+    "latitude": -12.4667,
+    "longitude": 130.8333
+   },
+   "comment": "Northern Territory",
+   "aliases": [
+    "Australia/North"
+   ],
+   "windows": "AUS Central Standard Time"
+  },
+  {
+   "id": "Australia/Perth",
+   "countries": [
+    "AU"
+   ],
+   "coordinates": {
+    "latitude": -31.95,
+    "longitude": 115.85
+   },
+   "comment": "Western Australia (most areas)",
+   "aliases": [
+    "Australia/West"
+   ],
+   "windows": "W. Australia Standard Time"
+  },
+  {
+   "id": "Australia/Eucla",
+   "countries": [
+    "AU"
+   ],
+   "coordinates": {
+    "latitude": -31.7167,
+    "longitude": 128.8667
+   },
+   "comment": "Western Australia (Eucla)",
+   "windows": "Aus Central W. Standard Time"
+  },
+  {
+   "id": "Asia/Baku",
+   "countries": [
+    "AZ"
+   ],
+   "coordinates": {
+    "latitude": 40.3833,
+    "longitude": 49.85
+   },
+   "windows": "Azerbaijan Standard Time"
+  },
+  {
+   "id": "America/Barbados",
+   "countries": [
+    "BB"
+   ],
+   "coordinates": {
+    "latitude": 13.1,
+    "longitude": -59.6167
+   },
+   "windows": "SA Western Standard Time"
+  },
+  {
+   "id": "Asia/Dhaka",
+   "countries": [
+    "BD"
+   ],
+   "coordinates": {
+    "latitude": 23.7167,
+    "longitude": 90.4167
+   },
+   "aliases": [
+    "Asia/Dacca"
+   ],
+   "windows": "Bangladesh Standard Time"
+  },
+  {
+   "id": "Europe/Brussels",
+   "countries": [
+    "BE",
+    "LU",
+    "NL"
+   ],
+   "coordinates": {
+    "latitude": 50.8333,
+    "longitude": 4.3333
+   },
+   "aliases": [
+    "CET",
+    "Europe/Amsterdam",
+    "Europe/Luxembourg",
+    "MET"
+   ],
+   "windows": "Romance Standard Time"
+  },
+  {
+   "id": "Europe/Sofia",
+   "countries": [
+    "BG"
+   ],
+   "coordinates": {
+    "latitude": 42.6833,
+    "longitude": 23.3167
+   },
+   "windows": "FLE Standard Time"
+  },
+  {
+   "id": "Atlantic/Bermuda",
+   "countries": [
+    "BM"
+   ],
+   "coordinates": {
+    "latitude": 32.2833,
+    "longitude": -64.7667
+   },
+   "windows": "Atlantic Standard Time"
+  },
+  {
+   "id": "America/La_Paz",
+   "countries": [
+    "BO"
+   ],
+   "coordinates": {
+    "latitude": -16.5,
+    "longitude": -68.15
+   },
+   "windows": "SA Western Standard Time"
+  },
+  {
+   "id": "America/Noronha",
+   "countries": [
+    "BR"
+   ],
+   "coordinates": {
+    "latitude": -3.85,
+    "longitude": -32.4167
+   },
+   "comment": "Atlantic islands",
+   "aliases": [
+    "Brazil/DeNoronha"
+   ],
+   "windows": "UTC-02"
+  },
+  {
+   "id": "America/Belem",
+   "countries": [
+    "BR"
+   ],
+   "coordinates": {
+    "latitude": -1.45,
+    "longitude": -48.4833
+   },
+   "comment": "Pará (east), Amapá",
+   "windows": "SA Eastern Standard Time"
+  },
+  {
+   "id": "America/Fortaleza",
+   "countries": [
+    "BR"
+   ],
+   "coordinates": {
+    "latitude": -3.7167,
+    "longitude": -38.5
+   },
+   "comment": "Brazil (northeast: MA, PI, CE, RN, PB)",
+   "windows": "SA Eastern Standard Time"
+  },
+  {
+   "id": "America/Recife",
+   "countries": [
+    "BR"
+   ],
+   "coordinates": {
+    "latitude": -8.05,
+    "longitude": -34.9
+   },
+   "comment": "Pernambuco",
+   "windows": "SA Eastern Standard Time"
+  },
+  {
+   "id": "America/Araguaina",
+   "countries": [
+    "BR"
+   ],
+   "coordinates": {
+    "latitude": -7.2,
+    "longitude": -48.2
+   },
+   "comment": "Tocantins",
+   "windows": "Tocantins Standard Time"
+  },
+  {
+   "id": "America/Maceio",
+   "countries": [
+    "BR"
+   ],
+   "coordinates": {
+    "latitude": -9.6667,
+    "longitude": -35.7167
+   },
+   "comment": "Alagoas, Sergipe",
+   "windows": "SA Eastern Standard Time"
+  },
+  {
+   "id": "America/Bahia",
+   "countries": [
+    "BR"
+   ],
+   "coordinates": {
+    "latitude": -12.9833,
+    "longitude": -38.5167
+   },
+   "comment": "Bahia",
+   "windows": "Bahia Standard Time"
+  },
+  {
+   "id": "America/Sao_Paulo",
+   "countries": [
+    "BR"
+   ],
+   "coordinates": {
+    "latitude": -23.5333,
+    "longitude": -46.6167
+   },
+   "comment": "Brazil (southeast: GO, DF, MG, ES, RJ, SP, PR, SC, RS)",
+   "aliases": [
+    "Brazil/East"
+   ],
+   "windows": "E. South America Standard Time"
+  },
+  {
+   "id": "America/Campo_Grande",
+   "countries": [
+    "BR"
+   ],
+   "coordinates": {
+    "latitude": -20.45,
+    "longitude": -54.6167
+   },
+   "comment": "Mato Grosso do Sul",
+   "windows": "Central Brazilian Standard Time"
+  },
+  {
+   "id": "America/Cuiaba",
+   "countries": [
+    "BR"
+   ],
+   "coordinates": {
+    "latitude": -15.5833,
+    "longitude": -56.0833
+   },
+   "comment": "Mato Grosso",
+   "windows": "Central Brazilian Standard Time"
+  },
+  {
+   "id": "America/Santarem",
+   "countries": [
+    "BR"
+   ],
+   "coordinates": {
+    "latitude": -2.4333,
+    "longitude": -54.8667
+   },
+   "comment": "Pará (west)",
+   "windows": "SA Eastern Standard Time"
+  },
+  {
+   "id": "America/Porto_Velho",
+   "countries": [
+    "BR"
+   ],
+   "coordinates": {
+    "latitude": -8.7667,
+    "longitude": -63.9
+   },
+   "comment": "Rondônia",
+   "windows": "SA Western Standard Time"
+  },
+  {
+   "id": "America/Boa_Vista",
+   "countries": [
+    "BR"
+   ],
+   "coordinates": {
+    "latitude": 2.8167,
+    "longitude": -60.6667
+   },
+   "comment": "Roraima",
+   "windows": "SA Western Standard Time"
+  },
+  {
+   "id": "America/Manaus",
+   "countries": [
+    "BR"
+   ],
+   "coordinates": {
+    "latitude": -3.1333,
+    "longitude": -60.0167
+   },
+   "comment": "Amazonas (east)",
+   "aliases": [
+    "Brazil/West"
+   ],
+   "windows": "SA Western Standard Time"
+  },
+  {
+   "id": "America/Eirunepe",
+   "countries": [
+    "BR"
+   ],
+   "coordinates": {
+    "latitude": -6.6667,
+    "longitude": -69.8667
+   },
+   "comment": "Amazonas (west)",
+   "windows": "SA Pacific Standard Time"
+  },
+  {
+   "id": "America/Rio_Branco",
+   "countries": [
+    "BR"
+   ],
+   "coordinates": {
+    "latitude": -9.9667,
+    "longitude": -67.8
+   },
+   "comment": "Acre",
+   "aliases": [
+    "America/Porto_Acre",
+    "Brazil/Acre"
+   ],
+   "windows": "SA Pacific Standard Time"
+  },
+  {
+   "id": "Asia/Thimphu",
+   "countries": [
+    "BT"
+   ],
+   "coordinates": {
+    "latitude": 27.4667,
+    "longitude": 89.65
+   },
+   "aliases": [
+    "Asia/Thimbu"
+   ],
+   "windows": "Bangladesh Standard Time"
+  },
+  {
+   "id": "Europe/Minsk",
+   "countries": [
+    "BY"
+   ],
+   "coordinates": {
+    "latitude": 53.9,
+    "longitude": 27.5667
+   },
+   "windows": "Belarus Standard Time"
+  },
+  {
+   "id": "America/Belize",
+   "countries": [
+    "BZ"
+   ],
+   "coordinates": {
+    "latitude": 17.5,
+    "longitude": -88.2
+   },
+   "windows": "Central America Standard Time"
+  },
+  {
+   "id": "America/St_Johns",
+   "countries": [
+    "CA"
+   ],
+   "coordinates": {
+    "latitude": 47.5667,
+    "longitude": -52.7167
+   },
+   "comment": "Newfoundland, Labrador (SE)",
+   "aliases": [
+    "Canada/Newfoundland"
+   ],
+   "windows": "Newfoundland Standard Time"
+  },
+  {
+   "id": "America/Halifax",
+   "countries": [
+    "CA"
+   ],
+   "coordinates": {
+    "latitude": 44.65,
+    "longitude": -63.6
+   },
+   "comment": "Atlantic - NS (most areas), PE",
+   "aliases": [
+    "Canada/Atlantic"
+   ],
+   "windows": "Atlantic Standard Time"
+  },
+  {
+   "id": "America/Glace_Bay",
+   "countries": [
+    "CA"
+   ],
+   "coordinates": {
+    "latitude": 46.2,
+    "longitude": -59.95
+   },
+   "comment": "Atlantic - NS (Cape Breton)",
+   "windows": "Atlantic Standard Time"
+  },
+  {
+   "id": "America/Moncton",
+   "countries": [
+    "CA"
+   ],
+   "coordinates": {
+    "latitude": 46.1,
+    "longitude": -64.7833
+   },
+   "comment": "Atlantic - New Brunswick",
+   "windows": "Atlantic Standard Time"
+  },
+  {
+   "id": "America/Goose_Bay",
+   "countries": [
+    "CA"
+   ],
+   "coordinates": {
+    "latitude": 53.3333,
+    "longitude": -60.4167
+   },
+   "comment": "Atlantic - Labrador (most areas)",
+   "windows": "Atlantic Standard Time"
+  },
+  {
+   "id": "America/Toronto",
+   "countries": [
+    "CA",
+    "BS"
+   ],
+   "coordinates": {
+    "latitude": 43.65,
+    "longitude": -79.3833
+   },
+   "comment": "Eastern - ON & QC (most areas)",
+   "aliases": [
+    "America/Montreal",
+    "America/Nassau",
+    "America/Nipigon",
+    "America/Thunder_Bay",
+    "Canada/Eastern"
+   ],
+   "windows": "Eastern Standard Time"
+  },
+  {
+   "id": "America/Iqaluit",
+   "countries": [
+    "CA"
+   ],
+   "coordinates": {
+    "latitude": 63.7333,
+    "longitude": -68.4667
+   },
+   "comment": "Eastern - NU (most areas)",
+   "aliases": [
+    "America/Pangnirtung"
+   ],
+   "windows": "Eastern Standard Time"
+  },
+  {
+   "id": "America/Winnipeg",
+   "countries": [
+    "CA"
+   ],
+   "coordinates": {
+    "latitude": 49.8833,
+    "longitude": -97.15
+   },
+   "comment": "EST - Manitoba, ON (northwest)",
+   "aliases": [
+    "America/Rainy_River",
+    "Canada/Central"
+   ],
+   "windows": "Manitoba Standard Time"
+  },
+  {
+   "id": "America/Resolute",
+   "countries": [
+    "CA"
+   ],
+   "coordinates": {
+    "latitude": 74.6956,
+    "longitude": -94.8292
+   },
+   "comment": "Central - NU (Resolute)",
+   "windows": "Central Standard Time"
+  },
+  {
+   "id": "America/Rankin_Inlet",
+   "countries": [
+    "CA"
+   ],
+   "coordinates": {
+    "latitude": 62.8167,
+    "longitude": -92.0831
+   },
+   "comment": "Central - NU (central)",
+   "windows": "Central Standard Time"
+  },
+  {
+   "id": "America/Regina",
+   "countries": [
+    "CA"
+   ],
+   "coordinates": {
+    "latitude": 50.4,
+    "longitude": -104.65
+   },
+   "comment": "CST - SK (most areas)",
+   "aliases": [
+    "Canada/Saskatchewan"
+   ],
+   "windows": "Canada Central Standard Time"
+  },
+  {
+   "id": "America/Swift_Current",
+   "countries": [
+    "CA"
+   ],
+   "coordinates": {
+    "latitude": 50.2833,
+    "longitude": -107.8333
+   },
+   "comment": "CST - SK (midwest)",
+   "windows": "Canada Central Standard Time"
+  },
+  {
+   "id": "America/Edmonton",
+   "countries": [
+    "CA"
+   ],
+   "coordinates": {
+    "latitude": 53.55,
+    "longitude": -113.4667
+   },
+   "comment": "CST - AB, BC(E), NT(E), SK(W)",
+   "aliases": [
+    "America/Yellowknife",
+    "Canada/Mountain"
+   ],
+   "windows": "Alberta Standard Time"
+  },
+  {
+   "id": "America/Cambridge_Bay",
+   "countries": [
+    "CA"
+   ],
+   "coordinates": {
+    "latitude": 69.1139,
+    "longitude": -105.0528
+   },
+   "comment": "Mountain - NU (west)",
+   "windows": "Mountain Standard Time"
+  },
+  {
+   "id": "America/Inuvik",
+   "countries": [
+    "CA"
+   ],
+   "coordinates": {
+    "latitude": 68.3497,
+    "longitude": -133.7167
+   },
+   "comment": "CST - NT (west)",
+   "windows": "Alberta Standard Time"
+  },
+  {
+   "id": "America/Vancouver",
+   "countries": [
+    "CA"
+   ],
+   "coordinates": {
+    "latitude": 49.2667,
+    "longitude": -123.1167
+   },
+   "comment": "MST - BC (most areas)",
+   "aliases": [
+    "Canada/Pacific"
+   ],
+   "windows": "British Columbia Standard Time"
+  },
+  {
+   "id": "America/Dawson_Creek",
+   "countries": [
+    "CA"
+   ],
+   "coordinates": {
+    "latitude": 55.7667,
+    "longitude": -120.2333
+   },
+   "comment": "MST - BC (Dawson Cr, Ft St John)",
+   "windows": "US Mountain Standard Time"
+  },
+  {
+   "id": "America/Fort_Nelson",
+   "countries": [
+    "CA"
+   ],
+   "coordinates": {
+    "latitude": 58.8,
+    "longitude": -122.7
+   },
+   "comment": "MST - BC (Ft Nelson)",
+   "windows": "US Mountain Standard Time"
+  },
+  {
+   "id": "America/Whitehorse",
+   "countries": [
+    "CA"
+   ],
+   "coordinates": {
+    "latitude": 60.7167,
+    "longitude": -135.05
+   },
+   "comment": "MST - Yukon (east)",
+   "aliases": [
+    "Canada/Yukon"
+   ],
+   "windows": "Yukon Standard Time"
+  },
+  {
+   "id": "America/Dawson",
+   "countries": [
+    "CA"
+   ],
+   "coordinates": {
+    "latitude": 64.0667,
+    "longitude": -139.4167
+   },
+   "comment": "MST - Yukon (west)",
+   "windows": "Yukon Standard Time"
+  },
+  {
+   "id": "Europe/Zurich",
+   "countries": [
+    "CH",
+    "DE",
+    "LI"
+   ],
+   "coordinates": {
+    "latitude": 47.3833,
+    "longitude": 8.5333
+   },
+   "comment": "Büsingen",
+   "aliases": [
+    "Europe/Busingen",
+    "Europe/Vaduz"
+   ],
+   "windows": "W. Europe Standard Time"
+  },
+  {
+   "id": "Africa/Abidjan",
+   "countries": [
+    "CI",
+    "BF",
+    "GH",
+    "GM",
+    "GN",
+    "IS",
+    "ML",
+    "MR",
+    "SH",
+    "SL",
+    "SN",
+    "TG"
+   ],
+   "coordinates": {
+    "latitude": 5.3167,
+    "longitude": -4.0333
+   },
+   "aliases": [
+    "Africa/Accra",
+    "Africa/Bamako",
+    "Africa/Banjul",
+    "Africa/Conakry",
+    "Africa/Dakar",
+    "Africa/Freetown",
+    "Africa/Lome",
+    "Africa/Nouakchott",
+    "Africa/Ouagadougou",
+    "Africa/Timbuktu",
+    "Atlantic/Reykjavik",
+    "Atlantic/St_Helena",
+    "Iceland"
+   ],
+   "windows": "Greenwich Standard Time"
+  },
+  {
+   "id": "Pacific/Rarotonga",
+   "countries": [
+    "CK"
+   ],
+   "coordinates": {
+    "latitude": -21.2333,
+    "longitude": -159.7667
+   },
+   "windows": "Hawaiian Standard Time"
+  },
+  {
+   "id": "America/Santiago",
+   "countries": [
+    "CL"
+   ],
+   "coordinates": {
+    "latitude": -33.45,
+    "longitude": -70.6667
+   },
+   "comment": "most of Chile",
+   "aliases": [
+    "Chile/Continental"
+   ],
+   "windows": "Pacific SA Standard Time"
+  },
+  {
+   "id": "America/Coyhaique",
+   "countries": [
+    "CL"
+   ],
+   "coordinates": {
+    "latitude": -45.5667,
+    "longitude": -72.0667
+   },
+   "comment": "Aysén Region",
+   "windows": "Magallanes Standard Time"
+  },
+  {
+   "id": "America/Punta_Arenas",
+   "countries": [
+    "CL"
+   ],
+   "coordinates": {
+    "latitude": -53.15,
+    "longitude": -70.9167
+   },
+   "comment": "Magallanes Region",
+   "windows": "Magallanes Standard Time"
+  },
+  {
+   "id": "Pacific/Easter",
+   "countries": [
+    "CL"
+   ],
+   "coordinates": {
+    "latitude": -27.15,
+    "longitude": -109.4333
+   },
+   "comment": "Easter Island",
+   "aliases": [
+    "Chile/EasterIsland"
+   ],
+   "windows": "Easter Island Standard Time"
+  },
+  {
+   "id": "Asia/Shanghai",
+   "countries": [
+    "CN"
+   ],
+   "coordinates": {
+    "latitude": 31.2333,
+    "longitude": 121.4667
+   },
+   "comment": "Beijing Time",
+   "aliases": [
+    "Asia/Chongqing",
+    "Asia/Chungking",
+    "Asia/Harbin",
+    "PRC"
+   ],
+   "windows": "China Standard Time"
+  },
+  {
+   "id": "Asia/Urumqi",
+   "countries": [
+    "CN"
+   ],
+   "coordinates": {
+    "latitude": 43.8,
+    "longitude": 87.5833
+   },
+   "comment": "Xinjiang Time",
+   "aliases": [
+    "Asia/Kashgar"
+   ],
+   "windows": "Central Asia Standard Time"
+  },
+  {
+   "id": "America/Bogota",
+   "countries": [
+    "CO"
+   ],
+   "coordinates": {
+    "latitude": 4.6,
+    "longitude": -74.0833
+   },
+   "windows": "SA Pacific Standard Time"
+  },
+  {
+   "id": "America/Costa_Rica",
+   "countries": [
+    "CR"
+   ],
+   "coordinates": {
+    "latitude": 9.9333,
+    "longitude": -84.0833
+   },
+   "windows": "Central America Standard Time"
+  },
+  {
+   "id": "America/Havana",
+   "countries": [
+    "CU"
+   ],
+   "coordinates": {
+    "latitude": 23.1333,
+    "longitude": -82.3667
+   },
+   "aliases": [
+    "Cuba"
+   ],
+   "windows": "Cuba Standard Time"
+  },
+  {
+   "id": "Atlantic/Cape_Verde",
+   "countries": [
+    "CV"
+   ],
+   "coordinates": {
+    "latitude": 14.9167,
+    "longitude": -23.5167
+   },
+   "windows": "Cape Verde Standard Time"
+  },
+  {
+   "id": "Asia/Nicosia",
+   "countries": [
+    "CY"
+   ],
+   "coordinates": {
+    "latitude": 35.1667,
+    "longitude": 33.3667
+   },
+   "comment": "most of Cyprus",
+   "aliases": [
+    "Europe/Nicosia"
+   ],
+   "windows": "GTB Standard Time"
+  },
+  {
+   "id": "Asia/Famagusta",
+   "countries": [
+    "CY"
+   ],
+   "coordinates": {
+    "latitude": 35.1167,
+    "longitude": 33.95
+   },
+   "comment": "Northern Cyprus",
+   "windows": "GTB Standard Time"
+  },
+  {
+   "id": "Europe/Prague",
+   "countries": [
+    "CZ",
+    "SK"
+   ],
+   "coordinates": {
+    "latitude": 50.0833,
+    "longitude": 14.4333
+   },
+   "aliases": [
+    "Europe/Bratislava"
+   ],
+   "windows": "Central Europe Standard Time"
+  },
+  {
+   "id": "Europe/Berlin",
+   "countries": [
+    "DE",
+    "DK",
+    "NO",
+    "SE",
+    "SJ"
+   ],
+   "coordinates": {
+    "latitude": 52.5,
+    "longitude": 13.3667
+   },
+   "comment": "most of Germany",
+   "aliases": [
+    "Arctic/Longyearbyen",
+    "Atlantic/Jan_Mayen",
+    "Europe/Copenhagen",
+    "Europe/Oslo",
+    "Europe/Stockholm"
+   ],
+   "windows": "W. Europe Standard Time"
+  },
+  {
+   "id": "America/Santo_Domingo",
+   "countries": [
+    "DO"
+   ],
+   "coordinates": {
+    "latitude": 18.4667,
+    "longitude": -69.9
+   },
+   "windows": "SA Western Standard Time"
+  },
+  {
+   "id": "Africa/Algiers",
+   "countries": [
+    "DZ"
+   ],
+   "coordinates": {
+    "latitude": 36.7833,
+    "longitude": 3.05
+   },
+   "windows": "W. Central Africa Standard Time"
+  },
+  {
+   "id": "America/Guayaquil",
+   "countries": [
+    "EC"
+   ],
+   "coordinates": {
+    "latitude": -2.1667,
+    "longitude": -79.8333
+   },
+   "comment": "Ecuador (mainland)",
+   "windows": "SA Pacific Standard Time"
+  },
+  {
+   "id": "Pacific/Galapagos",
+   "countries": [
+    "EC"
+   ],
+   "coordinates": {
+    "latitude": -0.9,
+    "longitude": -89.6
+   },
+   "comment": "Galápagos Islands",
+   "windows": "Central America Standard Time"
+  },
+  {
+   "id": "Europe/Tallinn",
+   "countries": [
+    "EE"
+   ],
+   "coordinates": {
+    "latitude": 59.4167,
+    "longitude": 24.75
+   },
+   "windows": "FLE Standard Time"
+  },
+  {
+   "id": "Africa/Cairo",
+   "countries": [
+    "EG"
+   ],
+   "coordinates": {
+    "latitude": 30.05,
+    "longitude": 31.25
+   },
+   "aliases": [
+    "Egypt"
+   ],
+   "windows": "Egypt Standard Time"
+  },
+  {
+   "id": "Africa/El_Aaiun",
+   "countries": [
+    "EH"
+   ],
+   "coordinates": {
+    "latitude": 27.15,
+    "longitude": -13.2
+   },
+   "windows": "Morocco Standard Time"
+  },
+  {
+   "id": "Europe/Madrid",
+   "countries": [
+    "ES"
+   ],
+   "coordinates": {
+    "latitude": 40.4,
+    "longitude": -3.6833
+   },
+   "comment": "Spain (mainland)",
+   "windows": "Romance Standard Time"
+  },
+  {
+   "id": "Africa/Ceuta",
+   "countries": [
+    "ES"
+   ],
+   "coordinates": {
+    "latitude": 35.8833,
+    "longitude": -5.3167
+   },
+   "comment": "Ceuta, Melilla",
+   "windows": "Romance Standard Time"
+  },
+  {
+   "id": "Atlantic/Canary",
+   "countries": [
+    "ES"
+   ],
+   "coordinates": {
+    "latitude": 28.1,
+    "longitude": -15.4
+   },
+   "comment": "Canary Islands",
+   "windows": "GMT Standard Time"
+  },
+  {
+   "id": "Europe/Helsinki",
+   "countries": [
+    "FI",
+    "AX"
+   ],
+   "coordinates": {
+    "latitude": 60.1667,
+    "longitude": 24.9667
+   },
+   "aliases": [
+    "Europe/Mariehamn"
+   ],
+   "windows": "FLE Standard Time"
+  },
+  {
+   "id": "Pacific/Fiji",
+   "countries": [
+    "FJ"
+   ],
+   "coordinates": {
+    "latitude": -18.1333,
+    "longitude": 178.4167
+   },
+   "windows": "Fiji Standard Time"
+  },
+  {
+   "id": "Atlantic/Stanley",
+   "countries": [
+    "FK"
+   ],
+   "coordinates": {
+    "latitude": -51.7,
+    "longitude": -57.85
+   },
+   "windows": "SA Eastern Standard Time"
+  },
+  {
+   "id": "Pacific/Kosrae",
+   "countries": [
+    "FM"
+   ],
+   "coordinates": {
+    "latitude": 5.3167,
+    "longitude": 162.9833
+   },
+   "comment": "Kosrae",
+   "windows": "Central Pacific Standard Time"
+  },
+  {
+   "id": "Atlantic/Faroe",
+   "countries": [
+    "FO"
+   ],
+   "coordinates": {
+    "latitude": 62.0167,
+    "longitude": -6.7667
+   },
+   "aliases": [
+    "Atlantic/Faeroe"
+   ],
+   "windows": "GMT Standard Time"
+  },
+  {
+   "id": "Europe/Paris",
+   "countries": [
+    "FR",
+    "MC"
+   ],
+   "coordinates": {
+    "latitude": 48.8667,
+    "longitude": 2.3333
+   },
+   "aliases": [
+    "Europe/Monaco"
+   ],
+   "windows": "Romance Standard Time"
+  },
+  {
+   "id": "Europe/London",
+   "countries": [
+    "GB",
+    "GG",
+    "IM",
+    "JE"
+   ],
+   "coordinates": {
+    "latitude": 51.5083,
+    "longitude": -0.1253
+   },
+   "aliases": [
+    "Europe/Belfast",
+    "Europe/Guernsey",
+    "Europe/Isle_of_Man",
+    "Europe/Jersey",
+    "GB",
+    "GB-Eire"
+   ],
+   "windows": "GMT Standard Time"
+  },
+  {
+   "id": "Asia/Tbilisi",
+   "countries": [
+    "GE"
+   ],
+   "coordinates": {
+    "latitude": 41.7167,
+    "longitude": 44.8167
+   },
+   "windows": "Georgian Standard Time"
+  },
+  {
+   "id": "America/Cayenne",
+   "countries": [
+    "GF"
+   ],
+   "coordinates": {
+    "latitude": 4.9333,
+    "longitude": -52.3333
+   },
+   "windows": "SA Eastern Standard Time"
+  },
+  {
+   "id": "Europe/Gibraltar",
+   "countries": [
+    "GI"
+   ],
+   "coordinates": {
+    "latitude": 36.1333,
+    "longitude": -5.35
+   },
+   "windows": "W. Europe Standard Time"
+  },
+  {
+   "id": "America/Nuuk",
+   "countries": [
+    "GL"
+   ],
+   "coordinates": {
+    "latitude": 64.1833,
+    "longitude": -51.7333
+   },
+   "comment": "most of Greenland",
+   "aliases": [
+    "America/Godthab"
+   ],
+   "windows": "Greenland Standard Time"
+  },
+  {
+   "id": "America/Danmarkshavn",
+   "countries": [
+    "GL"
+   ],
+   "coordinates": {
+    "latitude": 76.7667,
+    "longitude": -18.6667
+   },
+   "comment": "National Park (east coast)",
+   "windows": "Greenwich Standard Time"
+  },
+  {
+   "id": "America/Scoresbysund",
+   "countries": [
+    "GL"
+   ],
+   "coordinates": {
+    "latitude": 70.4833,
+    "longitude": -21.9667
+   },
+   "comment": "Scoresbysund/Ittoqqortoormiit",
+   "windows": "Azores Standard Time"
+  },
+  {
+   "id": "America/Thule",
+   "countries": [
+    "GL"
+   ],
+   "coordinates": {
+    "latitude": 76.5667,
+    "longitude": -68.7833
+   },
+   "comment": "Thule/Pituffik",
+   "windows": "Atlantic Standard Time"
+  },
+  {
+   "id": "Europe/Athens",
+   "countries": [
+    "GR"
+   ],
+   "coordinates": {
+    "latitude": 37.9667,
+    "longitude": 23.7167
+   },
+   "aliases": [
+    "EET"
+   ],
+   "windows": "GTB Standard Time"
+  },
+  {
+   "id": "Atlantic/South_Georgia",
+   "countries": [
+    "GS"
+   ],
+   "coordinates": {
+    "latitude": -54.2667,
+    "longitude": -36.5333
+   },
+   "windows": "UTC-02"
+  },
+  {
+   "id": "America/Guatemala",
+   "countries": [
+    "GT"
+   ],
+   "coordinates": {
+    "latitude": 14.6333,
+    "longitude": -90.5167
+   },
+   "windows": "Central America Standard Time"
+  },
+  {
+   "id": "Pacific/Guam",
+   "countries": [
+    "GU",
+    "MP"
+   ],
+   "coordinates": {
+    "latitude": 13.4667,
+    "longitude": 144.75
+   },
+   "aliases": [
+    "Pacific/Saipan"
+   ],
+   "windows": "West Pacific Standard Time"
+  },
+  {
+   "id": "Africa/Bissau",
+   "countries": [
+    "GW"
+   ],
+   "coordinates": {
+    "latitude": 11.85,
+    "longitude": -15.5833
+   },
+   "windows": "Greenwich Standard Time"
+  },
+  {
+   "id": "America/Guyana",
+   "countries": [
+    "GY"
+   ],
+   "coordinates": {
+    "latitude": 6.8,
+    "longitude": -58.1667
+   },
+   "windows": "SA Western Standard Time"
+  },
+  {
+   "id": "Asia/Hong_Kong",
+   "countries": [
+    "HK"
+   ],
+   "coordinates": {
+    "latitude": 22.2833,
+    "longitude": 114.15
+   },
+   "aliases": [
+    "Hongkong"
+   ],
+   "windows": "China Standard Time"
+  },
+  {
+   "id": "America/Tegucigalpa",
+   "countries": [
+    "HN"
+   ],
+   "coordinates": {
+    "latitude": 14.1,
+    "longitude": -87.2167
+   },
+   "windows": "Central America Standard Time"
+  },
+  {
+   "id": "America/Port-au-Prince",
+   "countries": [
+    "HT"
+   ],
+   "coordinates": {
+    "latitude": 18.5333,
+    "longitude": -72.3333
+   },
+   "windows": "Haiti Standard Time"
+  },
+  {
+   "id": "Europe/Budapest",
+   "countries": [
+    "HU"
+   ],
+   "coordinates": {
+    "latitude": 47.5,
+    "longitude": 19.0833
+   },
+   "windows": "Central Europe Standard Time"
+  },
+  {
+   "id": "Asia/Jakarta",
+   "countries": [
+    "ID"
+   ],
+   "coordinates": {
+    "latitude": -6.1667,
+    "longitude": 106.8
+   },
+   "comment": "Java, Sumatra",
+   "windows": "SE Asia Standard Time"
+  },
+  {
+   "id": "Asia/Pontianak",
+   "countries": [
+    "ID"
+   ],
+   "coordinates": {
+    "latitude": -0.0333,
+    "longitude": 109.3333
+   },
+   "comment": "Borneo (west, central)",
+   "windows": "SE Asia Standard Time"
+  },
+  {
+   "id": "Asia/Makassar",
+   "countries": [
+    "ID"
+   ],
+   "coordinates": {
+    "latitude": -5.1167,
+    "longitude": 119.4
+   },
+   "comment": "Borneo (east, south), Sulawesi/Celebes, Bali, Nusa Tengarra, Timor (west)",
+   "aliases": [
+    "Asia/Ujung_Pandang"
+   ],
+   "windows": "Singapore Standard Time"
+  },
+  {
+   "id": "Asia/Jayapura",
+   "countries": [
+    "ID"
+   ],
+   "coordinates": {
+    "latitude": -2.5333,
+    "longitude": 140.7
+   },
+   "comment": "New Guinea (West Papua / Irian Jaya), Malukus/Moluccas",
+   "windows": "Tokyo Standard Time"
+  },
+  {
+   "id": "Europe/Dublin",
+   "countries": [
+    "IE"
+   ],
+   "coordinates": {
+    "latitude": 53.3333,
+    "longitude": -6.25
+   },
+   "aliases": [
+    "Eire"
+   ],
+   "windows": "GMT Standard Time"
+  },
+  {
+   "id": "Asia/Jerusalem",
+   "countries": [
+    "IL"
+   ],
+   "coordinates": {
+    "latitude": 31.7806,
+    "longitude": 35.2239
+   },
+   "aliases": [
+    "Asia/Tel_Aviv",
+    "Israel"
+   ],
+   "windows": "Israel Standard Time"
+  },
+  {
+   "id": "Asia/Kolkata",
+   "countries": [
+    "IN"
+   ],
+   "coordinates": {
+    "latitude": 22.5333,
+    "longitude": 88.3667
+   },
+   "aliases": [
+    "Asia/Calcutta"
+   ],
+   "windows": "India Standard Time"
+  },
+  {
+   "id": "Indian/Chagos",
+   "countries": [
+    "IO"
+   ],
+   "coordinates": {
+    "latitude": -7.3333,
+    "longitude": 72.4167
+   },
+   "windows": "Central Asia Standard Time"
+  },
+  {
+   "id": "Asia/Baghdad",
+   "countries": [
+    "IQ"
+   ],
+   "coordinates": {
+    "latitude": 33.35,
+    "longitude": 44.4167
+   },
+   "windows": "Arabic Standard Time"
+  },
+  {
+   "id": "Asia/Tehran",
+   "countries": [
+    "IR"
+   ],
+   "coordinates": {
+    "latitude": 35.6667,
+    "longitude": 51.4333
+   },
+   "aliases": [
+    "Iran"
+   ],
+   "windows": "Iran Standard Time"
+  },
+  {
+   "id": "Europe/Rome",
+   "countries": [
+    "IT",
+    "SM",
+    "VA"
+   ],
+   "coordinates": {
+    "latitude": 41.9,
+    "longitude": 12.4833
+   },
+   "aliases": [
+    "Europe/San_Marino",
+    "Europe/Vatican"
+   ],
+   "windows": "W. Europe Standard Time"
+  },
+  {
+   "id": "America/Jamaica",
+   "countries": [
+    "JM"
+   ],
+   "coordinates": {
+    "latitude": 17.9681,
+    "longitude": -76.7933
+   },
+   "aliases": [
+    "Jamaica"
+   ],
+   "windows": "SA Pacific Standard Time"
+  },
+  {
+   "id": "Asia/Amman",
+   "countries": [
+    "JO"
+   ],
+   "coordinates": {
+    "latitude": 31.95,
+    "longitude": 35.9333
+   },
+   "windows": "Jordan Standard Time"
+  },
+  {
+   "id": "Asia/Tokyo",
+   "countries": [
+    "JP",
+    "AU"
+   ],
+   "coordinates": {
+    "latitude": 35.6544,
+    "longitude": 139.7447
+   },
+   "comment": "Eyre Bird Observatory",
+   "aliases": [
+    "Japan"
+   ],
+   "windows": "Tokyo Standard Time"
+  },
+  {
+   "id": "Africa/Nairobi",
+   "countries": [
+    "KE",
+    "DJ",
+    "ER",
+    "ET",
+    "KM",
+    "MG",
+    "SO",
+    "TZ",
+    "UG",
+    "YT"
+   ],
+   "coordinates": {
+    "latitude": -1.2833,
+    "longitude": 36.8167
+   },
+   "aliases": [
+    "Africa/Addis_Ababa",
+    "Africa/Asmara",
+    "Africa/Asmera",
+    "Africa/Dar_es_Salaam",
+    "Africa/Djibouti",
+    "Africa/Kampala",
+    "Africa/Mogadishu",
+    "Indian/Antananarivo",
+    "Indian/Comoro",
+    "Indian/Mayotte"
+   ],
+   "windows": "E. Africa Standard Time"
+  },
+  {
+   "id": "Asia/Bishkek",
+   "countries": [
+    "KG"
+   ],
+   "coordinates": {
+    "latitude": 42.9,
+    "longitude": 74.6
+   },
+   "windows": "Central Asia Standard Time"
+  },
+  {
+   "id": "Pacific/Tarawa",
+   "countries": [
+    "KI",
+    "MH",
+    "TV",
+    "UM",
+    "WF"
+   ],
+   "coordinates": {
+    "latitude": 1.4167,
+    "longitude": 173
+   },
+   "comment": "Gilberts, Marshalls, Wake",
+   "aliases": [
+    "Pacific/Funafuti",
+    "Pacific/Majuro",
+    "Pacific/Wake",
+    "Pacific/Wallis"
+   ],
+   "windows": "UTC+12"
+  },
+  {
+   "id": "Pacific/Kanton",
+   "countries": [
+    "KI"
+   ],
+   "coordinates": {
+    "latitude": -2.7833,
+    "longitude": -171.7167
+   },
+   "comment": "Phoenix Islands",
+   "aliases": [
+    "Pacific/Enderbury"
+   ],
+   "windows": "UTC+13"
+  },
+  {
+   "id": "Pacific/Kiritimati",
+   "countries": [
+    "KI"
+   ],
+   "coordinates": {
+    "latitude": 1.8667,
+    "longitude": -157.3333
+   },
+   "comment": "Line Islands",
+   "windows": "Line Islands Standard Time"
+  },
+  {
+   "id": "Asia/Pyongyang",
+   "countries": [
+    "KP"
+   ],
+   "coordinates": {
+    "latitude": 39.0167,
+    "longitude": 125.75
+   },
+   "windows": "North Korea Standard Time"
+  },
+  {
+   "id": "Asia/Seoul",
+   "countries": [
+    "KR"
+   ],
+   "coordinates": {
+    "latitude": 37.55,
+    "longitude": 126.9667
+   },
+   "aliases": [
+    "ROK"
+   ],
+   "windows": "Korea Standard Time"
+  },
+  {
+   "id": "Asia/Almaty",
+   "countries": [
+    "KZ"
+   ],
+   "coordinates": {
+    "latitude": 43.25,
+    "longitude": 76.95
+   },
+   "comment": "most of Kazakhstan",
+   "windows": "West Asia Standard Time"
+  },
+  {
+   "id": "Asia/Qyzylorda",
+   "countries": [
+    "KZ"
+   ],
+   "coordinates": {
+    "latitude": 44.8,
+    "longitude": 65.4667
+   },
+   "comment": "Qyzylorda/Kyzylorda/Kzyl-Orda",
+   "windows": "Qyzylorda Standard Time"
+  },
+  {
+   "id": "Asia/Qostanay",
+   "countries": [
+    "KZ"
+   ],
+   "coordinates": {
+    "latitude": 53.2,
+    "longitude": 63.6167
+   },
+   "comment": "Qostanay/Kostanay/Kustanay",
+   "windows": "West Asia Standard Time"
+  },
+  {
+   "id": "Asia/Aqtobe",
+   "countries": [
+    "KZ"
+   ],
+   "coordinates": {
+    "latitude": 50.2833,
+    "longitude": 57.1667
+   },
+   "comment": "Aqtöbe/Aktobe",
+   "windows": "West Asia Standard Time"
+  },
+  {
+   "id": "Asia/Aqtau",
+   "countries": [
+    "KZ"
+   ],
+   "coordinates": {
+    "latitude": 44.5167,
+    "longitude": 50.2667
+   },
+   "comment": "Mangghystaū/Mankistau",
+   "windows": "West Asia Standard Time"
+  },
+  {
+   "id": "Asia/Atyrau",
+   "countries": [
+    "KZ"
+   ],
+   "coordinates": {
+    "latitude": 47.1167,
+    "longitude": 51.9333
+   },
+   "comment": "Atyraū/Atirau/Gur’yev",
+   "windows": "West Asia Standard Time"
+  },
+  {
+   "id": "Asia/Oral",
+   "countries": [
+    "KZ"
+   ],
+   "coordinates": {
+    "latitude": 51.2167,
+    "longitude": 51.35
+   },
+   "comment": "West Kazakhstan",
+   "windows": "West Asia Standard Time"
+  },
+  {
+   "id": "Asia/Beirut",
+   "countries": [
+    "LB"
+   ],
+   "coordinates": {
+    "latitude": 33.8833,
+    "longitude": 35.5
+   },
+   "windows": "Middle East Standard Time"
+  },
+  {
+   "id": "Asia/Colombo",
+   "countries": [
+    "LK"
+   ],
+   "coordinates": {
+    "latitude": 6.9333,
+    "longitude": 79.85
+   },
+   "windows": "Sri Lanka Standard Time"
+  },
+  {
+   "id": "Africa/Monrovia",
+   "countries": [
+    "LR"
+   ],
+   "coordinates": {
+    "latitude": 6.3,
+    "longitude": -10.7833
+   },
+   "windows": "Greenwich Standard Time"
+  },
+  {
+   "id": "Europe/Vilnius",
+   "countries": [
+    "LT"
+   ],
+   "coordinates": {
+    "latitude": 54.6833,
+    "longitude": 25.3167
+   },
+   "windows": "FLE Standard Time"
+  },
+  {
+   "id": "Europe/Riga",
+   "countries": [
+    "LV"
+   ],
+   "coordinates": {
+    "latitude": 56.95,
+    "longitude": 24.1
+   },
+   "windows": "FLE Standard Time"
+  },
+  {
+   "id": "Africa/Tripoli",
+   "countries": [
+    "LY"
+   ],
+   "coordinates": {
+    "latitude": 32.9,
+    "longitude": 13.1833
+   },
+   "aliases": [
+    "Libya"
+   ],
+   "windows": "Libya Standard Time"
+  },
+  {
+   "id": "Africa/Casablanca",
+   "countries": [
+    "MA"
+   ],
+   "coordinates": {
+    "latitude": 33.65,
+    "longitude": -7.5833
+   },
+   "windows": "Morocco Standard Time"
+  },
+  {
+   "id": "Europe/Chisinau",
+   "countries": [
+    "MD"
+   ],
+   "coordinates": {
+    "latitude": 47,
+    "longitude": 28.8333
+   },
+   "aliases": [
+    "Europe/Tiraspol"
+   ],
+   "windows": "E. Europe Standard Time"
+  },
+  {
+   "id": "Pacific/Kwajalein",
+   "countries": [
+    "MH"
+   ],
+   "coordinates": {
+    "latitude": 9.0833,
+    "longitude": 167.3333
+   },
+   "comment": "Kwajalein",
+   "aliases": [
+    "Kwajalein"
+   ],
+   "windows": "UTC+12"
+  },
+  {
+   "id": "Asia/Yangon",
+   "countries": [
+    "MM",
+    "CC"
+   ],
+   "coordinates": {
+    "latitude": 16.7833,
+    "longitude": 96.1667
+   },
+   "aliases": [
+    "Asia/Rangoon",
+    "Indian/Cocos"
+   ],
+   "windows": "Myanmar Standard Time"
+  },
+  {
+   "id": "Asia/Ulaanbaatar",
+   "countries": [
+    "MN"
+   ],
+   "coordinates": {
+    "latitude": 47.9167,
+    "longitude": 106.8833
+   },
+   "comment": "most of Mongolia",
+   "aliases": [
+    "Asia/Choibalsan",
+    "Asia/Ulan_Bator"
+   ],
+   "windows": "Ulaanbaatar Standard Time"
+  },
+  {
+   "id": "Asia/Hovd",
+   "countries": [
+    "MN"
+   ],
+   "coordinates": {
+    "latitude": 48.0167,
+    "longitude": 91.65
+   },
+   "comment": "Bayan-Ölgii, Hovd, Uvs",
+   "windows": "W. Mongolia Standard Time"
+  },
+  {
+   "id": "Asia/Macau",
+   "countries": [
+    "MO"
+   ],
+   "coordinates": {
+    "latitude": 22.1972,
+    "longitude": 113.5417
+   },
+   "aliases": [
+    "Asia/Macao"
+   ],
+   "windows": "China Standard Time"
+  },
+  {
+   "id": "America/Martinique",
+   "countries": [
+    "MQ"
+   ],
+   "coordinates": {
+    "latitude": 14.6,
+    "longitude": -61.0833
+   },
+   "windows": "SA Western Standard Time"
+  },
+  {
+   "id": "Europe/Malta",
+   "countries": [
+    "MT"
+   ],
+   "coordinates": {
+    "latitude": 35.9,
+    "longitude": 14.5167
+   },
+   "windows": "W. Europe Standard Time"
+  },
+  {
+   "id": "Indian/Mauritius",
+   "countries": [
+    "MU"
+   ],
+   "coordinates": {
+    "latitude": -20.1667,
+    "longitude": 57.5
+   },
+   "windows": "Mauritius Standard Time"
+  },
+  {
+   "id": "Indian/Maldives",
+   "countries": [
+    "MV",
+    "TF"
+   ],
+   "coordinates": {
+    "latitude": 4.1667,
+    "longitude": 73.5
+   },
+   "comment": "Kerguelen, St Paul I, Amsterdam I",
+   "aliases": [
+    "Indian/Kerguelen"
+   ],
+   "windows": "West Asia Standard Time"
+  },
+  {
+   "id": "America/Mexico_City",
+   "countries": [
+    "MX"
+   ],
+   "coordinates": {
+    "latitude": 19.4,
+    "longitude": -99.15
+   },
+   "comment": "Central Mexico",
+   "aliases": [
+    "Mexico/General"
+   ],
+   "windows": "Central Standard Time (Mexico)"
+  },
+  {
+   "id": "America/Cancun",
+   "countries": [
+    "MX"
+   ],
+   "coordinates": {
+    "latitude": 21.0833,
+    "longitude": -86.7667
+   },
+   "comment": "Quintana Roo",
+   "windows": "Eastern Standard Time (Mexico)"
+  },
+  {
+   "id": "America/Merida",
+   "countries": [
+    "MX"
+   ],
+   "coordinates": {
+    "latitude": 20.9667,
+    "longitude": -89.6167
+   },
+   "comment": "Campeche, Yucatán",
+   "windows": "Central Standard Time (Mexico)"
+  },
+  {
+   "id": "America/Monterrey",
+   "countries": [
+    "MX"
+   ],
+   "coordinates": {
+    "latitude": 25.6667,
+    "longitude": -100.3167
+   },
+   "comment": "Durango; Coahuila, Nuevo León, Tamaulipas (most areas)",
+   "windows": "Central Standard Time (Mexico)"
+  },
+  {
+   "id": "America/Matamoros",
+   "countries": [
+    "MX"
+   ],
+   "coordinates": {
+    "latitude": 25.8333,
+    "longitude": -97.5
+   },
+   "comment": "Coahuila, Nuevo León, Tamaulipas (US border)",
+   "windows": "Central Standard Time"
+  },
+  {
+   "id": "America/Chihuahua",
+   "countries": [
+    "MX"
+   ],
+   "coordinates": {
+    "latitude": 28.6333,
+    "longitude": -106.0833
+   },
+   "comment": "Chihuahua (most areas)",
+   "windows": "Central Standard Time (Mexico)"
+  },
+  {
+   "id": "America/Ciudad_Juarez",
+   "countries": [
+    "MX"
+   ],
+   "coordinates": {
+    "latitude": 31.7333,
+    "longitude": -106.4833
+   },
+   "comment": "Chihuahua (US border - west)",
+   "windows": "Mountain Standard Time"
+  },
+  {
+   "id": "America/Ojinaga",
+   "countries": [
+    "MX"
+   ],
+   "coordinates": {
+    "latitude": 29.5667,
+    "longitude": -104.4167
+   },
+   "comment": "Chihuahua (US border - east)",
+   "windows": "Central Standard Time"
+  },
+  {
+   "id": "America/Mazatlan",
+   "countries": [
+    "MX"
+   ],
+   "coordinates": {
+    "latitude": 23.2167,
+    "longitude": -106.4167
+   },
+   "comment": "Baja California Sur, Nayarit (most areas), Sinaloa",
+   "aliases": [
+    "Mexico/BajaSur"
+   ],
+   "windows": "Mountain Standard Time (Mexico)"
+  },
+  {
+   "id": "America/Bahia_Banderas",
+   "countries": [
+    "MX"
+   ],
+   "coordinates": {
+    "latitude": 20.8,
+    "longitude": -105.25
+   },
+   "comment": "Bahía de Banderas",
+   "windows": "Central Standard Time (Mexico)"
+  },
+  {
+   "id": "America/Hermosillo",
+   "countries": [
+    "MX"
+   ],
+   "coordinates": {
+    "latitude": 29.0667,
+    "longitude": -110.9667
+   },
+   "comment": "Sonora",
+   "windows": "US Mountain Standard Time"
+  },
+  {
+   "id": "America/Tijuana",
+   "countries": [
+    "MX"
+   ],
+   "coordinates": {
+    "latitude": 32.5333,
+    "longitude": -117.0167
+   },
+   "comment": "Baja California",
+   "aliases": [
+    "America/Ensenada",
+    "America/Santa_Isabel",
+    "Mexico/BajaNorte"
+   ],
+   "windows": "Pacific Standard Time (Mexico)"
+  },
+  {
+   "id": "Asia/Kuching",
+   "countries": [
+    "MY",
+    "BN"
+   ],
+   "coordinates": {
+    "latitude": 1.55,
+    "longitude": 110.3333
+   },
+   "comment": "Sabah, Sarawak",
+   "aliases": [
+    "Asia/Brunei"
+   ],
+   "windows": "Singapore Standard Time"
+  },
+  {
+   "id": "Africa/Maputo",
+   "countries": [
+    "MZ",
+    "BI",
+    "BW",
+    "CD",
+    "MW",
+    "RW",
+    "ZM",
+    "ZW"
+   ],
+   "coordinates": {
+    "latitude": -25.9667,
+    "longitude": 32.5833
+   },
+   "comment": "Central Africa Time",
+   "aliases": [
+    "Africa/Blantyre",
+    "Africa/Bujumbura",
+    "Africa/Gaborone",
+    "Africa/Harare",
+    "Africa/Kigali",
+    "Africa/Lubumbashi",
+    "Africa/Lusaka"
+   ],
+   "windows": "South Africa Standard Time"
+  },
+  {
+   "id": "Africa/Windhoek",
+   "countries": [
+    "NA"
+   ],
+   "coordinates": {
+    "latitude": -22.5667,
+    "longitude": 17.1
+   },
+   "windows": "Namibia Standard Time"
+  },
+  {
+   "id": "Pacific/Noumea",
+   "countries": [
+    "NC"
+   ],
+   "coordinates": {
+    "latitude": -22.2667,
+    "longitude": 166.45
+   },
+   "windows": "Central Pacific Standard Time"
+  },
+  {
+   "id": "Pacific/Norfolk",
+   "countries": [
+    "NF"
+   ],
+   "coordinates": {
+    "latitude": -29.05,
+    "longitude": 167.9667
+   },
+   "windows": "Norfolk Standard Time"
+  },
+  {
+   "id": "Africa/Lagos",
+   "countries": [
+    "NG",
+    "AO",
+    "BJ",
+    "CD",
+    "CF",
+    "CG",
+    "CM",
+    "GA",
+    "GQ",
+    "NE"
+   ],
+   "coordinates": {
+    "latitude": 6.45,
+    "longitude": 3.4
+   },
+   "comment": "West Africa Time",
+   "aliases": [
+    "Africa/Bangui",
+    "Africa/Brazzaville",
+    "Africa/Douala",
+    "Africa/Kinshasa",
+    "Africa/Libreville",
+    "Africa/Luanda",
+    "Africa/Malabo",
+    "Africa/Niamey",
+    "Africa/Porto-Novo"
+   ],
+   "windows": "W. Central Africa Standard Time"
+  },
+  {
+   "id": "America/Managua",
+   "countries": [
+    "NI"
+   ],
+   "coordinates": {
+    "latitude": 12.15,
+    "longitude": -86.2833
+   },
+   "windows": "Central America Standard Time"
+  },
+  {
+   "id": "Asia/Kathmandu",
+   "countries": [
+    "NP"
+   ],
+   "coordinates": {
+    "latitude": 27.7167,
+    "longitude": 85.3167
+   },
+   "aliases": [
+    "Asia/Katmandu"
+   ],
+   "windows": "Nepal Standard Time"
+  },
+  {
+   "id": "Pacific/Nauru",
+   "countries": [
+    "NR"
+   ],
+   "coordinates": {
+    "latitude": -0.5167,
+    "longitude": 166.9167
+   },
+   "windows": "UTC+12"
+  },
+  {
+   "id": "Pacific/Niue",
+   "countries": [
+    "NU"
+   ],
+   "coordinates": {
+    "latitude": -19.0167,
+    "longitude": -169.9167
+   },
+   "windows": "UTC-11"
+  },
+  {
+   "id": "Pacific/Auckland",
+   "countries": [
+    "NZ",
+    "AQ"
+   ],
+   "coordinates": {
+    "latitude": -36.8667,
+    "longitude": 174.7667
+   },
+   "comment": "New Zealand time",
+   "aliases": [
+    "Antarctica/McMurdo",
+    "Antarctica/South_Pole",
+    "NZ"
+   ],
+   "windows": "New Zealand Standard Time"
+  },
+  {
+   "id": "Pacific/Chatham",
+   "countries": [
+    "NZ"
+   ],
+   "coordinates": {
+    "latitude": -43.95,
+    "longitude": -176.55
+   },
+   "comment": "Chatham Islands",
+   "aliases": [
+    "NZ-CHAT"
+   ],
+   "windows": "Chatham Islands Standard Time"
+  },
+  {
+   "id": "America/Panama",
+   "countries": [
+    "PA",
+    "CA",
+    "KY"
+   ],
+   "coordinates": {
+    "latitude": 8.9667,
+    "longitude": -79.5333
+   },
+   "comment": "EST - ON (Atikokan), NU (Coral H)",
+   "aliases": [
+    "America/Atikokan",
+    "America/Cayman",
+    "America/Coral_Harbour",
+    "EST"
+   ],
+   "windows": "SA Pacific Standard Time"
+  },
+  {
+   "id": "America/Lima",
+   "countries": [
+    "PE"
+   ],
+   "coordinates": {
+    "latitude": -12.05,
+    "longitude": -77.05
+   },
+   "windows": "SA Pacific Standard Time"
+  },
+  {
+   "id": "Pacific/Tahiti",
+   "countries": [
+    "PF"
+   ],
+   "coordinates": {
+    "latitude": -17.5333,
+    "longitude": -149.5667
+   },
+   "comment": "Society Islands",
+   "windows": "Hawaiian Standard Time"
+  },
+  {
+   "id": "Pacific/Marquesas",
+   "countries": [
+    "PF"
+   ],
+   "coordinates": {
+    "latitude": -9,
+    "longitude": -139.5
+   },
+   "comment": "Marquesas Islands",
+   "windows": "Marquesas Standard Time"
+  },
+  {
+   "id": "Pacific/Gambier",
+   "countries": [
+    "PF"
+   ],
+   "coordinates": {
+    "latitude": -23.1333,
+    "longitude": -134.95
+   },
+   "comment": "Gambier Islands",
+   "windows": "UTC-09"
+  },
+  {
+   "id": "Pacific/Port_Moresby",
+   "countries": [
+    "PG",
+    "AQ",
+    "FM"
+   ],
+   "coordinates": {
+    "latitude": -9.5,
+    "longitude": 147.1667
+   },
+   "comment": "Papua New Guinea (most areas), Chuuk, Yap, Dumont d’Urville",
+   "aliases": [
+    "Antarctica/DumontDUrville",
+    "Pacific/Chuuk",
+    "Pacific/Truk",
+    "Pacific/Yap"
+   ],
+   "windows": "West Pacific Standard Time"
+  },
+  {
+   "id": "Pacific/Bougainville",
+   "countries": [
+    "PG"
+   ],
+   "coordinates": {
+    "latitude": -6.2167,
+    "longitude": 155.5667
+   },
+   "comment": "Bougainville",
+   "windows": "Bougainville Standard Time"
+  },
+  {
+   "id": "Asia/Manila",
+   "countries": [
+    "PH"
+   ],
+   "coordinates": {
+    "latitude": 14.5867,
+    "longitude": 120.9678
+   },
+   "windows": "Singapore Standard Time"
+  },
+  {
+   "id": "Asia/Karachi",
+   "countries": [
+    "PK"
+   ],
+   "coordinates": {
+    "latitude": 24.8667,
+    "longitude": 67.05
+   },
+   "windows": "Pakistan Standard Time"
+  },
+  {
+   "id": "Europe/Warsaw",
+   "countries": [
+    "PL"
+   ],
+   "coordinates": {
+    "latitude": 52.25,
+    "longitude": 21
+   },
+   "aliases": [
+    "Poland"
+   ],
+   "windows": "Central European Standard Time"
+  },
+  {
+   "id": "America/Miquelon",
+   "countries": [
+    "PM"
+   ],
+   "coordinates": {
+    "latitude": 47.05,
+    "longitude": -56.3333
+   },
+   "windows": "Saint Pierre Standard Time"
+  },
+  {
+   "id": "Pacific/Pitcairn",
+   "countries": [
+    "PN"
+   ],
+   "coordinates": {
+    "latitude": -25.0667,
+    "longitude": -130.0833
+   },
+   "windows": "UTC-08"
+  },
+  {
+   "id": "America/Puerto_Rico",
+   "countries": [
+    "PR",
+    "AG",
+    "CA",
+    "AI",
+    "AW",
+    "BL",
+    "BQ",
+    "CW",
+    "DM",
+    "GD",
+    "GP",
+    "KN",
+    "LC",
+    "MF",
+    "MS",
+    "SX",
+    "TT",
+    "VC",
+    "VG",
+    "VI"
+   ],
+   "coordinates": {
+    "latitude": 18.4683,
+    "longitude": -66.1061
+   },
+   "comment": "AST - QC (Lower North Shore)",
+   "aliases": [
+    "America/Anguilla",
+    "America/Antigua",
+    "America/Aruba",
+    "America/Blanc-Sablon",
+    "America/Curacao",
+    "America/Dominica",
+    "America/Grenada",
+    "America/Guadeloupe",
+    "America/Kralendijk",
+    "America/Lower_Princes",
+    "America/Marigot",
+    "America/Montserrat",
+    "America/Port_of_Spain",
+    "America/St_Barthelemy",
+    "America/St_Kitts",
+    "America/St_Lucia",
+    "America/St_Thomas",
+    "America/St_Vincent",
+    "America/Tortola",
+    "America/Virgin"
+   ],
+   "windows": "SA Western Standard Time"
+  },
+  {
+   "id": "Asia/Gaza",
+   "countries": [
+    "PS"
+   ],
+   "coordinates": {
+    "latitude": 31.5,
+    "longitude": 34.4667
+   },
+   "comment": "Gaza Strip",
+   "windows": "West Bank Standard Time"
+  },
+  {
+   "id": "Asia/Hebron",
+   "countries": [
+    "PS"
+   ],
+   "coordinates": {
+    "latitude": 31.5333,
+    "longitude": 35.095
+   },
+   "comment": "West Bank",
+   "windows": "West Bank Standard Time"
+  },
+  {
+   "id": "Europe/Lisbon",
+   "countries": [
+    "PT"
+   ],
+   "coordinates": {
+    "latitude": 38.7167,
+    "longitude": -9.1333
+   },
+   "comment": "Portugal (mainland)",
+   "aliases": [
+    "Portugal",
+    "WET"
+   ],
+   "windows": "GMT Standard Time"
+  },
+  {
+   "id": "Atlantic/Madeira",
+   "countries": [
+    "PT"
+   ],
+   "coordinates": {
+    "latitude": 32.6333,
+    "longitude": -16.9
+   },
+   "comment": "Madeira Islands",
+   "windows": "GMT Standard Time"
+  },
+  {
+   "id": "Atlantic/Azores",
+   "countries": [
+    "PT"
+   ],
+   "coordinates": {
+    "latitude": 37.7333,
+    "longitude": -25.6667
+   },
+   "comment": "Azores",
+   "windows": "Azores Standard Time"
+  },
+  {
+   "id": "Pacific/Palau",
+   "countries": [
+    "PW"
+   ],
+   "coordinates": {
+    "latitude": 7.3333,
+    "longitude": 134.4833
+   },
+   "windows": "Tokyo Standard Time"
+  },
+  {
+   "id": "America/Asuncion",
+   "countries": [
+    "PY"
+   ],
+   "coordinates": {
+    "latitude": -25.2667,
+    "longitude": -57.6667
+   },
+   "windows": "Paraguay Standard Time"
+  },
+  {
+   "id": "Asia/Qatar",
+   "countries": [
+    "QA",
+    "BH"
+   ],
+   "coordinates": {
+    "latitude": 25.2833,
+    "longitude": 51.5333
+   },
+   "aliases": [
+    "Asia/Bahrain"
+   ],
+   "windows": "Arab Standard Time"
+  },
+  {
+   "id": "Europe/Bucharest",
+   "countries": [
+    "RO"
+   ],
+   "coordinates": {
+    "latitude": 44.4333,
+    "longitude": 26.1
+   },
+   "windows": "GTB Standard Time"
+  },
+  {
+   "id": "Europe/Belgrade",
+   "countries": [
+    "RS",
+    "BA",
+    "HR",
+    "ME",
+    "MK",
+    "SI",
+    "XK"
+   ],
+   "coordinates": {
+    "latitude": 44.8333,
+    "longitude": 20.5
+   },
+   "aliases": [
+    "Europe/Ljubljana",
+    "Europe/Podgorica",
+    "Europe/Sarajevo",
+    "Europe/Skopje",
+    "Europe/Zagreb"
+   ],
+   "windows": "Central Europe Standard Time"
+  },
+  {
+   "id": "Europe/Kaliningrad",
+   "countries": [
+    "RU"
+   ],
+   "coordinates": {
+    "latitude": 54.7167,
+    "longitude": 20.5
+   },
+   "comment": "MSK-01 - Kaliningrad",
+   "windows": "Kaliningrad Standard Time"
+  },
+  {
+   "id": "Europe/Moscow",
+   "countries": [
+    "RU"
+   ],
+   "coordinates": {
+    "latitude": 55.7558,
+    "longitude": 37.6178
+   },
+   "comment": "MSK+00 - Moscow area",
+   "aliases": [
+    "W-SU"
+   ],
+   "windows": "Russian Standard Time"
+  },
+  {
+   "id": "Europe/Simferopol",
+   "countries": [
+    "RU",
+    "UA"
+   ],
+   "coordinates": {
+    "latitude": 44.95,
+    "longitude": 34.1
+   },
+   "comment": "Crimea",
+   "windows": "Russian Standard Time"
+  },
+  {
+   "id": "Europe/Kirov",
+   "countries": [
+    "RU"
+   ],
+   "coordinates": {
+    "latitude": 58.6,
+    "longitude": 49.65
+   },
+   "comment": "MSK+00 - Kirov",
+   "windows": "Russian Standard Time"
+  },
+  {
+   "id": "Europe/Volgograd",
+   "countries": [
+    "RU"
+   ],
+   "coordinates": {
+    "latitude": 48.7333,
+    "longitude": 44.4167
+   },
+   "comment": "MSK+00 - Volgograd",
+   "windows": "Volgograd Standard Time"
+  },
+  {
+   "id": "Europe/Astrakhan",
+   "countries": [
+    "RU"
+   ],
+   "coordinates": {
+    "latitude": 46.35,
+    "longitude": 48.05
+   },
+   "comment": "MSK+01 - Astrakhan",
+   "windows": "Astrakhan Standard Time"
+  },
+  {
+   "id": "Europe/Saratov",
+   "countries": [
+    "RU"
+   ],
+   "coordinates": {
+    "latitude": 51.5667,
+    "longitude": 46.0333
+   },
+   "comment": "MSK+01 - Saratov",
+   "windows": "Saratov Standard Time"
+  },
+  {
+   "id": "Europe/Ulyanovsk",
+   "countries": [
+    "RU"
+   ],
+   "coordinates": {
+    "latitude": 54.3333,
+    "longitude": 48.4
+   },
+   "comment": "MSK+01 - Ulyanovsk",
+   "windows": "Astrakhan Standard Time"
+  },
+  {
+   "id": "Europe/Samara",
+   "countries": [
+    "RU"
+   ],
+   "coordinates": {
+    "latitude": 53.2,
+    "longitude": 50.15
+   },
+   "comment": "MSK+01 - Samara, Udmurtia",
+   "windows": "Russia Time Zone 3"
+  },
+  {
+   "id": "Asia/Yekaterinburg",
+   "countries": [
+    "RU"
+   ],
+   "coordinates": {
+    "latitude": 56.85,
+    "longitude": 60.6
+   },
+   "comment": "MSK+02 - Urals",
+   "windows": "Ekaterinburg Standard Time"
+  },
+  {
+   "id": "Asia/Omsk",
+   "countries": [
+    "RU"
+   ],
+   "coordinates": {
+    "latitude": 55,
+    "longitude": 73.4
+   },
+   "comment": "MSK+03 - Omsk",
+   "windows": "Omsk Standard Time"
+  },
+  {
+   "id": "Asia/Novosibirsk",
+   "countries": [
+    "RU"
+   ],
+   "coordinates": {
+    "latitude": 55.0333,
+    "longitude": 82.9167
+   },
+   "comment": "MSK+04 - Novosibirsk",
+   "windows": "N. Central Asia Standard Time"
+  },
+  {
+   "id": "Asia/Barnaul",
+   "countries": [
+    "RU"
+   ],
+   "coordinates": {
+    "latitude": 53.3667,
+    "longitude": 83.75
+   },
+   "comment": "MSK+04 - Altai",
+   "windows": "Altai Standard Time"
+  },
+  {
+   "id": "Asia/Tomsk",
+   "countries": [
+    "RU"
+   ],
+   "coordinates": {
+    "latitude": 56.5,
+    "longitude": 84.9667
+   },
+   "comment": "MSK+04 - Tomsk",
+   "windows": "Tomsk Standard Time"
+  },
+  {
+   "id": "Asia/Novokuznetsk",
+   "countries": [
+    "RU"
+   ],
+   "coordinates": {
+    "latitude": 53.75,
+    "longitude": 87.1167
+   },
+   "comment": "MSK+04 - Kemerovo",
+   "windows": "North Asia Standard Time"
+  },
+  {
+   "id": "Asia/Krasnoyarsk",
+   "countries": [
+    "RU"
+   ],
+   "coordinates": {
+    "latitude": 56.0167,
+    "longitude": 92.8333
+   },
+   "comment": "MSK+04 - Krasnoyarsk area",
+   "windows": "North Asia Standard Time"
+  },
+  {
+   "id": "Asia/Irkutsk",
+   "countries": [
+    "RU"
+   ],
+   "coordinates": {
+    "latitude": 52.2667,
+    "longitude": 104.3333
+   },
+   "comment": "MSK+05 - Irkutsk, Buryatia",
+   "windows": "North Asia East Standard Time"
+  },
+  {
+   "id": "Asia/Chita",
+   "countries": [
+    "RU"
+   ],
+   "coordinates": {
+    "latitude": 52.05,
+    "longitude": 113.4667
+   },
+   "comment": "MSK+06 - Zabaykalsky",
+   "windows": "Transbaikal Standard Time"
+  },
+  {
+   "id": "Asia/Yakutsk",
+   "countries": [
+    "RU"
+   ],
+   "coordinates": {
+    "latitude": 62,
+    "longitude": 129.6667
+   },
+   "comment": "MSK+06 - Lena River",
+   "windows": "Yakutsk Standard Time"
+  },
+  {
+   "id": "Asia/Khandyga",
+   "countries": [
+    "RU"
+   ],
+   "coordinates": {
+    "latitude": 62.6564,
+    "longitude": 135.5539
+   },
+   "comment": "MSK+06 - Tomponsky, Ust-Maysky",
+   "windows": "Yakutsk Standard Time"
+  },
+  {
+   "id": "Asia/Vladivostok",
+   "countries": [
+    "RU"
+   ],
+   "coordinates": {
+    "latitude": 43.1667,
+    "longitude": 131.9333
+   },
+   "comment": "MSK+07 - Amur River",
+   "windows": "Vladivostok Standard Time"
+  },
+  {
+   "id": "Asia/Ust-Nera",
+   "countries": [
+    "RU"
+   ],
+   "coordinates": {
+    "latitude": 64.5603,
+    "longitude": 143.2267
+   },
+   "comment": "MSK+07 - Oymyakonsky",
+   "windows": "Vladivostok Standard Time"
+  },
+  {
+   "id": "Asia/Magadan",
+   "countries": [
+    "RU"
+   ],
+   "coordinates": {
+    "latitude": 59.5667,
+    "longitude": 150.8
+   },
+   "comment": "MSK+08 - Magadan",
+   "windows": "Magadan Standard Time"
+  },
+  {
+   "id": "Asia/Sakhalin",
+   "countries": [
+    "RU"
+   ],
+   "coordinates": {
+    "latitude": 46.9667,
+    "longitude": 142.7
+   },
+   "comment": "MSK+08 - Sakhalin Island",
+   "windows": "Sakhalin Standard Time"
+  },
+  {
+   "id": "Asia/Srednekolymsk",
+   "countries": [
+    "RU"
+   ],
+   "coordinates": {
+    "latitude": 67.4667,
+    "longitude": 153.7167
+   },
+   "comment": "MSK+08 - Sakha (E), N Kuril Is",
+   "windows": "Russia Time Zone 10"
+  },
+  {
+   "id": "Asia/Kamchatka",
+   "countries": [
+    "RU"
+   ],
+   "coordinates": {
+    "latitude": 53.0167,
+    "longitude": 158.65
+   },
+   "comment": "MSK+09 - Kamchatka",
+   "windows": "Russia Time Zone 11"
+  },
+  {
+   "id": "Asia/Anadyr",
+   "countries": [
+    "RU"
+   ],
+   "coordinates": {
+    "latitude": 64.75,
+    "longitude": 177.4833
+   },
+   "comment": "MSK+09 - Bering Sea",
+   "windows": "Russia Time Zone 11"
+  },
+  {
+   "id": "Asia/Riyadh",
+   "countries": [
+    "SA",
+    "AQ",
+    "KW",
+    "YE"
+   ],
+   "coordinates": {
+    "latitude": 24.6333,
+    "longitude": 46.7167
+   },
+   "comment": "Syowa",
+   "aliases": [
+    "Antarctica/Syowa",
+    "Asia/Aden",
+    "Asia/Kuwait"
+   ],
+   "windows": "Arab Standard Time"
+  },
+  {
+   "id": "Pacific/Guadalcanal",
+   "countries": [
+    "SB",
+    "FM"
+   ],
+   "coordinates": {
+    "latitude": -9.5333,
+    "longitude": 160.2
+   },
+   "comment": "Pohnpei",
+   "aliases": [
+    "Pacific/Pohnpei",
+    "Pacific/Ponape"
+   ],
+   "windows": "Central Pacific Standard Time"
+  },
+  {
+   "id": "Africa/Khartoum",
+   "countries": [
+    "SD"
+   ],
+   "coordinates": {
+    "latitude": 15.6,
+    "longitude": 32.5333
+   },
+   "windows": "Sudan Standard Time"
+  },
+  {
+   "id": "Asia/Singapore",
+   "countries": [
+    "SG",
+    "AQ",
+    "MY"
+   ],
+   "coordinates": {
+    "latitude": 1.2833,
+    "longitude": 103.85
+   },
+   "comment": "peninsular Malaysia, Concordia",
+   "aliases": [
+    "Asia/Kuala_Lumpur",
+    "Singapore"
+   ],
+   "windows": "Singapore Standard Time"
+  },
+  {
+   "id": "America/Paramaribo",
+   "countries": [
+    "SR"
+   ],
+   "coordinates": {
+    "latitude": 5.8333,
+    "longitude": -55.1667
+   },
+   "windows": "SA Eastern Standard Time"
+  },
+  {
+   "id": "Africa/Juba",
+   "countries": [
+    "SS"
+   ],
+   "coordinates": {
+    "latitude": 4.85,
+    "longitude": 31.6167
+   },
+   "windows": "South Sudan Standard Time"
+  },
+  {
+   "id": "Africa/Sao_Tome",
+   "countries": [
+    "ST"
+   ],
+   "coordinates": {
+    "latitude": 0.3333,
+    "longitude": 6.7333
+   },
+   "windows": "Sao Tome Standard Time"
+  },
+  {
+   "id": "America/El_Salvador",
+   "countries": [
+    "SV"
+   ],
+   "coordinates": {
+    "latitude": 13.7,
+    "longitude": -89.2
+   },
+   "windows": "Central America Standard Time"
+  },
+  {
+   "id": "Asia/Damascus",
+   "countries": [
+    "SY"
+   ],
+   "coordinates": {
+    "latitude": 33.5,
+    "longitude": 36.3
+   },
+   "windows": "Syria Standard Time"
+  },
+  {
+   "id": "America/Grand_Turk",
+   "countries": [
+    "TC"
+   ],
+   "coordinates": {
+    "latitude": 21.4667,
+    "longitude": -71.1333
+   },
+   "windows": "Turks And Caicos Standard Time"
+  },
+  {
+   "id": "Africa/Ndjamena",
+   "countries": [
+    "TD"
+   ],
+   "coordinates": {
+    "latitude": 12.1167,
+    "longitude": 15.05
+   },
+   "windows": "W. Central Africa Standard Time"
+  },
+  {
+   "id": "Asia/Bangkok",
+   "countries": [
+    "TH",
+    "CX",
+    "KH",
+    "LA",
+    "VN"
+   ],
+   "coordinates": {
+    "latitude": 13.75,
+    "longitude": 100.5167
+   },
+   "comment": "north Vietnam",
+   "aliases": [
+    "Asia/Phnom_Penh",
+    "Asia/Vientiane",
+    "Indian/Christmas"
+   ],
+   "windows": "SE Asia Standard Time"
+  },
+  {
+   "id": "Asia/Dushanbe",
+   "countries": [
+    "TJ"
+   ],
+   "coordinates": {
+    "latitude": 38.5833,
+    "longitude": 68.8
+   },
+   "windows": "West Asia Standard Time"
+  },
+  {
+   "id": "Pacific/Fakaofo",
+   "countries": [
+    "TK"
+   ],
+   "coordinates": {
+    "latitude": -9.3667,
+    "longitude": -171.2333
+   },
+   "windows": "UTC+13"
+  },
+  {
+   "id": "Asia/Dili",
+   "countries": [
+    "TL"
+   ],
+   "coordinates": {
+    "latitude": -8.55,
+    "longitude": 125.5833
+   },
+   "windows": "Tokyo Standard Time"
+  },
+  {
+   "id": "Asia/Ashgabat",
+   "countries": [
+    "TM"
+   ],
+   "coordinates": {
+    "latitude": 37.95,
+    "longitude": 58.3833
+   },
+   "aliases": [
+    "Asia/Ashkhabad"
+   ],
+   "windows": "West Asia Standard Time"
+  },
+  {
+   "id": "Africa/Tunis",
+   "countries": [
+    "TN"
+   ],
+   "coordinates": {
+    "latitude": 36.8,
+    "longitude": 10.1833
+   },
+   "windows": "W. Central Africa Standard Time"
+  },
+  {
+   "id": "Pacific/Tongatapu",
+   "countries": [
+    "TO"
+   ],
+   "coordinates": {
+    "latitude": -21.1333,
+    "longitude": -175.2
+   },
+   "windows": "Tonga Standard Time"
+  },
+  {
+   "id": "Europe/Istanbul",
+   "countries": [
+    "TR"
+   ],
+   "coordinates": {
+    "latitude": 41.0167,
+    "longitude": 28.9667
+   },
+   "aliases": [
+    "Asia/Istanbul",
+    "Turkey"
+   ],
+   "windows": "Turkey Standard Time"
+  },
+  {
+   "id": "Asia/Taipei",
+   "countries": [
+    "TW"
+   ],
+   "coordinates": {
+    "latitude": 25.05,
+    "longitude": 121.5
+   },
+   "aliases": [
+    "ROC"
+   ],
+   "windows": "Taipei Standard Time"
+  },
+  {
+   "id": "Europe/Kyiv",
+   "countries": [
+    "UA"
+   ],
+   "coordinates": {
+    "latitude": 50.4333,
+    "longitude": 30.5167
+   },
+   "comment": "most of Ukraine",
+   "aliases": [
+    "Europe/Kiev",
+    "Europe/Uzhgorod",
+    "Europe/Zaporozhye"
+   ],
+   "windows": "FLE Standard Time"
+  },
+  {
+   "id": "America/New_York",
+   "countries": [
+    "US"
+   ],
+   "coordinates": {
+    "latitude": 40.7142,
+    "longitude": -74.0064
+   },
+   "comment": "Eastern (most areas)",
+   "aliases": [
+    "US/Eastern"
+   ],
+   "windows": "Eastern Standard Time"
+  },
+  {
+   "id": "America/Detroit",
+   "countries": [
+    "US"
+   ],
+   "coordinates": {
+    "latitude": 42.3314,
+    "longitude": -83.0458
+   },
+   "comment": "Eastern - MI (most areas)",
+   "aliases": [
+    "US/Michigan"
+   ],
+   "windows": "Eastern Standard Time"
+  },
+  {
+   "id": "America/Kentucky/Louisville",
+   "countries": [
+    "US"
+   ],
+   "coordinates": {
+    "latitude": 38.2542,
+    "longitude": -85.7594
+   },
+   "comment": "Eastern - KY (Louisville area)",
+   "aliases": [
+    "America/Louisville"
+   ],
+   "windows": "Eastern Standard Time"
+  },
+  {
+   "id": "America/Kentucky/Monticello",
+   "countries": [
+    "US"
+   ],
+   "coordinates": {
+    "latitude": 36.8297,
+    "longitude": -84.8492
+   },
+   "comment": "Eastern - KY (Wayne)",
+   "windows": "Eastern Standard Time"
+  },
+  {
+   "id": "America/Indiana/Indianapolis",
+   "countries": [
+    "US"
+   ],
+   "coordinates": {
+    "latitude": 39.7683,
+    "longitude": -86.1581
+   },
+   "comment": "Eastern - IN (most areas)",
+   "aliases": [
+    "America/Fort_Wayne",
+    "America/Indianapolis",
+    "US/East-Indiana"
+   ],
+   "windows": "US Eastern Standard Time"
+  },
+  {
+   "id": "America/Indiana/Vincennes",
+   "countries": [
+    "US"
+   ],
+   "coordinates": {
+    "latitude": 38.6772,
+    "longitude": -87.5286
+   },
+   "comment": "Eastern - IN (Da, Du, K, Mn)",
+   "windows": "Eastern Standard Time"
+  },
+  {
+   "id": "America/Indiana/Winamac",
+   "countries": [
+    "US"
+   ],
+   "coordinates": {
+    "latitude": 41.0514,
+    "longitude": -86.6031
+   },
+   "comment": "Eastern - IN (Pulaski)",
+   "windows": "Eastern Standard Time"
+  },
+  {
+   "id": "America/Indiana/Marengo",
+   "countries": [
+    "US"
+   ],
+   "coordinates": {
+    "latitude": 38.3756,
+    "longitude": -86.3447
+   },
+   "comment": "Eastern - IN (Crawford)",
+   "windows": "US Eastern Standard Time"
+  },
+  {
+   "id": "America/Indiana/Petersburg",
+   "countries": [
+    "US"
+   ],
+   "coordinates": {
+    "latitude": 38.4919,
+    "longitude": -87.2786
+   },
+   "comment": "Eastern - IN (Pike)",
+   "windows": "Eastern Standard Time"
+  },
+  {
+   "id": "America/Indiana/Vevay",
+   "countries": [
+    "US"
+   ],
+   "coordinates": {
+    "latitude": 38.7478,
+    "longitude": -85.0672
+   },
+   "comment": "Eastern - IN (Switzerland)",
+   "windows": "US Eastern Standard Time"
+  },
+  {
+   "id": "America/Chicago",
+   "countries": [
+    "US"
+   ],
+   "coordinates": {
+    "latitude": 41.85,
+    "longitude": -87.65
+   },
+   "comment": "Central (most areas)",
+   "aliases": [
+    "US/Central"
+   ],
+   "windows": "Central Standard Time"
+  },
+  {
+   "id": "America/Indiana/Tell_City",
+   "countries": [
+    "US"
+   ],
+   "coordinates": {
+    "latitude": 37.9531,
+    "longitude": -86.7614
+   },
+   "comment": "Central - IN (Perry)",
+   "windows": "Central Standard Time"
+  },
+  {
+   "id": "America/Indiana/Knox",
+   "countries": [
+    "US"
+   ],
+   "coordinates": {
+    "latitude": 41.2958,
+    "longitude": -86.625
+   },
+   "comment": "Central - IN (Starke)",
+   "aliases": [
+    "America/Knox_IN",
+    "US/Indiana-Starke"
+   ],
+   "windows": "Central Standard Time"
+  },
+  {
+   "id": "America/Menominee",
+   "countries": [
+    "US"
+   ],
+   "coordinates": {
+    "latitude": 45.1078,
+    "longitude": -87.6142
+   },
+   "comment": "Central - MI (Wisconsin border)",
+   "windows": "Central Standard Time"
+  },
+  {
+   "id": "America/North_Dakota/Center",
+   "countries": [
+    "US"
+   ],
+   "coordinates": {
+    "latitude": 47.1164,
+    "longitude": -101.2992
+   },
+   "comment": "Central - ND (Oliver)",
+   "windows": "Central Standard Time"
+  },
+  {
+   "id": "America/North_Dakota/New_Salem",
+   "countries": [
+    "US"
+   ],
+   "coordinates": {
+    "latitude": 46.845,
+    "longitude": -101.4108
+   },
+   "comment": "Central - ND (Morton rural)",
+   "windows": "Central Standard Time"
+  },
+  {
+   "id": "America/North_Dakota/Beulah",
+   "countries": [
+    "US"
+   ],
+   "coordinates": {
+    "latitude": 47.2642,
+    "longitude": -101.7778
+   },
+   "comment": "Central - ND (Mercer)",
+   "windows": "Central Standard Time"
+  },
+  {
+   "id": "America/Denver",
+   "countries": [
+    "US"
+   ],
+   "coordinates": {
+    "latitude": 39.7392,
+    "longitude": -104.9842
+   },
+   "comment": "Mountain (most areas)",
+   "aliases": [
+    "America/Shiprock",
+    "Navajo",
+    "US/Mountain"
+   ],
+   "windows": "Mountain Standard Time"
+  },
+  {
+   "id": "America/Boise",
+   "countries": [
+    "US"
+   ],
+   "coordinates": {
+    "latitude": 43.6136,
+    "longitude": -116.2025
+   },
+   "comment": "Mountain - ID (south), OR (east)",
+   "windows": "Mountain Standard Time"
+  },
+  {
+   "id": "America/Phoenix",
+   "countries": [
+    "US",
+    "CA"
+   ],
+   "coordinates": {
+    "latitude": 33.4483,
+    "longitude": -112.0733
+   },
+   "comment": "MST - AZ (most areas), Creston BC",
+   "aliases": [
+    "America/Creston",
+    "MST",
+    "US/Arizona"
+   ],
+   "windows": "US Mountain Standard Time"
+  },
+  {
+   "id": "America/Los_Angeles",
+   "countries": [
+    "US"
+   ],
+   "coordinates": {
+    "latitude": 34.0522,
+    "longitude": -118.2428
+   },
+   "comment": "Pacific",
+   "aliases": [
+    "US/Pacific"
+   ],
+   "windows": "Pacific Standard Time"
+  },
+  {
+   "id": "America/Anchorage",
+   "countries": [
+    "US"
+   ],
+   "coordinates": {
+    "latitude": 61.2181,
+    "longitude": -149.9003
+   },
+   "comment": "Alaska (most areas)",
+   "aliases": [
+    "US/Alaska"
+   ],
+   "windows": "Alaskan Standard Time"
+  },
+  {
+   "id": "America/Juneau",
+   "countries": [
+    "US"
+   ],
+   "coordinates": {
+    "latitude": 58.3019,
+    "longitude": -134.4197
+   },
+   "comment": "Alaska - Juneau area",
+   "windows": "Alaskan Standard Time"
+  },
+  {
+   "id": "America/Sitka",
+   "countries": [
+    "US"
+   ],
+   "coordinates": {
+    "latitude": 57.1764,
+    "longitude": -135.3019
+   },
+   "comment": "Alaska - Sitka area",
+   "windows": "Alaskan Standard Time"
+  },
+  {
+   "id": "America/Metlakatla",
+   "countries": [
+    "US"
+   ],
+   "coordinates": {
+    "latitude": 55.1269,
+    "longitude": -131.5764
+   },
+   "comment": "Alaska - Annette Island",
+   "windows": "Alaskan Standard Time"
+  },
+  {
+   "id": "America/Yakutat",
+   "countries": [
+    "US"
+   ],
+   "coordinates": {
+    "latitude": 59.5469,
+    "longitude": -139.7272
+   },
+   "comment": "Alaska - Yakutat",
+   "windows": "Alaskan Standard Time"
+  },
+  {
+   "id": "America/Nome",
+   "countries": [
+    "US"
+   ],
+   "coordinates": {
+    "latitude": 64.5011,
+    "longitude": -165.4064
+   },
+   "comment": "Alaska (west)",
+   "windows": "Alaskan Standard Time"
+  },
+  {
+   "id": "America/Adak",
+   "countries": [
+    "US"
+   ],
+   "coordinates": {
+    "latitude": 51.88,
+    "longitude": -176.6581
+   },
+   "comment": "Alaska - western Aleutians",
+   "aliases": [
+    "America/Atka",
+    "US/Aleutian"
+   ],
+   "windows": "Aleutian Standard Time"
+  },
+  {
+   "id": "Pacific/Honolulu",
+   "countries": [
+    "US"
+   ],
+   "coordinates": {
+    "latitude": 21.3069,
+    "longitude": -157.8583
+   },
+   "comment": "Hawaii",
+   "aliases": [
+    "HST",
+    "Pacific/Johnston",
+    "US/Hawaii"
+   ],
+   "windows": "Hawaiian Standard Time"
+  },
+  {
+   "id": "America/Montevideo",
+   "countries": [
+    "UY"
+   ],
+   "coordinates": {
+    "latitude": -34.9092,
+    "longitude": -56.2125
+   },
+   "windows": "Montevideo Standard Time"
+  },
+  {
+   "id": "Asia/Samarkand",
+   "countries": [
+    "UZ"
+   ],
+   "coordinates": {
+    "latitude": 39.6667,
+    "longitude": 66.8
+   },
+   "comment": "Uzbekistan (west)",
+   "windows": "West Asia Standard Time"
+  },
+  {
+   "id": "Asia/Tashkent",
+   "countries": [
+    "UZ"
+   ],
+   "coordinates": {
+    "latitude": 41.3333,
+    "longitude": 69.3
+   },
+   "comment": "Uzbekistan (east)",
+   "windows": "West Asia Standard Time"
+  },
+  {
+   "id": "America/Caracas",
+   "countries": [
+    "VE"
+   ],
+   "coordinates": {
+    "latitude": 10.5,
+    "longitude": -66.9333
+   },
+   "windows": "Venezuela Standard Time"
+  },
+  {
+   "id": "Asia/Ho_Chi_Minh",
+   "countries": [
+    "VN"
+   ],
+   "coordinates": {
+    "latitude": 10.75,
+    "longitude": 106.6667
+   },
+   "comment": "south Vietnam",
+   "aliases": [
+    "Asia/Saigon"
+   ],
+   "windows": "SE Asia Standard Time"
+  },
+  {
+   "id": "Pacific/Efate",
+   "countries": [
+    "VU"
+   ],
+   "coordinates": {
+    "latitude": -17.6667,
+    "longitude": 168.4167
+   },
+   "windows": "Central Pacific Standard Time"
+  },
+  {
+   "id": "Pacific/Apia",
+   "countries": [
+    "WS"
+   ],
+   "coordinates": {
+    "latitude": -13.8333,
+    "longitude": -171.7333
+   },
+   "windows": "Samoa Standard Time"
+  },
+  {
+   "id": "Africa/Johannesburg",
+   "countries": [
+    "ZA",
+    "LS",
+    "SZ"
+   ],
+   "coordinates": {
+    "latitude": -26.25,
+    "longitude": 28
+   },
+   "aliases": [
+    "Africa/Maseru",
+    "Africa/Mbabane"
+   ],
+   "windows": "South Africa Standard Time"
+  }
+ ],
+ "windows": [
+  {
+   "name": "AUS Central Standard Time",
+   "default": "Australia/Darwin"
+  },
+  {
+   "name": "AUS Eastern Standard Time",
+   "default": "Australia/Sydney",
+   "territories": {
+    "AU": "Australia/Melbourne"
+   }
+  },
+  {
+   "name": "Afghanistan Standard Time",
+   "default": "Asia/Kabul"
+  },
+  {
+   "name": "Alaskan Standard Time",
+   "default": "America/Anchorage",
+   "territories": {
+    "US": "America/Juneau"
+   }
+  },
+  {
+   "name": "Alberta Standard Time",
+   "default": "America/Edmonton",
+   "territories": {
+    "CA": "America/Inuvik"
+   }
+  },
+  {
+   "name": "Aleutian Standard Time",
+   "default": "America/Adak"
+  },
+  {
+   "name": "Altai Standard Time",
+   "default": "Asia/Barnaul"
+  },
+  {
+   "name": "Arab Standard Time",
+   "default": "Asia/Riyadh",
+   "territories": {
+    "BH": "Asia/Qatar",
+    "QA": "Asia/Qatar"
+   }
+  },
+  {
+   "name": "Arabian Standard Time",
+   "default": "Asia/Dubai"
+  },
+  {
+   "name": "Arabic Standard Time",
+   "default": "Asia/Baghdad"
+  },
+  {
+   "name": "Argentina Standard Time",
+   "default": "America/Argentina/Buenos_Aires",
+   "territories": {
+    "AR": "America/Argentina/La_Rioja"
+   }
+  },
+  {
+   "name": "Astrakhan Standard Time",
+   "default": "Europe/Astrakhan",
+   "territories": {
+    "RU": "Europe/Ulyanovsk"
+   }
+  },
+  {
+   "name": "Atlantic Standard Time",
+   "default": "America/Halifax",
+   "territories": {
+    "BM": "Atlantic/Bermuda",
+    "CA": "America/Glace_Bay",
+    "GL": "America/Thule"
+   }
+  },
+  {
+   "name": "Aus Central W. Standard Time",
+   "default": "Australia/Eucla"
+  },
+  {
+   "name": "Azerbaijan Standard Time",
+   "default": "Asia/Baku"
+  },
+  {
+   "name": "Azores Standard Time",
+   "default": "Atlantic/Azores",
+   "territories": {
+    "GL": "America/Scoresbysund"
+   }
+  },
+  {
+   "name": "Bahia Standard Time",
+   "default": "America/Bahia"
+  },
+  {
+   "name": "Bangladesh Standard Time",
+   "default": "Asia/Dhaka",
+   "territories": {
+    "BT": "Asia/Thimphu"
+   }
+  },
+  {
+   "name": "Belarus Standard Time",
+   "default": "Europe/Minsk"
+  },
+  {
+   "name": "Bougainville Standard Time",
+   "default": "Pacific/Bougainville"
+  },
+  {
+   "name": "British Columbia Standard Time",
+   "default": "America/Vancouver"
+  },
+  {
+   "name": "Canada Central Standard Time",
+   "default": "America/Regina",
+   "territories": {
+    "CA": "America/Swift_Current"
+   }
+  },
+  {
+   "name": "Cape Verde Standard Time",
+   "default": "Atlantic/Cape_Verde"
+  },
+  {
+   "name": "Caucasus Standard Time",
+   "default": "Asia/Yerevan"
+  },
+  {
+   "name": "Cen. Australia Standard Time",
+   "default": "Australia/Adelaide",
+   "territories": {
+    "AU": "Australia/Broken_Hill"
+   }
+  },
+  {
+   "name": "Central America Standard Time",
+   "default": "America/Guatemala",
+   "territories": {
+    "BZ": "America/Belize",
+    "CR": "America/Costa_Rica",
+    "EC": "Pacific/Galapagos",
+    "HN": "America/Tegucigalpa",
+    "NI": "America/Managua",
+    "SV": "America/El_Salvador"
+   }
+  },
+  {
+   "name": "Central Asia Standard Time",
+   "default": "Asia/Bishkek",
+   "territories": {
+    "AQ": "Antarctica/Vostok",
+    "CN": "Asia/Urumqi",
+    "IO": "Indian/Chagos"
+   }
+  },
+  {
+   "name": "Central Brazilian Standard Time",
+   "default": "America/Cuiaba",
+   "territories": {
+    "BR": "America/Campo_Grande"
+   }
+  },
+  {
+   "name": "Central Europe Standard Time",
+   "default": "Europe/Budapest",
+   "territories": {
+    "AL": "Europe/Tirane",
+    "CZ": "Europe/Prague",
+    "ME": "Europe/Belgrade",
+    "RS": "Europe/Belgrade",
+    "SI": "Europe/Belgrade",
+    "SK": "Europe/Prague"
+   }
+  },
+  {
+   "name": "Central European Standard Time",
+   "default": "Europe/Warsaw",
+   "territories": {
+    "BA": "Europe/Belgrade",
+    "HR": "Europe/Belgrade",
+    "MK": "Europe/Belgrade"
+   }
+  },
+  {
+   "name": "Central Pacific Standard Time",
+   "default": "Pacific/Guadalcanal",
+   "territories": {
+    "AQ": "Antarctica/Casey",
+    "FM": "Pacific/Kosrae",
+    "NC": "Pacific/Noumea",
+    "VU": "Pacific/Efate"
+   }
+  },
+  {
+   "name": "Central Standard Time",
+   "default": "America/Chicago",
+   "territories": {
+    "CA": "America/Rankin_Inlet",
+    "MX": "America/Matamoros",
+    "US": "America/Indiana/Knox"
+   }
+  },
+  {
+   "name": "Central Standard Time (Mexico)",
+   "default": "America/Mexico_City",
+   "territories": {
+    "MX": "America/Bahia_Banderas"
+   }
+  },
+  {
+   "name": "Chatham Islands Standard Time",
+   "default": "Pacific/Chatham"
+  },
+  {
+   "name": "China Standard Time",
+   "default": "Asia/Shanghai",
+   "territories": {
+    "HK": "Asia/Hong_Kong",
+    "MO": "Asia/Macau"
+   }
+  },
+  {
+   "name": "Cuba Standard Time",
+   "default": "America/Havana"
+  },
+  {
+   "name": "E. Africa Standard Time",
+   "default": "Africa/Nairobi",
+   "territories": {
+    "AQ": "Asia/Riyadh"
+   }
+  },
+  {
+   "name": "E. Australia Standard Time",
+   "default": "Australia/Brisbane",
+   "territories": {
+    "AU": "Australia/Lindeman"
+   }
+  },
+  {
+   "name": "E. Europe Standard Time",
+   "default": "Europe/Chisinau"
+  },
+  {
+   "name": "E. South America Standard Time",
+   "default": "America/Sao_Paulo"
+  },
+  {
+   "name": "Easter Island Standard Time",
+   "default": "Pacific/Easter"
+  },
+  {
+   "name": "Eastern Standard Time",
+   "default": "America/New_York",
+   "territories": {
+    "BS": "America/Toronto",
+    "CA": "America/Toronto",
+    "US": "America/Detroit"
+   }
+  },
+  {
+   "name": "Eastern Standard Time (Mexico)",
+   "default": "America/Cancun"
+  },
+  {
+   "name": "Egypt Standard Time",
+   "default": "Africa/Cairo"
+  },
+  {
+   "name": "Ekaterinburg Standard Time",
+   "default": "Asia/Yekaterinburg"
+  },
+  {
+   "name": "FLE Standard Time",
+   "default": "Europe/Kyiv",
+   "territories": {
+    "AX": "Europe/Helsinki",
+    "BG": "Europe/Sofia",
+    "EE": "Europe/Tallinn",
+    "FI": "Europe/Helsinki",
+    "LT": "Europe/Vilnius",
+    "LV": "Europe/Riga"
+   }
+  },
+  {
+   "name": "Fiji Standard Time",
+   "default": "Pacific/Fiji"
+  },
+  {
+   "name": "GMT Standard Time",
+   "default": "Europe/London",
+   "territories": {
+    "ES": "Atlantic/Canary",
+    "FO": "Atlantic/Faroe",
+    "IE": "Europe/Dublin",
+    "PT": "Europe/Lisbon"
+   }
+  },
+  {
+   "name": "GTB Standard Time",
+   "default": "Europe/Bucharest",
+   "territories": {
+    "CY": "Asia/Nicosia",
+    "GR": "Europe/Athens"
+   }
+  },
+  {
+   "name": "Georgian Standard Time",
+   "default": "Asia/Tbilisi"
+  },
+  {
+   "name": "Greenland Standard Time",
+   "default": "America/Nuuk"
+  },
+  {
+   "name": "Greenwich Standard Time",
+   "default": "Africa/Abidjan",
+   "territories": {
+    "GL": "America/Danmarkshavn",
+    "GW": "Africa/Bissau",
+    "LR": "Africa/Monrovia"
+   }
+  },
+  {
+   "name": "Haiti Standard Time",
+   "default": "America/Port-au-Prince"
+  },
+  {
+   "name": "Hawaiian Standard Time",
+   "default": "Pacific/Honolulu",
+   "territories": {
+    "CK": "Pacific/Rarotonga",
+    "PF": "Pacific/Tahiti"
+   }
+  },
+  {
+   "name": "India Standard Time",
+   "default": "Asia/Kolkata"
+  },
+  {
+   "name": "Iran Standard Time",
+   "default": "Asia/Tehran"
+  },
+  {
+   "name": "Israel Standard Time",
+   "default": "Asia/Jerusalem"
+  },
+  {
+   "name": "Jordan Standard Time",
+   "default": "Asia/Amman"
+  },
+  {
+   "name": "Kaliningrad Standard Time",
+   "default": "Europe/Kaliningrad"
+  },
+  {
+   "name": "Korea Standard Time",
+   "default": "Asia/Seoul"
+  },
+  {
+   "name": "Libya Standard Time",
+   "default": "Africa/Tripoli"
+  },
+  {
+   "name": "Line Islands Standard Time",
+   "default": "Pacific/Kiritimati"
+  },
+  {
+   "name": "Lord Howe Standard Time",
+   "default": "Australia/Lord_Howe"
+  },
+  {
+   "name": "Magadan Standard Time",
+   "default": "Asia/Magadan"
+  },
+  {
+   "name": "Magallanes Standard Time",
+   "default": "America/Punta_Arenas",
+   "territories": {
+    "CL": "America/Coyhaique"
+   }
+  },
+  {
+   "name": "Manitoba Standard Time",
+   "default": "America/Winnipeg"
+  },
+  {
+   "name": "Marquesas Standard Time",
+   "default": "Pacific/Marquesas"
+  },
+  {
+   "name": "Mauritius Standard Time",
+   "default": "Indian/Mauritius",
+   "territories": {
+    "RE": "Asia/Dubai",
+    "SC": "Asia/Dubai"
+   }
+  },
+  {
+   "name": "Middle East Standard Time",
+   "default": "Asia/Beirut"
+  },
+  {
+   "name": "Montevideo Standard Time",
+   "default": "America/Montevideo"
+  },
+  {
+   "name": "Morocco Standard Time",
+   "default": "Africa/Casablanca",
+   "territories": {
+    "EH": "Africa/El_Aaiun"
+   }
+  },
+  {
+   "name": "Mountain Standard Time",
+   "default": "America/Denver",
+   "territories": {
+    "CA": "America/Cambridge_Bay",
+    "MX": "America/Ciudad_Juarez",
+    "US": "America/Boise"
+   }
+  },
+  {
+   "name": "Mountain Standard Time (Mexico)",
+   "default": "America/Mazatlan"
+  },
+  {
+   "name": "Myanmar Standard Time",
+   "default": "Asia/Yangon"
+  },
+  {
+   "name": "N. Central Asia Standard Time",
+   "default": "Asia/Novosibirsk"
+  },
+  {
+   "name": "Namibia Standard Time",
+   "default": "Africa/Windhoek"
+  },
+  {
+   "name": "Nepal Standard Time",
+   "default": "Asia/Kathmandu"
+  },
+  {
+   "name": "New Zealand Standard Time",
+   "default": "Pacific/Auckland"
+  },
+  {
+   "name": "Newfoundland Standard Time",
+   "default": "America/St_Johns"
+  },
+  {
+   "name": "Norfolk Standard Time",
+   "default": "Pacific/Norfolk"
+  },
+  {
+   "name": "North Asia East Standard Time",
+   "default": "Asia/Irkutsk"
+  },
+  {
+   "name": "North Asia Standard Time",
+   "default": "Asia/Krasnoyarsk",
+   "territories": {
+    "RU": "Asia/Novokuznetsk"
+   }
+  },
+  {
+   "name": "North Korea Standard Time",
+   "default": "Asia/Pyongyang"
+  },
+  {
+   "name": "Omsk Standard Time",
+   "default": "Asia/Omsk"
+  },
+  {
+   "name": "Pacific SA Standard Time",
+   "default": "America/Santiago"
+  },
+  {
+   "name": "Pacific Standard Time",
+   "default": "America/Los_Angeles"
+  },
+  {
+   "name": "Pacific Standard Time (Mexico)",
+   "default": "America/Tijuana"
+  },
+  {
+   "name": "Pakistan Standard Time",
+   "default": "Asia/Karachi"
+  },
+  {
+   "name": "Paraguay Standard Time",
+   "default": "America/Asuncion"
+  },
+  {
+   "name": "Qyzylorda Standard Time",
+   "default": "Asia/Qyzylorda"
+  },
+  {
+   "name": "Romance Standard Time",
+   "default": "Europe/Paris",
+   "territories": {
+    "BE": "Europe/Brussels",
+    "DK": "Europe/Berlin",
+    "ES": "Europe/Madrid"
+   }
+  },
+  {
+   "name": "Russia Time Zone 10",
+   "default": "Asia/Srednekolymsk"
+  },
+  {
+   "name": "Russia Time Zone 11",
+   "default": "Asia/Kamchatka",
+   "territories": {
+    "RU": "Asia/Anadyr"
+   }
+  },
+  {
+   "name": "Russia Time Zone 3",
+   "default": "Europe/Samara"
+  },
+  {
+   "name": "Russian Standard Time",
+   "default": "Europe/Moscow",
+   "territories": {
+    "RU": "Europe/Kirov",
+    "UA": "Europe/Simferopol"
+   }
+  },
+  {
+   "name": "SA Eastern Standard Time",
+   "default": "America/Cayenne",
+   "territories": {
+    "AQ": "Antarctica/Rothera",
+    "BR": "America/Fortaleza",
+    "FK": "Atlantic/Stanley",
+    "SR": "America/Paramaribo"
+   }
+  },
+  {
+   "name": "SA Pacific Standard Time",
+   "default": "America/Bogota",
+   "territories": {
+    "BR": "America/Rio_Branco",
+    "CA": "America/Panama",
+    "EC": "America/Guayaquil",
+    "JM": "America/Jamaica",
+    "KY": "America/Panama",
+    "PA": "America/Panama",
+    "PE": "America/Lima"
+   }
+  },
+  {
+   "name": "SA Western Standard Time",
+   "default": "America/La_Paz",
+   "territories": {
+    "AG": "America/Puerto_Rico",
+    "AI": "America/Puerto_Rico",
+    "AW": "America/Puerto_Rico",
+    "BB": "America/Barbados",
+    "BL": "America/Puerto_Rico",
+    "BQ": "America/Puerto_Rico",
+    "BR": "America/Manaus",
+    "CA": "America/Puerto_Rico",
+    "CW": "America/Puerto_Rico",
+    "DM": "America/Puerto_Rico",
+    "DO": "America/Santo_Domingo",
+    "GD": "America/Puerto_Rico",
+    "GP": "America/Puerto_Rico",
+    "GY": "America/Guyana",
+    "KN": "America/Puerto_Rico",
+    "LC": "America/Puerto_Rico",
+    "MF": "America/Puerto_Rico",
+    "MQ": "America/Martinique",
+    "MS": "America/Puerto_Rico",
+    "PR": "America/Puerto_Rico",
+    "SX": "America/Puerto_Rico",
+    "TT": "America/Puerto_Rico",
+    "VC": "America/Puerto_Rico",
+    "VG": "America/Puerto_Rico",
+    "VI": "America/Puerto_Rico"
+   }
+  },
+  {
+   "name": "SE Asia Standard Time",
+   "default": "Asia/Bangkok",
+   "territories": {
+    "AQ": "Antarctica/Davis",
+    "ID": "Asia/Jakarta",
+    "VN": "Asia/Ho_Chi_Minh"
+   }
+  },
+  {
+   "name": "Saint Pierre Standard Time",
+   "default": "America/Miquelon"
+  },
+  {
+   "name": "Sakhalin Standard Time",
+   "default": "Asia/Sakhalin"
+  },
+  {
+   "name": "Samoa Standard Time",
+   "default": "Pacific/Apia"
+  },
+  {
+   "name": "Sao Tome Standard Time",
+   "default": "Africa/Sao_Tome"
+  },
+  {
+   "name": "Saratov Standard Time",
+   "default": "Europe/Saratov"
+  },
+  {
+   "name": "Singapore Standard Time",
+   "default": "Asia/Singapore",
+   "territories": {
+    "BN": "Asia/Kuching",
+    "ID": "Asia/Makassar",
+    "MY": "Asia/Kuching",
+    "PH": "Asia/Manila"
+   }
+  },
+  {
+   "name": "South Africa Standard Time",
+   "default": "Africa/Johannesburg",
+   "territories": {
+    "BI": "Africa/Maputo",
+    "BW": "Africa/Maputo",
+    "CD": "Africa/Maputo",
+    "MW": "Africa/Maputo",
+    "MZ": "Africa/Maputo",
+    "RW": "Africa/Maputo",
+    "ZM": "Africa/Maputo",
+    "ZW": "Africa/Maputo"
+   }
+  },
+  {
+   "name": "South Sudan Standard Time",
+   "default": "Africa/Juba"
+  },
+  {
+   "name": "Sri Lanka Standard Time",
+   "default": "Asia/Colombo"
+  },
+  {
+   "name": "Sudan Standard Time",
+   "default": "Africa/Khartoum"
+  },
+  {
+   "name": "Syria Standard Time",
+   "default": "Asia/Damascus"
+  },
+  {
+   "name": "Taipei Standard Time",
+   "default": "Asia/Taipei"
+  },
+  {
+   "name": "Tasmania Standard Time",
+   "default": "Australia/Hobart",
+   "territories": {
+    "AU": "Antarctica/Macquarie"
+   }
+  },
+  {
+   "name": "Tocantins Standard Time",
+   "default": "America/Araguaina"
+  },
+  {
+   "name": "Tokyo Standard Time",
+   "default": "Asia/Tokyo",
+   "territories": {
+    "ID": "Asia/Jayapura",
+    "PW": "Pacific/Palau",
+    "TL": "Asia/Dili"
+   }
+  },
+  {
+   "name": "Tomsk Standard Time",
+   "default": "Asia/Tomsk"
+  },
+  {
+   "name": "Tonga Standard Time",
+   "default": "Pacific/Tongatapu"
+  },
+  {
+   "name": "Transbaikal Standard Time",
+   "default": "Asia/Chita"
+  },
+  {
+   "name": "Turkey Standard Time",
+   "default": "Europe/Istanbul"
+  },
+  {
+   "name": "Turks And Caicos Standard Time",
+   "default": "America/Grand_Turk"
+  },
+  {
+   "name": "US Eastern Standard Time",
+   "default": "America/Indiana/Indianapolis",
+   "territories": {
+    "US": "America/Indiana/Marengo"
+   }
+  },
+  {
+   "name": "US Mountain Standard Time",
+   "default": "America/Phoenix",
+   "territories": {
+    "CA": "America/Dawson_Creek",
+    "MX": "America/Hermosillo"
+   }
+  },
+  {
+   "name": "UTC",
+   "default": "Etc/UTC"
+  },
+  {
+   "name": "UTC+12",
+   "default": "Pacific/Tarawa",
+   "territories": {
+    "MH": "Pacific/Kwajalein",
+    "NR": "Pacific/Nauru"
+   }
+  },
+  {
+   "name": "UTC+13",
+   "default": "Pacific/Kanton",
+   "territories": {
+    "TK": "Pacific/Fakaofo"
+   }
+  },
+  {
+   "name": "UTC-02",
+   "default": "America/Noronha",
+   "territories": {
+    "GS": "Atlantic/South_Georgia"
+   }
+  },
+  {
+   "name": "UTC-08",
+   "default": "Pacific/Pitcairn"
+  },
+  {
+   "name": "UTC-09",
+   "default": "Pacific/Gambier"
+  },
+  {
+   "name": "UTC-11",
+   "default": "Pacific/Pago_Pago",
+   "territories": {
+    "NU": "Pacific/Niue"
+   }
+  },
+  {
+   "name": "Ulaanbaatar Standard Time",
+   "default": "Asia/Ulaanbaatar"
+  },
+  {
+   "name": "Venezuela Standard Time",
+   "default": "America/Caracas"
+  },
+  {
+   "name": "Vladivostok Standard Time",
+   "default": "Asia/Vladivostok",
+   "territories": {
+    "RU": "Asia/Ust-Nera"
+   }
+  },
+  {
+   "name": "Volgograd Standard Time",
+   "default": "Europe/Volgograd"
+  },
+  {
+   "name": "W. Australia Standard Time",
+   "default": "Australia/Perth"
+  },
+  {
+   "name": "W. Central Africa Standard Time",
+   "default": "Africa/Lagos",
+   "territories": {
+    "DZ": "Africa/Algiers",
+    "TD": "Africa/Ndjamena",
+    "TN": "Africa/Tunis"
+   }
+  },
+  {
+   "name": "W. Europe Standard Time",
+   "default": "Europe/Berlin",
+   "territories": {
+    "AD": "Europe/Andorra",
+    "AT": "Europe/Vienna",
+    "CH": "Europe/Zurich",
+    "DE": "Europe/Zurich",
+    "GI": "Europe/Gibraltar",
+    "IT": "Europe/Rome",
+    "LI": "Europe/Zurich",
+    "LU": "Europe/Brussels",
+    "MC": "Europe/Paris",
+    "MT": "Europe/Malta",
+    "NL": "Europe/Brussels",
+    "SM": "Europe/Rome",
+    "VA": "Europe/Rome"
+   }
+  },
+  {
+   "name": "W. Mongolia Standard Time",
+   "default": "Asia/Hovd"
+  },
+  {
+   "name": "West Asia Standard Time",
+   "default": "Asia/Tashkent",
+   "territories": {
+    "AQ": "Antarctica/Mawson",
+    "KZ": "Asia/Oral",
+    "MV": "Indian/Maldives",
+    "TF": "Indian/Maldives",
+    "TJ": "Asia/Dushanbe",
+    "TM": "Asia/Ashgabat",
+    "UZ": "Asia/Samarkand"
+   }
+  },
+  {
+   "name": "West Bank Standard Time",
+   "default": "Asia/Hebron",
+   "territories": {
+    "PS": "Asia/Gaza"
+   }
+  },
+  {
+   "name": "West Pacific Standard Time",
+   "default": "Pacific/Port_Moresby",
+   "territories": {
+    "GU": "Pacific/Guam",
+    "MP": "Pacific/Guam"
+   }
+  },
+  {
+   "name": "Yakutsk Standard Time",
+   "default": "Asia/Yakutsk",
+   "territories": {
+    "RU": "Asia/Khandyga"
+   }
+  },
+  {
+   "name": "Yukon Standard Time",
+   "default": "America/Whitehorse",
+   "territories": {
+    "CA": "America/Dawson"
+   }
+  }
+ ]
+}
