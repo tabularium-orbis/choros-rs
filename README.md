@@ -9,26 +9,39 @@
 
 <h1 align="center">Choros for Rust</h1>
 
-An experimental Rust implementation using a pinned Choros data export. This
-first slice provides offline country and currency lookups with no runtime
+An experimental Rust implementation using a pinned Choros data export. It
+provides offline country, currency and subdivision lookups with no runtime
 dependencies.
 
 ## Example
 
 ```rust
-use choros::{by_alpha2, by_currency_code};
+use choros::{by_alpha2, by_currency_code, subdivision};
 
 let brazil = by_alpha2("br").unwrap();
 assert_eq!(brazil.name, "Brazil");
 assert_eq!(brazil.numeric, "076");
+assert_eq!(brazil.capital, Some("Brasília"));
+assert_eq!(brazil.calling_codes, ["55"]);
 
 let usd = by_currency_code("usd").unwrap();
 assert_eq!(usd.name, "US Dollar");
+assert_eq!(usd.minor_units, 2);
+
+let sao_paulo = subdivision::by_name("BR", "Sao Paulo").unwrap();
+assert_eq!(sao_paulo.code, "BR-SP");
 ```
 
 Countries cover ISO 3166-1 plus Kosovo, under its user-assigned code `XK`. Kosovo
 has no ISO numeric code, so its `numeric` is empty. `DATA_VERSION` is the Choros
 release that the data comes from.
+
+Country records also hold the region, languages, currencies, top-level domain, and
+Olympic, FIFA and vehicle codes. `Currency::minor_units` follows Unicode CLDR where
+available, which can differ from ISO 4217: the Hungarian forint has 0, not 2.
+
+The `subdivision` module finds ISO 3166-2 records by code, country, name, category
+and parent. Name lookups ignore case and Latin diacritics.
 
 ## Data generation
 
@@ -52,8 +65,8 @@ so the `choros` crate has no dependencies and builds without network access.
 ## Licensing
 
 Choros-authored Rust code and data are licensed under Apache-2.0. The
-generated country and currency tables derive from `iso-codes` and are licensed
-under LGPL-2.1-or-later. The export files in `data/` also contain Unicode CLDR
-data under Unicode-3.0. The package metadata declares all three licenses. See
+generated country, currency and subdivision tables and the export files in `data/`
+contain `iso-codes` data under LGPL-2.1-or-later and Unicode CLDR data under
+Unicode-3.0. The package metadata declares all three licenses. See
 `LICENSES/`, `data/data-licenses.md` and `data/manifest.json` for license and
 provenance details.
