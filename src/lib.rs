@@ -78,7 +78,7 @@ pub struct Currency {
     pub countries: &'static [&'static str],
 }
 
-/// The Choros release that the bundled data comes from, such as `v1.20261228.2`.
+/// The Choros release that the bundled data comes from, such as `v1.20261228.3`.
 pub const DATA_VERSION: &str = generated::DATA_VERSION;
 
 /// Returns all country records, sorted by two-letter code.
