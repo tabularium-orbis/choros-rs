@@ -5,6 +5,9 @@ All notable changes to this crate are documented in this file. Versions follow
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-29
+
+
 ### Added
 - The `timezone` module (`Zone`, `all`, `is_valid`, `by_id`, `canonical`, `resolve`, `is_alias`, `aliases`, `countries_for`, `by_country`, `from_windows`, `to_windows`, `nearest`) covering 312 canonical IANA zones, 237 legacy aliases, and 141 CLDR Windows timezone mappings, plus `Coordinates::distance_km`.
 - Updated bundled data export to `v1.20261229.1`.
