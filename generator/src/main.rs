@@ -21,6 +21,8 @@ mod fold;
 const OUTPUT: &str = "src/generated.rs";
 const HOLIDAYS_OUTPUT: &str = "src/generated_holidays.rs";
 const TIMEZONES_OUTPUT: &str = "src/generated_timezones.rs";
+const GROUPS_OUTPUT: &str = "src/generated_groups.rs";
+const LOCALES_OUTPUT: &str = "src/generated_locales.rs";
 const NAMES_OUTPUT: &str = "src/generated_names.rs";
 const SEARCH_OUTPUT: &str = "src/generated_search.rs";
 
@@ -55,6 +57,8 @@ fn run() -> Result<()> {
         (OUTPUT, generate(&export)?),
         (HOLIDAYS_OUTPUT, generate_holidays(&export)?),
         (TIMEZONES_OUTPUT, generate_timezones(&export)?),
+        (GROUPS_OUTPUT, generate_groups(&export)?),
+        (LOCALES_OUTPUT, generate_locales(&export)?),
         (NAMES_OUTPUT, generate_names(&export.names)?),
         (SEARCH_OUTPUT, generate_search(&export)?),
     ];
@@ -84,6 +88,8 @@ struct Export {
     subdivisions: Vec<Value>,
     holidays: Vec<Value>,
     timezones: Value,
+    groups: Vec<Value>,
+    locales: Value,
     names: Value,
 }
 
@@ -104,6 +110,8 @@ impl Export {
             subdivisions: records(&dir, &manifest, "subdivisions.json")?,
             holidays: records(&dir, &manifest, "holidays.json")?,
             timezones: json_file(&dir, &manifest, "timezones.json")?,
+            groups: records(&dir, &manifest, "groups.json")?,
+            locales: json_file(&dir, &manifest, "locales.json")?,
             names: json_file(&dir, &manifest, "names.json")?,
         })
     }
@@ -728,8 +736,11 @@ fn generate_names(names: &Value) -> Result<String> {
     for (key, table) in [
         ("countries", "COUNTRIES"),
         ("regions", "REGIONS"),
+        ("groups", "GROUPS"),
         ("currencies", "CURRENCIES"),
         ("symbols", "SYMBOLS"),
+        ("languages", "LANGUAGES"),
+        ("scripts", "SCRIPTS"),
         ("timezone_cities", "TIMEZONE_CITIES"),
     ] {
         let rows = names[key]
@@ -774,6 +785,7 @@ fn generate_names(names: &Value) -> Result<String> {
         ("aliases", "ALIASES"),
         ("parents", "PARENTS"),
         ("native_countries", "NATIVE_COUNTRIES"),
+        ("native_languages", "NATIVE_LANGUAGES"),
     ] {
         let rows = names[key]
             .as_array()
@@ -1080,6 +1092,301 @@ fn generate_search(export: &Export) -> Result<String> {
     }
     out.push_str("];\n");
 
+    // Languages
+    let langs = export.locales["languages"]
+        .as_array()
+        .ok_or("locales.json: missing languages")?;
+    let mut lang_index_by_code: BTreeMap<String, usize> = BTreeMap::new();
+    let mut lang_labels: Vec<BTreeSet<String>> = vec![BTreeSet::new(); langs.len()];
+    for (idx, lang) in langs.iter().enumerate() {
+        let code = required(lang, "code")?;
+        lang_index_by_code.insert(code.to_owned(), idx);
+        add_word(&mut lang_labels[idx], required(lang, "name")?);
+    }
+    if let Some(rows) = export.names["native_languages"].as_array() {
+        for row in rows {
+            let key = required(row, "Key")?;
+            if let Some(&idx) = lang_index_by_code.get(key) {
+                add_word(&mut lang_labels[idx], required(row, "Value")?);
+            }
+        }
+    }
+    if let Some(locales) = export.names["languages"].as_array() {
+        for loc in locales {
+            if let Some(rows) = loc["Rows"].as_array() {
+                for row in rows {
+                    let key = required(row, "Key")?;
+                    if let Some(&idx) = lang_index_by_code.get(key) {
+                        add_word(&mut lang_labels[idx], required(row, "Value")?);
+                    }
+                }
+            }
+        }
+    }
+    write_label_slab(
+        &mut out,
+        "LANGUAGE_LABELS",
+        "LANGUAGE_LABEL_RANGES",
+        &lang_labels,
+    )?;
+
+    // Scripts
+    let scripts = export.locales["scripts"]
+        .as_array()
+        .ok_or("locales.json: missing scripts")?;
+    let mut script_index_by_code: BTreeMap<String, usize> = BTreeMap::new();
+    let mut script_labels: Vec<BTreeSet<String>> = vec![BTreeSet::new(); scripts.len()];
+    for (idx, sc) in scripts.iter().enumerate() {
+        let code = required(sc, "code")?;
+        script_index_by_code.insert(code.to_owned(), idx);
+        add_word(&mut script_labels[idx], required(sc, "name")?);
+    }
+    if let Some(locales) = export.names["scripts"].as_array() {
+        for loc in locales {
+            if let Some(rows) = loc["Rows"].as_array() {
+                for row in rows {
+                    let key = required(row, "Key")?;
+                    if let Some(&idx) = script_index_by_code.get(key) {
+                        add_word(&mut script_labels[idx], required(row, "Value")?);
+                    }
+                }
+            }
+        }
+    }
+    write_label_slab(
+        &mut out,
+        "SCRIPT_LABELS",
+        "SCRIPT_LABEL_RANGES",
+        &script_labels,
+    )?;
+
+    // Groups
+    let mut group_index_by_code: BTreeMap<String, usize> = BTreeMap::new();
+    let mut group_labels: Vec<BTreeSet<String>> = vec![BTreeSet::new(); export.groups.len()];
+    for (idx, grp) in export.groups.iter().enumerate() {
+        let code = required(grp, "code")?;
+        group_index_by_code.insert(code.to_owned(), idx);
+        add_word(&mut group_labels[idx], code);
+        add_word(&mut group_labels[idx], required(grp, "name")?);
+        if let Some(cat) = optional(grp, "category")? {
+            add_word(&mut group_labels[idx], cat);
+        }
+    }
+    if let Some(locales) = export.names["groups"].as_array() {
+        for loc in locales {
+            if let Some(rows) = loc["Rows"].as_array() {
+                for row in rows {
+                    let key = required(row, "Key")?;
+                    if let Some(&idx) = group_index_by_code.get(key) {
+                        add_word(&mut group_labels[idx], required(row, "Value")?);
+                    }
+                }
+            }
+        }
+    }
+    write_label_slab(
+        &mut out,
+        "GROUP_LABELS",
+        "GROUP_LABEL_RANGES",
+        &group_labels,
+    )?;
+
+    Ok(out)
+}
+
+fn generate_groups(export: &Export) -> Result<String> {
+    let mut out = format!(
+        "\
+// @generated by cargo run -p choros-gen; do not edit.
+// Source data: Choros data export {}.
+// License: Apache-2.0 for Choros group tables.
+
+use crate::group::{{Category, Group}};
+
+pub(crate) static GROUPS: &[Group] = &[
+",
+        export.data_version,
+    );
+    let mut by_country: BTreeMap<String, Vec<usize>> = BTreeMap::new();
+    for (idx, grp) in export.groups.iter().enumerate() {
+        let cat = match required(grp, "category")? {
+            "customs" => "Category::Customs",
+            "economic" => "Category::Economic",
+            "military" => "Category::Military",
+            "political" => "Category::Political",
+            "regional" => "Category::Regional",
+            other => return Err(format!("groups.json: unknown category {other:?}").into()),
+        };
+        writeln!(
+            out,
+            "    Group {{ code: {}, name: {}, category: {cat}, members: {} }},",
+            literal(required(grp, "code")?),
+            literal(required(grp, "name")?),
+            list(grp, "members")?,
+        )?;
+        if let Some(Value::Array(members)) = grp.get("members") {
+            for m in members {
+                if let Some(cc) = m.as_str() {
+                    by_country.entry(cc.to_owned()).or_default().push(idx);
+                }
+            }
+        }
+    }
+    out.push_str("];\n\npub(crate) static GROUPS_BY_COUNTRY: &[(&str, &[usize])] = &[\n");
+    for (cc, indices) in &by_country {
+        let nums: Vec<String> = indices.iter().map(usize::to_string).collect();
+        writeln!(out, "    ({}, &[{}]),", literal(cc), nums.join(", "))?;
+    }
+    out.push_str("];\n");
+    Ok(out)
+}
+
+fn generate_locales(export: &Export) -> Result<String> {
+    let mut out = format!(
+        "\
+// @generated by cargo run -p choros-gen; do not edit.
+// Source data: Choros data export {}.
+// License: LGPL-2.1-or-later for iso-codes data; Unicode-3.0 for CLDR data;
+// CC0-1.0 for IANA Language Subtag Registry; Apache-2.0 for the rest.
+
+use crate::locale::{{
+    CountryLanguage, Direction, Language, LanguageScope, LanguageStatus, LanguageType, Script,
+}};
+
+pub(crate) static LANGUAGES: &[Language] = &[
+",
+        export.data_version,
+    );
+    let langs = export.locales["languages"]
+        .as_array()
+        .ok_or("locales.json: missing languages")?;
+    let mut by_country: BTreeMap<String, Vec<usize>> = BTreeMap::new();
+    for (idx, l) in langs.iter().enumerate() {
+        let alpha2 = optional(l, "alpha2")?
+            .filter(|s| !s.is_empty())
+            .map_or_else(|| "None".to_owned(), |s| format!("Some({})", literal(s)));
+        let alpha3 = optional(l, "alpha3")?
+            .filter(|s| !s.is_empty())
+            .map_or_else(|| "None".to_owned(), |s| format!("Some({})", literal(s)));
+        let scope = match optional(l, "scope")?.unwrap_or("") {
+            "" => "None",
+            "I" => "Some(LanguageScope::Individual)",
+            "M" => "Some(LanguageScope::Macrolanguage)",
+            "S" => "Some(LanguageScope::Special)",
+            other => return Err(format!("locales.json: unknown scope {other:?}").into()),
+        };
+        let lang_type = match optional(l, "type")?.unwrap_or("") {
+            "" => "None",
+            "L" => "Some(LanguageType::Living)",
+            "E" => "Some(LanguageType::Extinct)",
+            "H" => "Some(LanguageType::Historical)",
+            "C" => "Some(LanguageType::Constructed)",
+            "S" => "Some(LanguageType::Special)",
+            other => return Err(format!("locales.json: unknown type {other:?}").into()),
+        };
+        writeln!(
+            out,
+            "    Language {{ code: {}, alpha2: {alpha2}, alpha3: {alpha3}, name: {}, scope: {scope}, lang_type: {lang_type}, countries: {} }},",
+            literal(required(l, "code")?),
+            literal(required(l, "name")?),
+            list(l, "countries")?,
+        )?;
+        if let Some(Value::Array(ccs)) = l.get("countries") {
+            for cc in ccs {
+                if let Some(code) = cc.as_str() {
+                    by_country.entry(code.to_owned()).or_default().push(idx);
+                }
+            }
+        }
+    }
+    out.push_str("];\n\npub(crate) static SCRIPTS: &[Script] = &[\n");
+    let scripts = export.locales["scripts"]
+        .as_array()
+        .ok_or("locales.json: missing scripts")?;
+    for s in scripts {
+        let dir = match required(s, "direction")? {
+            "LTR" => "Direction::Ltr",
+            "RTL" => "Direction::Rtl",
+            other => return Err(format!("locales.json: unknown direction {other:?}").into()),
+        };
+        writeln!(
+            out,
+            "    Script {{ code: {}, numeric: {}, name: {}, direction: {dir} }},",
+            literal(required(s, "code")?),
+            literal(required(s, "numeric")?),
+            literal(required(s, "name")?),
+        )?;
+    }
+    out.push_str("];\n\npub(crate) static LANGUAGE_ALIASES: &[(&str, &str)] = &[\n");
+    let aliases = export.locales["language_aliases"]
+        .as_object()
+        .ok_or("locales.json: missing language_aliases")?;
+    let sorted_aliases: BTreeMap<&str, &str> = aliases
+        .iter()
+        .map(|(k, v)| Ok((k.as_str(), v.as_str().ok_or("non-string alias")?)))
+        .collect::<Result<_>>()?;
+    for (k, v) in sorted_aliases {
+        writeln!(out, "    ({}, {}),", literal(k), literal(v))?;
+    }
+    out.push_str("];\n\npub(crate) static LANGUAGES_BY_COUNTRY: &[(&str, &[usize])] = &[\n");
+    for (cc, indices) in &by_country {
+        let nums: Vec<String> = indices.iter().map(usize::to_string).collect();
+        writeln!(out, "    ({}, &[{}]),", literal(cc), nums.join(", "))?;
+    }
+    out.push_str("];\n\npub(crate) static LIKELY_SUBTAGS: &[(&str, &str)] = &[\n");
+    let likely = export.locales["likely_subtags"]
+        .as_object()
+        .ok_or("locales.json: missing likely_subtags")?;
+    let sorted_likely: BTreeMap<&str, &str> = likely
+        .iter()
+        .map(|(k, v)| Ok((k.as_str(), v.as_str().ok_or("non-string likely subtag")?)))
+        .collect::<Result<_>>()?;
+    for (k, v) in sorted_likely {
+        writeln!(out, "    ({}, {}),", literal(k), literal(v))?;
+    }
+    out.push_str("];\n\npub(crate) static SPOKEN_BY_COUNTRY: &[(&str, &[CountryLanguage])] = &[\n");
+    let spoken = export.locales["spoken_by_country"]
+        .as_object()
+        .ok_or("locales.json: missing spoken_by_country")?;
+    let sorted_spoken: BTreeMap<&str, &Value> =
+        spoken.iter().map(|(k, v)| (k.as_str(), v)).collect();
+    for (cc, arr) in sorted_spoken {
+        let items = arr
+            .as_array()
+            .ok_or("locales.json: spoken_by_country value not array")?;
+        writeln!(out, "    ({}, &[", literal(cc))?;
+        for item in items {
+            let lang = required(item, "language")?;
+            let pct = item["population_percent"]
+                .as_f64()
+                .ok_or("locales.json: missing population_percent")?;
+            let status = match optional(item, "status")?.unwrap_or("") {
+                "" => "LanguageStatus::Unofficial",
+                "official" => "LanguageStatus::Official",
+                "de_facto_official" => "LanguageStatus::DeFactoOfficial",
+                "official_regional" => "LanguageStatus::OfficialRegional",
+                other => return Err(format!("locales.json: unknown status {other:?}").into()),
+            };
+            writeln!(
+                out,
+                "        CountryLanguage {{ language: {}, population_percent: {pct:?}, status: {status} }},",
+                literal(lang),
+            )?;
+        }
+        out.push_str("    ]),\n");
+    }
+    out.push_str("];\n\npub(crate) static REGIONS: &[&str] = &[\n");
+    let regions = export.locales["regions"]
+        .as_array()
+        .ok_or("locales.json: missing regions")?;
+    for r in regions {
+        writeln!(
+            out,
+            "    {},",
+            literal(r.as_str().ok_or("locales.json: region not string")?)
+        )?;
+    }
+    out.push_str("];\n");
     Ok(out)
 }
 
@@ -1183,7 +1490,9 @@ mod tests {
             subdivisions: vec![],
             holidays: vec![],
             timezones: json!({"zones": [], "windows": []}),
-            names: json!({"locales": [], "countries": [], "regions": [], "currencies": [], "symbols": [], "timezone_cities": [], "aliases": [], "parents": [], "native_countries": []}),
+            groups: vec![],
+            locales: json!({"languages": [], "scripts": [], "language_aliases": {}, "likely_subtags": {}, "spoken_by_country": {}, "regions": []}),
+            names: json!({"locales": [], "countries": [], "regions": [], "groups": [], "currencies": [], "symbols": [], "languages": [], "scripts": [], "timezone_cities": [], "aliases": [], "parents": [], "native_countries": [], "native_languages": []}),
         }
     }
 

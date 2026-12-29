@@ -1,8 +1,8 @@
 //! Runs every test case of the data export, which record the results of the Go library.
 
 use choros::{
-    Coordinates, Date, Subdivision, country, currency, holidays, names, search, subdivision,
-    timezone,
+    Coordinates, Date, Subdivision, country, currency, group, holidays, locale, names, search,
+    subdivision, timezone,
 };
 use serde_json::{Value, json};
 
@@ -166,6 +166,118 @@ fn call(function: &str, args: &[Value]) -> (Value, Option<&'static str>) {
             None,
         ),
         "names.native_country" => (json!(names::native_country(str_arg(args, 0))), None),
+        "names.group" => (
+            json!(names::group(str_arg(args, 0), str_arg(args, 1))),
+            None,
+        ),
+        "names.language" => (
+            json!(names::language(str_arg(args, 0), str_arg(args, 1))),
+            None,
+        ),
+        "names.script" => (
+            json!(names::script(str_arg(args, 0), str_arg(args, 1))),
+            None,
+        ),
+        "names.native_language" => (json!(names::native_language(str_arg(args, 0))), None),
+        "group.by_code" => (
+            json!(group::by_code(str_arg(args, 0)).map(|g| g.code)),
+            None,
+        ),
+        "group.members" => (json!(group::members(str_arg(args, 0))), None),
+        "group.is_member" => (
+            json!(group::is_member(str_arg(args, 0), str_arg(args, 1))),
+            None,
+        ),
+        "group.by_country" => (
+            group::by_country(str_arg(args, 0))
+                .map(|g| g.code)
+                .collect(),
+            None,
+        ),
+        "group.by_category" => (
+            group::by_category(str_arg(args, 0))
+                .map(|g| g.code)
+                .collect(),
+            None,
+        ),
+        "locale.by_language" => (
+            json!(locale::by_language(str_arg(args, 0)).map(|l| l.code)),
+            None,
+        ),
+        "locale.by_script" => (
+            json!(locale::by_script(str_arg(args, 0)).map(|s| s.code)),
+            None,
+        ),
+        "locale.likely_script" => (
+            json!(locale::likely_script(str_arg(args, 0)).map(|s| s.code)),
+            None,
+        ),
+        "locale.by_country" => (
+            locale::by_country(str_arg(args, 0))
+                .map(|l| l.code)
+                .collect(),
+            None,
+        ),
+        "locale.spoken_in" => (
+            locale::spoken_in(str_arg(args, 0))
+                .iter()
+                .map(|e| e.language)
+                .collect(),
+            None,
+        ),
+        "locale.official_in" => (
+            locale::official_in(str_arg(args, 0))
+                .into_iter()
+                .map(|l| l.code)
+                .collect(),
+            None,
+        ),
+        "locale.parse_bcp47" => match locale::parse_bcp47(str_arg(args, 0)) {
+            Ok(t) => (json!(t.to_string()), None),
+            Err(_) => (Value::Null, Some("invalid_tag")),
+        },
+        "locale.maximize" => (
+            json!(
+                locale::parse_bcp47(str_arg(args, 0))
+                    .unwrap()
+                    .maximize()
+                    .to_string()
+            ),
+            None,
+        ),
+        "locale.minimize" => (
+            json!(
+                locale::parse_bcp47(str_arg(args, 0))
+                    .unwrap()
+                    .minimize()
+                    .to_string()
+            ),
+            None,
+        ),
+        "locale.script_direction" => (
+            json!(
+                locale::parse_bcp47(str_arg(args, 0))
+                    .unwrap()
+                    .script_direction()
+                    .as_str()
+            ),
+            None,
+        ),
+        "locale.match_accept_language" => {
+            let supported: Vec<locale::Tag> = args[1]
+                .as_array()
+                .unwrap()
+                .iter()
+                .map(|v| locale::parse_bcp47(v.as_str().unwrap()).unwrap())
+                .collect();
+            (
+                json!(
+                    locale::match_accept_language(str_arg(args, 0), &supported)
+                        .map(|t| t.to_string())
+                ),
+                None,
+            )
+        }
         "search.countries" => (
             search::countries(str_arg(args, 0))
                 .into_iter()
@@ -184,6 +296,27 @@ fn call(function: &str, args: &[Value]) -> (Value, Option<&'static str>) {
             search::timezones(str_arg(args, 0))
                 .into_iter()
                 .map(|z| z.id)
+                .collect(),
+            None,
+        ),
+        "search.languages" => (
+            search::languages(str_arg(args, 0))
+                .into_iter()
+                .map(|l| l.code)
+                .collect(),
+            None,
+        ),
+        "search.scripts" => (
+            search::scripts(str_arg(args, 0))
+                .into_iter()
+                .map(|s| s.code)
+                .collect(),
+            None,
+        ),
+        "search.groups" => (
+            search::groups(str_arg(args, 0))
+                .into_iter()
+                .map(|g| g.code)
                 .collect(),
             None,
         ),

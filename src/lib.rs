@@ -8,14 +8,20 @@ mod fold;
 #[rustfmt::skip]
 mod generated;
 #[rustfmt::skip]
+mod generated_groups;
+#[rustfmt::skip]
 mod generated_holidays;
+#[rustfmt::skip]
+mod generated_locales;
 #[rustfmt::skip]
 mod generated_timezones;
 #[rustfmt::skip]
 mod generated_names;
 #[rustfmt::skip]
 mod generated_search;
+pub mod group;
 pub mod holidays;
+pub mod locale;
 pub mod names;
 pub mod search;
 pub mod subdivision;
@@ -23,7 +29,12 @@ pub mod timezone;
 
 pub use country::{Coordinates, Country};
 pub use currency::Currency;
+pub use group::{Category as GroupCategory, Group};
 pub use holidays::{Calendar, Date, Holiday, HolidayStatus, HolidayType, NoCoverage, Weekday};
+pub use locale::{
+    CountryLanguage, Direction, InvalidTag, Language, LanguageScope, LanguageStatus, LanguageType,
+    Script, Tag, WeightedTag,
+};
 pub use subdivision::Subdivision;
 pub use timezone::Zone;
 

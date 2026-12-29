@@ -73,15 +73,26 @@ aliases (`backward`), and 141 CLDR Windows timezone mappings (`by_id`, `canonica
 `resolve`, `is_alias`, `aliases`, `by_country`, `countries_for`, `from_windows`,
 `to_windows`, `nearest`, and `is_valid`).
 
-The `names` module provides localized country, region and currency names, currency
-symbols, native country endonyms, and timezone exemplar cities across the bundled
-CLDR locales. Locale tags use BCP 47 fallback, including script and region parents;
-country names also expose CLDR short forms.
+The `names` module provides localized country, region, group, currency, language,
+script, and timezone exemplar city names, currency symbols, and native country and
+language endonyms across the bundled CLDR locales. Locale tags use BCP 47 fallback,
+including script and region parents; country names also expose CLDR short forms.
+
+The `group` module provides 24 geopolitical, economic, customs, military, and
+regional country groupings (`by_code`, `members`, `member_countries`, `is_member`,
+`by_country`, and `by_category`).
+
+The `locale` module provides 7,989 ISO 639 languages, 226 ISO 15924 scripts,
+CLDR speaker demographics (`by_language`, `by_script`, `likely_script`,
+`by_country`, `spoken_in`, `official_in`), BCP 47 tag parsing and UTS #35
+`maximize`/`minimize`, and RFC 9110 `Accept-Language` negotiation
+(`parse_bcp47`, `parse_accept_language`, `match_accept_language`).
 
 The `search` module provides ranked, typo-tolerant lookup across countries,
-currencies, and IANA timezones (`countries`, `currencies`, and `timezones`),
-combining exact code, symbol, TLD, flag, and calling-code precedence with
-multilingual text matching across all bundled CLDR locales.
+currencies, IANA timezones, languages, scripts, and groups (`countries`,
+`currencies`, `timezones`, `languages`, `scripts`, and `groups`), combining exact
+identifier, symbol, TLD, flag, and calling-code precedence with multilingual text
+matching across all bundled CLDR locales.
 
 ## Data generation
 
