@@ -2,7 +2,7 @@
 name = "choros"
 version = "0.1.0"
 edition = "2024"
-description = "Offline country, currency and subdivision catalogs from a pinned Choros data export"
+description = "Offline country, currency, subdivision and holiday catalogs from a pinned Choros data export"
 readme = "README.md"
 repository = "https://github.com/tabularium-orbis/choros-rs"
 rust-version = "1.85"
