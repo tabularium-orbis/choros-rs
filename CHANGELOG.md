@@ -5,6 +5,15 @@ All notable changes to this crate are documented in this file. Versions follow
 
 ## [Unreleased]
 
+## [0.6.0] - 2026-12-29
+
+### Added
+
+- The `group` module (`all`, `by_code`, `members`, `member_countries`, `is_member`, `by_country`, and `by_category`) covering 24 geopolitical, economic, customs, military, and regional groupings.
+- The `locale` module (`all_languages`, `all_scripts`, `by_language`, `by_script`, `likely_script`, `by_country`, `spoken_in`, `official_in`, `parse_bcp47`, `parse_accept_language`, `match_accept_language`, and `Tag` UTS #35 `maximize`/`minimize`/direction) covering 7,989 ISO 639 languages and 226 ISO 15924 scripts.
+- Extended `names` with `group`, `language`, `script`, and `native_language`, and extended `search` with `languages`, `scripts`, and `groups`.
+- Updated bundled data export to `v1.20261229.4`, including 390 new conformance cases (3,737 total across 62 functions).
+
 ## [0.5.0] - 2026-12-29
 
 ### Added
