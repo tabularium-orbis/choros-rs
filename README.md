@@ -51,7 +51,7 @@ release. `data/choros-data.sha256` pins the release archive by checksum, and
 To move to another release and rebuild the tables, run from the repository root:
 
 ```sh
-scripts/update-data.sh v1.20261228.2
+scripts/update-data.sh v1.20261228.3
 cargo run -p choros-gen
 ```
 

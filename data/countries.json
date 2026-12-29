@@ -120,8 +120,8 @@
   ],
   "capital": "Saint John's",
   "coordinates": {
-   "latitude": 18.4683,
-   "longitude": -66.1061
+   "latitude": 17.05,
+   "longitude": -61.8
   },
   "independent": true
  },
@@ -148,8 +148,8 @@
   ],
   "capital": "The Valley",
   "coordinates": {
-   "latitude": 18.4683,
-   "longitude": -66.1061
+   "latitude": 18.2,
+   "longitude": -63.0667
   },
   "independent": false
  },
@@ -241,8 +241,8 @@
   ],
   "capital": "Luanda",
   "coordinates": {
-   "latitude": 6.45,
-   "longitude": 3.4
+   "latitude": -8.8,
+   "longitude": 13.2333
   },
   "independent": true
  },
@@ -412,8 +412,8 @@
   ],
   "capital": "Oranjestad",
   "coordinates": {
-   "latitude": 18.4683,
-   "longitude": -66.1061
+   "latitude": 12.5,
+   "longitude": -69.9667
   },
   "independent": false
  },
@@ -442,8 +442,8 @@
   ],
   "capital": "Mariehamn",
   "coordinates": {
-   "latitude": 60.1667,
-   "longitude": 24.9667
+   "latitude": 60.1,
+   "longitude": 19.95
   },
   "independent": false
  },
@@ -506,8 +506,8 @@
   ],
   "capital": "Sarajevo",
   "coordinates": {
-   "latitude": 44.8333,
-   "longitude": 20.5
+   "latitude": 43.8667,
+   "longitude": 18.4167
   },
   "independent": true
  },
@@ -630,8 +630,8 @@
   ],
   "capital": "Ouagadougou",
   "coordinates": {
-   "latitude": 5.3167,
-   "longitude": -4.0333
+   "latitude": 12.3667,
+   "longitude": -1.5167
   },
   "independent": true
  },
@@ -692,8 +692,8 @@
   ],
   "capital": "Manama",
   "coordinates": {
-   "latitude": 25.2833,
-   "longitude": 51.5333
+   "latitude": 26.3833,
+   "longitude": 50.5833
   },
   "independent": true
  },
@@ -725,8 +725,8 @@
   ],
   "capital": "Gitega",
   "coordinates": {
-   "latitude": -25.9667,
-   "longitude": 32.5833
+   "latitude": -3.3833,
+   "longitude": 29.3667
   },
   "independent": true
  },
@@ -756,8 +756,8 @@
   ],
   "capital": "Porto-Novo",
   "coordinates": {
-   "latitude": 6.45,
-   "longitude": 3.4
+   "latitude": 6.4833,
+   "longitude": 2.6167
   },
   "independent": true
  },
@@ -782,8 +782,8 @@
   ],
   "capital": "Gustavia",
   "coordinates": {
-   "latitude": 18.4683,
-   "longitude": -66.1061
+   "latitude": 17.8833,
+   "longitude": -62.85
   },
   "independent": false
  },
@@ -844,8 +844,8 @@
   ],
   "capital": "Bandar Seri Begawan",
   "coordinates": {
-   "latitude": 1.55,
-   "longitude": 110.3333
+   "latitude": 4.9333,
+   "longitude": 114.9167
   },
   "independent": true
  },
@@ -911,8 +911,8 @@
   ],
   "capital": "Kralendijk",
   "coordinates": {
-   "latitude": 18.4683,
-   "longitude": -66.1061
+   "latitude": 12.1508,
+   "longitude": -68.2767
   },
   "independent": false
  },
@@ -976,8 +976,8 @@
   ],
   "capital": "Nassau",
   "coordinates": {
-   "latitude": 43.65,
-   "longitude": -79.3833
+   "latitude": 25.0833,
+   "longitude": -77.35
   },
   "independent": true
  },
@@ -1058,8 +1058,8 @@
   ],
   "capital": "Gaborone",
   "coordinates": {
-   "latitude": -25.9667,
-   "longitude": 32.5833
+   "latitude": -24.65,
+   "longitude": 25.9167
   },
   "independent": true
  },
@@ -1177,8 +1177,8 @@
   ],
   "capital": "West Island",
   "coordinates": {
-   "latitude": 16.7833,
-   "longitude": 96.1667
+   "latitude": -12.1667,
+   "longitude": 96.9167
   },
   "independent": false
  },
@@ -1211,8 +1211,8 @@
   ],
   "capital": "Kinshasa",
   "coordinates": {
-   "latitude": -25.9667,
-   "longitude": 32.5833
+   "latitude": -4.3,
+   "longitude": 15.3
   },
   "independent": true
  },
@@ -1242,8 +1242,8 @@
   ],
   "capital": "Bangui",
   "coordinates": {
-   "latitude": 6.45,
-   "longitude": 3.4
+   "latitude": 4.3667,
+   "longitude": 18.5833
   },
   "independent": true
  },
@@ -1276,8 +1276,8 @@
   ],
   "capital": "Brazzaville",
   "coordinates": {
-   "latitude": 6.45,
-   "longitude": 3.4
+   "latitude": -4.2667,
+   "longitude": 15.2833
   },
   "independent": true
  },
@@ -1436,8 +1436,8 @@
   ],
   "capital": "Yaoundé",
   "coordinates": {
-   "latitude": 6.45,
-   "longitude": 3.4
+   "latitude": 4.05,
+   "longitude": 9.7
   },
   "independent": true
  },
@@ -1630,8 +1630,8 @@
   ],
   "capital": "Willemstad",
   "coordinates": {
-   "latitude": 18.4683,
-   "longitude": -66.1061
+   "latitude": 12.1833,
+   "longitude": -69
   },
   "independent": false
  },
@@ -1656,8 +1656,8 @@
   ],
   "capital": "Flying Fish Cove",
   "coordinates": {
-   "latitude": 13.75,
-   "longitude": 100.5167
+   "latitude": -10.4167,
+   "longitude": 105.7167
   },
   "independent": false
  },
@@ -1753,8 +1753,8 @@
   ],
   "capital": "Berlin",
   "coordinates": {
-   "latitude": 47.3833,
-   "longitude": 8.5333
+   "latitude": 52.5,
+   "longitude": 13.3667
   },
   "independent": true
  },
@@ -1785,8 +1785,8 @@
   ],
   "capital": "Djibouti",
   "coordinates": {
-   "latitude": -1.2833,
-   "longitude": 36.8167
+   "latitude": 11.6,
+   "longitude": 43.15
   },
   "independent": true
  },
@@ -1816,8 +1816,8 @@
   ],
   "capital": "Copenhagen",
   "coordinates": {
-   "latitude": 52.5,
-   "longitude": 13.3667
+   "latitude": 55.6667,
+   "longitude": 12.5833
   },
   "independent": true
  },
@@ -1847,8 +1847,8 @@
   ],
   "capital": "Roseau",
   "coordinates": {
-   "latitude": 18.4683,
-   "longitude": -66.1061
+   "latitude": 15.3,
+   "longitude": -61.4
   },
   "independent": true
  },
@@ -2063,8 +2063,8 @@
   ],
   "capital": "Asmara",
   "coordinates": {
-   "latitude": -1.2833,
-   "longitude": 36.8167
+   "latitude": 15.3333,
+   "longitude": 38.8833
   },
   "independent": true
  },
@@ -2125,8 +2125,8 @@
   ],
   "capital": "Addis Ababa",
   "coordinates": {
-   "latitude": -1.2833,
-   "longitude": 36.8167
+   "latitude": 9.0333,
+   "longitude": 38.7
   },
   "independent": true
  },
@@ -2343,8 +2343,8 @@
   ],
   "capital": "Libreville",
   "coordinates": {
-   "latitude": 6.45,
-   "longitude": 3.4
+   "latitude": 0.3833,
+   "longitude": 9.45
   },
   "independent": true
  },
@@ -2408,8 +2408,8 @@
   ],
   "capital": "St. George's",
   "coordinates": {
-   "latitude": 18.4683,
-   "longitude": -66.1061
+   "latitude": 12.05,
+   "longitude": -61.75
   },
   "independent": true
  },
@@ -2492,8 +2492,8 @@
   ],
   "capital": "St. Peter Port",
   "coordinates": {
-   "latitude": 51.5083,
-   "longitude": -0.1253
+   "latitude": 49.4547,
+   "longitude": -2.5361
   },
   "independent": false
  },
@@ -2523,8 +2523,8 @@
   ],
   "capital": "Accra",
   "coordinates": {
-   "latitude": 5.3167,
-   "longitude": -4.0333
+   "latitude": 5.55,
+   "longitude": -0.2167
   },
   "independent": true
  },
@@ -2610,8 +2610,8 @@
   ],
   "capital": "Banjul",
   "coordinates": {
-   "latitude": 5.3167,
-   "longitude": -4.0333
+   "latitude": 13.4667,
+   "longitude": -16.65
   },
   "independent": true
  },
@@ -2641,8 +2641,8 @@
   ],
   "capital": "Conakry",
   "coordinates": {
-   "latitude": 5.3167,
-   "longitude": -4.0333
+   "latitude": 9.5167,
+   "longitude": -13.7167
   },
   "independent": true
  },
@@ -2668,8 +2668,8 @@
   ],
   "capital": "Basse-Terre",
   "coordinates": {
-   "latitude": 18.4683,
-   "longitude": -66.1061
+   "latitude": 16.2333,
+   "longitude": -61.5333
   },
   "independent": false
  },
@@ -2701,8 +2701,8 @@
   ],
   "capital": "Malabo",
   "coordinates": {
-   "latitude": 6.45,
-   "longitude": 3.4
+   "latitude": 3.75,
+   "longitude": 8.7833
   },
   "independent": true
  },
@@ -2994,8 +2994,8 @@
   ],
   "capital": "Zagreb",
   "coordinates": {
-   "latitude": 44.8333,
-   "longitude": 20.5
+   "latitude": 45.8,
+   "longitude": 15.9667
   },
   "independent": true
  },
@@ -3181,8 +3181,8 @@
   ],
   "capital": "Douglas",
   "coordinates": {
-   "latitude": 51.5083,
-   "longitude": -0.1253
+   "latitude": 54.15,
+   "longitude": -4.4667
   },
   "independent": false
  },
@@ -3336,8 +3336,8 @@
   ],
   "capital": "Reykjavik",
   "coordinates": {
-   "latitude": 5.3167,
-   "longitude": -4.0333
+   "latitude": 64.15,
+   "longitude": -21.85
   },
   "independent": true
  },
@@ -3395,8 +3395,8 @@
   ],
   "capital": "Saint Helier",
   "coordinates": {
-   "latitude": 51.5083,
-   "longitude": -0.1253
+   "latitude": 49.1836,
+   "longitude": -2.1067
   },
   "independent": false
  },
@@ -3581,8 +3581,8 @@
   ],
   "capital": "Phnom Penh",
   "coordinates": {
-   "latitude": 13.75,
-   "longitude": 100.5167
+   "latitude": 11.55,
+   "longitude": 104.9167
   },
   "independent": true
  },
@@ -3645,8 +3645,8 @@
   ],
   "capital": "Moroni",
   "coordinates": {
-   "latitude": -1.2833,
-   "longitude": 36.8167
+   "latitude": -11.6833,
+   "longitude": 43.2667
   },
   "independent": true
  },
@@ -3675,8 +3675,8 @@
   ],
   "capital": "Basseterre",
   "coordinates": {
-   "latitude": 18.4683,
-   "longitude": -66.1061
+   "latitude": 17.3,
+   "longitude": -62.7167
   },
   "independent": true
  },
@@ -3775,8 +3775,8 @@
   ],
   "capital": "Kuwait City",
   "coordinates": {
-   "latitude": 24.6333,
-   "longitude": 46.7167
+   "latitude": 29.3333,
+   "longitude": 47.9833
   },
   "independent": true
  },
@@ -3804,8 +3804,8 @@
   ],
   "capital": "George Town",
   "coordinates": {
-   "latitude": 8.9667,
-   "longitude": -79.5333
+   "latitude": 19.3,
+   "longitude": -81.3833
   },
   "independent": false
  },
@@ -3870,8 +3870,8 @@
   ],
   "capital": "Vientiane",
   "coordinates": {
-   "latitude": 13.75,
-   "longitude": 100.5167
+   "latitude": 17.9667,
+   "longitude": 102.6
   },
   "independent": true
  },
@@ -3931,8 +3931,8 @@
   ],
   "capital": "Castries",
   "coordinates": {
-   "latitude": 18.4683,
-   "longitude": -66.1061
+   "latitude": 14.0167,
+   "longitude": -61
   },
   "independent": true
  },
@@ -3963,8 +3963,8 @@
   ],
   "capital": "Vaduz",
   "coordinates": {
-   "latitude": 47.3833,
-   "longitude": 8.5333
+   "latitude": 47.15,
+   "longitude": 9.5167
   },
   "independent": true
  },
@@ -4059,8 +4059,8 @@
   ],
   "capital": "Maseru",
   "coordinates": {
-   "latitude": -26.25,
-   "longitude": 28
+   "latitude": -29.4667,
+   "longitude": 27.5
   },
   "independent": true
  },
@@ -4123,8 +4123,8 @@
   ],
   "capital": "Luxembourg",
   "coordinates": {
-   "latitude": 50.8333,
-   "longitude": 4.3333
+   "latitude": 49.6,
+   "longitude": 6.15
   },
   "independent": true
  },
@@ -4248,8 +4248,8 @@
   ],
   "capital": "Monaco",
   "coordinates": {
-   "latitude": 48.8667,
-   "longitude": 2.3333
+   "latitude": 43.7,
+   "longitude": 7.3833
   },
   "independent": true
  },
@@ -4314,8 +4314,8 @@
   ],
   "capital": "Podgorica",
   "coordinates": {
-   "latitude": 44.8333,
-   "longitude": 20.5
+   "latitude": 42.4333,
+   "longitude": 19.2667
   },
   "independent": true
  },
@@ -4340,8 +4340,8 @@
   ],
   "capital": "Marigot",
   "coordinates": {
-   "latitude": 18.4683,
-   "longitude": -66.1061
+   "latitude": 18.0667,
+   "longitude": -63.0833
   },
   "independent": false
  },
@@ -4373,8 +4373,8 @@
   ],
   "capital": "Antananarivo",
   "coordinates": {
-   "latitude": -1.2833,
-   "longitude": 36.8167
+   "latitude": -18.9167,
+   "longitude": 47.5167
   },
   "independent": true
  },
@@ -4403,8 +4403,8 @@
   ],
   "capital": "Majuro",
   "coordinates": {
-   "latitude": 1.4167,
-   "longitude": 173
+   "latitude": 9.0833,
+   "longitude": 167.3333
   },
   "independent": true
  },
@@ -4437,8 +4437,8 @@
   ],
   "capital": "Skopje",
   "coordinates": {
-   "latitude": 44.8333,
-   "longitude": 20.5
+   "latitude": 41.9833,
+   "longitude": 21.4333
   },
   "independent": true
  },
@@ -4468,8 +4468,8 @@
   ],
   "capital": "Bamako",
   "coordinates": {
-   "latitude": 5.3167,
-   "longitude": -4.0333
+   "latitude": 12.65,
+   "longitude": -8
   },
   "independent": true
  },
@@ -4594,8 +4594,8 @@
   ],
   "capital": "Saipan",
   "coordinates": {
-   "latitude": 13.4667,
-   "longitude": 144.75
+   "latitude": 15.2,
+   "longitude": 145.75
   },
   "independent": false
  },
@@ -4652,8 +4652,8 @@
   ],
   "capital": "Nouakchott",
   "coordinates": {
-   "latitude": 5.3167,
-   "longitude": -4.0333
+   "latitude": 18.1,
+   "longitude": -15.95
   },
   "independent": true
  },
@@ -4680,8 +4680,8 @@
   ],
   "capital": "Plymouth",
   "coordinates": {
-   "latitude": 18.4683,
-   "longitude": -66.1061
+   "latitude": 16.7167,
+   "longitude": -62.2167
   },
   "independent": false
  },
@@ -4807,8 +4807,8 @@
   ],
   "capital": "Lilongwe",
   "coordinates": {
-   "latitude": -25.9667,
-   "longitude": 32.5833
+   "latitude": -15.7833,
+   "longitude": 35
   },
   "independent": true
  },
@@ -4990,8 +4990,8 @@
   ],
   "capital": "Niamey",
   "coordinates": {
-   "latitude": 6.45,
-   "longitude": 3.4
+   "latitude": 13.5167,
+   "longitude": 2.1167
   },
   "independent": true
  },
@@ -5113,8 +5113,8 @@
   ],
   "capital": "Amsterdam",
   "coordinates": {
-   "latitude": 50.8333,
-   "longitude": 4.3333
+   "latitude": 52.3667,
+   "longitude": 4.9
   },
   "independent": true
  },
@@ -5146,8 +5146,8 @@
   ],
   "capital": "Oslo",
   "coordinates": {
-   "latitude": 52.5,
-   "longitude": 13.3667
+   "latitude": 59.9167,
+   "longitude": 10.75
   },
   "independent": true
  },
@@ -5298,8 +5298,8 @@
   ],
   "capital": "Muscat",
   "coordinates": {
-   "latitude": 25.3,
-   "longitude": 55.3
+   "latitude": 23.6,
+   "longitude": 58.5833
   },
   "independent": true
  },
@@ -5791,8 +5791,8 @@
   ],
   "capital": "Saint-Denis",
   "coordinates": {
-   "latitude": 25.3,
-   "longitude": 55.3
+   "latitude": -20.8667,
+   "longitude": 55.4667
   },
   "independent": false
  },
@@ -5918,8 +5918,8 @@
   ],
   "capital": "Kigali",
   "coordinates": {
-   "latitude": -25.9667,
-   "longitude": 32.5833
+   "latitude": -1.95,
+   "longitude": 30.0667
   },
   "independent": true
  },
@@ -6010,8 +6010,8 @@
   ],
   "capital": "Victoria",
   "coordinates": {
-   "latitude": 25.3,
-   "longitude": 55.3
+   "latitude": -4.6667,
+   "longitude": 55.4667
   },
   "independent": true
  },
@@ -6073,8 +6073,8 @@
   ],
   "capital": "Stockholm",
   "coordinates": {
-   "latitude": 52.5,
-   "longitude": 13.3667
+   "latitude": 59.3333,
+   "longitude": 18.05
   },
   "independent": true
  },
@@ -6134,8 +6134,8 @@
   ],
   "capital": "Jamestown",
   "coordinates": {
-   "latitude": 5.3167,
-   "longitude": -4.0333
+   "latitude": -15.9167,
+   "longitude": -5.7
   },
   "independent": false
  },
@@ -6165,8 +6165,8 @@
   ],
   "capital": "Ljubljana",
   "coordinates": {
-   "latitude": 44.8333,
-   "longitude": 20.5
+   "latitude": 46.05,
+   "longitude": 14.5167
   },
   "independent": true
  },
@@ -6191,8 +6191,8 @@
   ],
   "capital": "Longyearbyen",
   "coordinates": {
-   "latitude": 52.5,
-   "longitude": 13.3667
+   "latitude": 78,
+   "longitude": 16
   },
   "independent": false
  },
@@ -6222,8 +6222,8 @@
   ],
   "capital": "Bratislava",
   "coordinates": {
-   "latitude": 50.0833,
-   "longitude": 14.4333
+   "latitude": 48.15,
+   "longitude": 17.1167
   },
   "independent": true
  },
@@ -6253,8 +6253,8 @@
   ],
   "capital": "Freetown",
   "coordinates": {
-   "latitude": 5.3167,
-   "longitude": -4.0333
+   "latitude": 8.5,
+   "longitude": -13.25
   },
   "independent": true
  },
@@ -6284,8 +6284,8 @@
   ],
   "capital": "City of San Marino",
   "coordinates": {
-   "latitude": 41.9,
-   "longitude": 12.4833
+   "latitude": 43.9167,
+   "longitude": 12.4667
   },
   "independent": true
  },
@@ -6316,8 +6316,8 @@
   ],
   "capital": "Dakar",
   "coordinates": {
-   "latitude": 5.3167,
-   "longitude": -4.0333
+   "latitude": 14.6667,
+   "longitude": -17.4333
   },
   "independent": true
  },
@@ -6348,8 +6348,8 @@
   ],
   "capital": "Mogadishu",
   "coordinates": {
-   "latitude": -1.2833,
-   "longitude": 36.8167
+   "latitude": 2.0667,
+   "longitude": 45.3667
   },
   "independent": true
  },
@@ -6500,8 +6500,8 @@
   ],
   "capital": "Philipsburg",
   "coordinates": {
-   "latitude": 18.4683,
-   "longitude": -66.1061
+   "latitude": 18.0514,
+   "longitude": -63.0472
   },
   "independent": false
  },
@@ -6569,8 +6569,8 @@
   ],
   "capital": "Lobamba",
   "coordinates": {
-   "latitude": -26.25,
-   "longitude": 28
+   "latitude": -26.3,
+   "longitude": 31.1
   },
   "independent": true
  },
@@ -6652,8 +6652,8 @@
   ],
   "capital": "Port-aux-Français",
   "coordinates": {
-   "latitude": 25.3,
-   "longitude": 55.3
+   "latitude": -49.3528,
+   "longitude": 70.2175
   },
   "independent": false
  },
@@ -6683,8 +6683,8 @@
   ],
   "capital": "Lomé",
   "coordinates": {
-   "latitude": 5.3167,
-   "longitude": -4.0333
+   "latitude": 6.1333,
+   "longitude": 1.2167
   },
   "independent": true
  },
@@ -6967,8 +6967,8 @@
   ],
   "capital": "Port of Spain",
   "coordinates": {
-   "latitude": 18.4683,
-   "longitude": -66.1061
+   "latitude": 10.65,
+   "longitude": -61.5167
   },
   "independent": true
  },
@@ -6996,8 +6996,8 @@
   ],
   "capital": "Funafuti",
   "coordinates": {
-   "latitude": 1.4167,
-   "longitude": 173
+   "latitude": -8.5167,
+   "longitude": 179.2167
   },
   "independent": true
  },
@@ -7069,8 +7069,8 @@
   ],
   "capital": "Dodoma",
   "coordinates": {
-   "latitude": -1.2833,
-   "longitude": 36.8167
+   "latitude": -6.8,
+   "longitude": 39.2833
   },
   "independent": true
  },
@@ -7100,8 +7100,8 @@
   ],
   "capital": "Kyiv",
   "coordinates": {
-   "latitude": 44.95,
-   "longitude": 34.1
+   "latitude": 50.4333,
+   "longitude": 30.5167
   },
   "independent": true
  },
@@ -7132,8 +7132,8 @@
   ],
   "capital": "Kampala",
   "coordinates": {
-   "latitude": -1.2833,
-   "longitude": 36.8167
+   "latitude": 0.3167,
+   "longitude": 32.4167
   },
   "independent": true
  },
@@ -7154,8 +7154,8 @@
    "en"
   ],
   "coordinates": {
-   "latitude": -14.2667,
-   "longitude": -170.7
+   "latitude": 28.2167,
+   "longitude": -177.3667
   },
   "independent": false
  },
@@ -7282,8 +7282,8 @@
   ],
   "capital": "Vatican City",
   "coordinates": {
-   "latitude": 41.9,
-   "longitude": 12.4833
+   "latitude": 41.9022,
+   "longitude": 12.4531
   },
   "independent": true
  },
@@ -7312,8 +7312,8 @@
   ],
   "capital": "Kingstown",
   "coordinates": {
-   "latitude": 18.4683,
-   "longitude": -66.1061
+   "latitude": 13.15,
+   "longitude": -61.2333
   },
   "independent": true
  },
@@ -7377,8 +7377,8 @@
   ],
   "capital": "Road Town",
   "coordinates": {
-   "latitude": 18.4683,
-   "longitude": -66.1061
+   "latitude": 18.45,
+   "longitude": -64.6167
   },
   "independent": false
  },
@@ -7407,8 +7407,8 @@
   ],
   "capital": "Charlotte Amalie",
   "coordinates": {
-   "latitude": 18.4683,
-   "longitude": -66.1061
+   "latitude": 18.35,
+   "longitude": -64.9333
   },
   "independent": false
  },
@@ -7442,8 +7442,8 @@
   ],
   "capital": "Hanoi",
   "coordinates": {
-   "latitude": 13.75,
-   "longitude": 100.5167
+   "latitude": 10.75,
+   "longitude": 106.6667
   },
   "independent": true
  },
@@ -7501,8 +7501,8 @@
   ],
   "capital": "Mata-Utu",
   "coordinates": {
-   "latitude": 1.4167,
-   "longitude": 173
+   "latitude": -13.3,
+   "longitude": -176.1667
   },
   "independent": false
  },
@@ -7598,8 +7598,8 @@
   ],
   "capital": "Sana'a",
   "coordinates": {
-   "latitude": 24.6333,
-   "longitude": 46.7167
+   "latitude": 12.75,
+   "longitude": 45.2
   },
   "independent": true
  },
@@ -7625,8 +7625,8 @@
   ],
   "capital": "Mamoudzou",
   "coordinates": {
-   "latitude": -1.2833,
-   "longitude": 36.8167
+   "latitude": -12.7833,
+   "longitude": 45.2333
   },
   "independent": false
  },
@@ -7687,8 +7687,8 @@
   ],
   "capital": "Lusaka",
   "coordinates": {
-   "latitude": -25.9667,
-   "longitude": 32.5833
+   "latitude": -15.4167,
+   "longitude": 28.2833
   },
   "independent": true
  },
@@ -7721,8 +7721,8 @@
   ],
   "capital": "Harare",
   "coordinates": {
-   "latitude": -25.9667,
-   "longitude": 32.5833
+   "latitude": -17.8333,
+   "longitude": 31.05
   },
   "independent": true
  }
