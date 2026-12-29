@@ -9,7 +9,7 @@ mod fold;
 mod generated;
 pub mod subdivision;
 
-pub use country::Country;
+pub use country::{Coordinates, Country};
 pub use currency::Currency;
 pub use subdivision::Subdivision;
 
