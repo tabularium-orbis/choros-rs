@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Data Correction / Standard Update
+    url: https://github.com/tabularium-orbis/choros/issues/new?template=data_correction.yml
+    about: Report incorrect or missing source data in the upstream Go repository.
