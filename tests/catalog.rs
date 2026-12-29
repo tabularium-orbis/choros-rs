@@ -139,9 +139,15 @@ fn currency_name_lookups() {
 
 #[test]
 fn countries_have_coordinates() {
-    let argentina = country::by_alpha2("AR").unwrap().coordinates.unwrap();
-    assert!((argentina.latitude - -34.6).abs() < 0.1, "{argentina:?}");
-    assert!((argentina.longitude - -58.45).abs() < 0.1, "{argentina:?}");
+    let brazil = country::by_alpha2("BR").unwrap().coordinates.unwrap();
+    assert!((brazil.latitude - -23.5333).abs() < 0.1, "{brazil:?}");
+    assert!((brazil.longitude - -46.6167).abs() < 0.1, "{brazil:?}");
+    let australia = country::by_alpha2("AU").unwrap().coordinates.unwrap();
+    assert!((australia.latitude - -33.8667).abs() < 0.1, "{australia:?}");
+    assert!(
+        (australia.longitude - 151.2167).abs() < 0.1,
+        "{australia:?}"
+    );
     let without: Vec<&str> = country::all()
         .iter()
         .filter(|country| country.coordinates.is_none())

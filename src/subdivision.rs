@@ -2,7 +2,7 @@
 //!
 //! Lookups ignore surrounding space and letter case.
 
-use crate::fold::fold;
+use crate::fold::{cmp_ascii_upper, fold};
 use crate::generated::SUBDIVISIONS;
 
 /// An administrative subdivision from ISO 3166-2.
@@ -28,19 +28,25 @@ pub fn all() -> &'static [Subdivision] {
 
 /// Finds a subdivision by its ISO 3166-2 code.
 pub fn by_code(code: &str) -> Option<&'static Subdivision> {
-    let code = code.trim().to_ascii_uppercase();
+    let code = code.trim();
+    if code.is_empty() || !code.is_ascii() {
+        return None;
+    }
     let index = SUBDIVISIONS
-        .binary_search_by(|subdivision| subdivision.code.cmp(&code))
+        .binary_search_by(|subdivision| cmp_ascii_upper(subdivision.code, code))
         .ok()?;
     SUBDIVISIONS.get(index)
 }
 
 /// Returns the subdivisions of a country, sorted by code.
 pub fn by_country(country: &str) -> &'static [Subdivision] {
-    let country = country.trim().to_ascii_uppercase();
-    let start = SUBDIVISIONS.partition_point(|s| s.country < country.as_str());
+    let country = country.trim();
+    if country.is_empty() || !country.is_ascii() {
+        return &[];
+    }
+    let start = SUBDIVISIONS.partition_point(|s| cmp_ascii_upper(s.country, country).is_lt());
     let rest = &SUBDIVISIONS[start..];
-    &rest[..rest.partition_point(|s| s.country == country)]
+    &rest[..rest.partition_point(|s| cmp_ascii_upper(s.country, country).is_eq())]
 }
 
 /// Finds a subdivision of a country by name, ignoring case and Latin diacritics.
@@ -73,11 +79,13 @@ pub fn top_level(country: &str) -> impl Iterator<Item = &'static Subdivision> + 
 
 /// Returns the direct children of a subdivision, given its ISO 3166-2 code.
 pub fn children(parent: &str) -> impl Iterator<Item = &'static Subdivision> + use<> {
-    let parent = parent.trim().to_ascii_uppercase();
-    let country = parent.split('-').next().unwrap_or_default();
-    by_country(country)
+    let (slice, code) = match by_code(parent) {
+        Some(record) => (by_country(record.country), record.code),
+        None => (&[][..], ""),
+    };
+    slice
         .iter()
-        .filter(move |subdivision| subdivision.parent == Some(parent.as_str()))
+        .filter(move |subdivision| subdivision.parent == Some(code))
 }
 
 /// Returns the subdivisions of a country in a category, such as `State`.

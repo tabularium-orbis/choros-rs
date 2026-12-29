@@ -3,8 +3,8 @@
 //! Lookups ignore surrounding space and letter case. Name lookups also ignore Latin
 //! diacritics.
 
-use crate::fold::fold;
-use crate::generated::COUNTRIES;
+use crate::fold::{cmp_ascii_upper, fold};
+use crate::generated::{COUNTRIES, COUNTRY_BY_ALPHA3, COUNTRY_BY_NAME, COUNTRY_BY_NUMERIC};
 
 /// A position in decimal degrees.
 #[derive(Clone, Copy, Debug, PartialEq)]
@@ -38,9 +38,8 @@ pub struct Country {
     pub demonym: Option<&'static str>,
     /// Capital city.
     pub capital: Option<&'static str>,
-    /// A reference position: usually the city of the first IANA time zone listed for the
-    /// country. It is not the country's centre and can be far from the capital: for
-    /// Brazil it is the island of Fernando de Noronha. `None` for the uninhabited Bouvet
+    /// Position of the country's primary time zone city (for Brazil it is São Paulo;
+    /// for Australia, Sydney; for Russia, Moscow). `None` for the uninhabited Bouvet
     /// Island and Heard Island and McDonald Islands, which have no time zone.
     pub coordinates: Option<Coordinates>,
     /// UN M49 region code, such as `019`.
@@ -79,25 +78,37 @@ pub fn all() -> &'static [Country] {
 /// Finds a country by its two-letter code.
 pub fn by_alpha2(code: &str) -> Option<&'static Country> {
     let code = code.trim();
-    COUNTRIES
-        .iter()
-        .find(|country| country.alpha2.eq_ignore_ascii_case(code))
+    if code.is_empty() || !code.is_ascii() {
+        return None;
+    }
+    let index = COUNTRIES
+        .binary_search_by(|country| cmp_ascii_upper(country.alpha2, code))
+        .ok()?;
+    COUNTRIES.get(index)
 }
 
 /// Finds a country by its three-letter code.
 pub fn by_alpha3(code: &str) -> Option<&'static Country> {
     let code = code.trim();
-    COUNTRIES
-        .iter()
-        .find(|country| country.alpha3.eq_ignore_ascii_case(code))
+    if code.is_empty() || !code.is_ascii() {
+        return None;
+    }
+    let pos = COUNTRY_BY_ALPHA3
+        .binary_search_by(|(key, _)| cmp_ascii_upper(key, code))
+        .ok()?;
+    COUNTRIES.get(COUNTRY_BY_ALPHA3[pos].1)
 }
 
 /// Finds a country by its three-digit numeric code, including leading zeroes.
 pub fn by_numeric(code: &str) -> Option<&'static Country> {
     let code = code.trim();
-    COUNTRIES
-        .iter()
-        .find(|country| !code.is_empty() && country.numeric == code)
+    if code.is_empty() {
+        return None;
+    }
+    let pos = COUNTRY_BY_NUMERIC
+        .binary_search_by(|(key, _)| (*key).cmp(code))
+        .ok()?;
+    COUNTRIES.get(COUNTRY_BY_NUMERIC[pos].1)
 }
 
 /// Finds a country by its name, official name or an alias, ignoring case and Latin
@@ -114,11 +125,8 @@ pub fn by_name(name: &str) -> Option<&'static Country> {
     if key.is_empty() {
         return None;
     }
-    COUNTRIES.iter().find(|country| {
-        [country.name]
-            .into_iter()
-            .chain(country.official_name)
-            .chain(country.aliases.iter().copied())
-            .any(|name| fold(name) == key)
-    })
+    let pos = COUNTRY_BY_NAME
+        .binary_search_by(|(entry, _)| (*entry).cmp(key.as_str()))
+        .ok()?;
+    COUNTRIES.get(COUNTRY_BY_NAME[pos].1)
 }

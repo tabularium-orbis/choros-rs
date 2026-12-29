@@ -11,14 +11,14 @@ All notable changes to this crate are documented in this file. Versions follow
 - `DATA_VERSION`, the Choros release that the bundled data comes from.
 - Kosovo, under its user-assigned code `XK`. It has no ISO numeric code, so its `numeric` is empty.
 - Full country records: aliases, demonym, capital, region, currencies, languages, calling codes, top-level domain, IOC, FIFA and vehicle codes, and whether the country is independent.
-- Country `coordinates`: a reference position, usually the city of the first time zone listed for the country and not its centre. Bouvet Island and Heard Island and McDonald Islands have none.
+- Country `coordinates`: position of the country's primary time zone city (such as São Paulo for Brazil, Sydney for Australia, Moscow for Russia). Bouvet Island and Heard Island and McDonald Islands have none.
 - Currency symbols, decimal places and the countries that use each currency.
 - The `subdivision` module, with ISO 3166-2 lookups by code, country, name, category and parent.
 
 ### Changed
 - Country and currency lookups moved from the crate root into the `country` and `currency` modules: `by_alpha2` is `country::by_alpha2`, `by_country_numeric` is `country::by_numeric`, `by_currency_code` is `currency::by_code`, `by_currency_numeric` is `currency::by_numeric`, and `countries` and `currencies` are `country::all` and `currency::all`.
 - Country and currency code lookups ignore surrounding space, as subdivision lookups do.
-- Data comes from the Choros data export `v1.20261228.3` instead of separate ISO snapshots. Countries are now sorted by two-letter code.
+- Data comes from the Choros data export `v1.20261229.0` instead of separate ISO snapshots. Countries are now sorted by two-letter code, and lookups use generated static sorted index tables with zero-allocation ASCII code comparisons.
 - Choros-authored code is licensed under Apache-2.0 instead of MIT. Bundled ISO data stays under LGPL-2.1-or-later, and the bundled Unicode CLDR data is under Unicode-3.0.
 - `Country` implements `PartialEq` but no longer `Eq`, because its coordinates are floating-point numbers.
 - `Country` and `Currency` are `#[non_exhaustive]`, so new fields are not a breaking change.

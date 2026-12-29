@@ -1,4 +1,26 @@
-//! Name folding shared by the lookups.
+//! Name folding and zero-allocation ASCII code comparison shared by the lookups.
+
+use std::cmp::Ordering;
+
+/// Compares an uppercase ASCII key from a generated table against an ASCII input,
+/// ignoring ASCII letter case without allocating.
+pub(crate) fn cmp_ascii_upper(table_upper: &str, input: &str) -> Ordering {
+    let mut a = table_upper.bytes();
+    let mut b = input.bytes();
+    loop {
+        match (a.next(), b.next()) {
+            (Some(x), Some(y)) => {
+                let ord = x.cmp(&y.to_ascii_uppercase());
+                if ord != Ordering::Equal {
+                    return ord;
+                }
+            }
+            (None, None) => return Ordering::Equal,
+            (None, Some(_)) => return Ordering::Less,
+            (Some(_), None) => return Ordering::Greater,
+        }
+    }
+}
 
 /// Lowercases a name and removes Latin diacritics.
 pub(crate) fn fold(name: &str) -> String {

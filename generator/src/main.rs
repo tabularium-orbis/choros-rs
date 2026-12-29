@@ -3,6 +3,7 @@
 //! Run `cargo run -p choros-gen` to write the file, or add `-- --check` to fail
 //! when it is out of date.
 
+use std::collections::BTreeMap;
 use std::error::Error;
 use std::fmt::Write as _;
 use std::fs;
@@ -12,6 +13,10 @@ use std::process::ExitCode;
 use serde::de::DeserializeOwned;
 use serde_json::Value;
 use sha2::{Digest, Sha256};
+
+#[allow(dead_code)]
+#[path = "../../src/fold.rs"]
+mod fold;
 
 const OUTPUT: &str = "src/generated.rs";
 
@@ -128,6 +133,7 @@ pub(crate) const DATA_VERSION: &str = {};
     );
 
     table(&mut out, "COUNTRIES", "Country", &export.countries, country)?;
+    country_indexes(&mut out, &export.countries)?;
     table(
         &mut out,
         "CURRENCIES",
@@ -135,6 +141,7 @@ pub(crate) const DATA_VERSION: &str = {};
         &export.currencies,
         currency,
     )?;
+    currency_indexes(&mut out, &export.currencies)?;
     table(
         &mut out,
         "SUBDIVISIONS",
@@ -143,6 +150,83 @@ pub(crate) const DATA_VERSION: &str = {};
         subdivision,
     )?;
     Ok(out)
+}
+
+/// Writes a sorted static lookup index mapping key strings to record indices.
+fn index_table(out: &mut String, name: &str, entries: &BTreeMap<String, usize>) -> Result<()> {
+    writeln!(out, "\npub(crate) static {name}: &[(&str, usize)] = &[")?;
+    for (key, index) in entries {
+        writeln!(out, "    ({}, {index}),", literal(key))?;
+    }
+    out.push_str("];\n");
+    Ok(())
+}
+
+fn country_indexes(out: &mut String, records: &[Value]) -> Result<()> {
+    let mut by_alpha3 = BTreeMap::new();
+    let mut by_numeric = BTreeMap::new();
+    let mut by_name = BTreeMap::new();
+
+    for (index, record) in records.iter().enumerate() {
+        let alpha3 = required(record, "alpha3")?;
+        by_alpha3.entry(alpha3.to_owned()).or_insert(index);
+        if let Some(numeric) = optional(record, "numeric")? {
+            if !numeric.is_empty() {
+                by_numeric.entry(numeric.to_owned()).or_insert(index);
+            }
+        }
+        let mut add_name = |raw: &str| {
+            let key = fold::fold(raw);
+            if !key.is_empty() {
+                by_name.entry(key).or_insert(index);
+            }
+        };
+        add_name(required(record, "name")?);
+        if let Some(official) = optional(record, "official_name")? {
+            add_name(official);
+        }
+        if let Some(Value::Array(aliases)) = record.get("aliases") {
+            for alias in aliases {
+                if let Some(text) = alias.as_str() {
+                    add_name(text);
+                }
+            }
+        }
+    }
+
+    index_table(out, "COUNTRY_BY_ALPHA3", &by_alpha3)?;
+    index_table(out, "COUNTRY_BY_NUMERIC", &by_numeric)?;
+    index_table(out, "COUNTRY_BY_NAME", &by_name)
+}
+
+fn currency_indexes(out: &mut String, records: &[Value]) -> Result<()> {
+    let mut by_numeric = BTreeMap::new();
+    let mut by_name: BTreeMap<String, (usize, bool)> = BTreeMap::new();
+
+    for (index, record) in records.iter().enumerate() {
+        let numeric = required(record, "numeric")?;
+        by_numeric.entry(numeric.to_owned()).or_insert(index);
+        let key = fold::fold(required(record, "name")?);
+        if !key.is_empty() {
+            let used =
+                matches!(record.get("countries"), Some(Value::Array(items)) if !items.is_empty());
+            by_name
+                .entry(key)
+                .and_modify(|existing| {
+                    if !existing.1 && used {
+                        *existing = (index, true);
+                    }
+                })
+                .or_insert((index, used));
+        }
+    }
+
+    let names: BTreeMap<String, usize> = by_name
+        .into_iter()
+        .map(|(key, (index, _))| (key, index))
+        .collect();
+    index_table(out, "CURRENCY_BY_NUMERIC", &by_numeric)?;
+    index_table(out, "CURRENCY_BY_NAME", &names)
 }
 
 type Fields = Vec<(&'static str, String)>;
@@ -185,7 +269,7 @@ fn country(record: &Value) -> Result<Fields> {
         ("aliases", list(record, "aliases")?),
         ("demonym", maybe("demonym")?),
         ("capital", maybe("capital")?),
-        ("coordinates", coordinates(&record["coordinates"])?),
+        ("coordinates", coordinates(record.get("coordinates"))?),
         ("region", text("region")?),
         ("region_name", text("region_name")?),
         ("subregion", text("subregion")?),
@@ -202,7 +286,10 @@ fn country(record: &Value) -> Result<Fields> {
     ])
 }
 
-fn coordinates(value: &Value) -> Result<String> {
+fn coordinates(value: Option<&Value>) -> Result<String> {
+    let Some(value) = value else {
+        return Ok("None".into());
+    };
     let degrees = |name: &str, limit: f64| {
         value[name]
             .as_f64()
@@ -210,7 +297,6 @@ fn coordinates(value: &Value) -> Result<String> {
             .ok_or_else(|| format!("coordinates: missing or invalid {name:?} in {value}"))
     };
     let (latitude, longitude) = (degrees("latitude", 90.0)?, degrees("longitude", 180.0)?);
-    // The export has no other mark for a country without a position.
     if latitude == 0.0 && longitude == 0.0 {
         return Ok("None".into());
     }
@@ -379,10 +465,11 @@ mod tests {
             let error = generate(&export(vec![], vec![currency])).unwrap_err();
             assert!(error.to_string().contains(want), "{error}");
         }
+        assert_eq!(coordinates(None).unwrap(), "None");
         let origin = json!({"latitude": 0, "longitude": 0});
-        assert_eq!(coordinates(&origin).unwrap(), "None");
-        assert!(coordinates(&Value::Null).is_err());
-        assert!(coordinates(&json!({"latitude": 91, "longitude": 0})).is_err());
+        assert_eq!(coordinates(Some(&origin)).unwrap(), "None");
+        assert!(coordinates(Some(&Value::Null)).is_err());
+        assert!(coordinates(Some(&json!({"latitude": 91, "longitude": 0}))).is_err());
         assert!(flag("bra").is_err());
         assert!(flag("é").is_err());
     }

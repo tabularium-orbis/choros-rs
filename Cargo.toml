@@ -2,11 +2,13 @@
 name = "choros"
 version = "0.1.0"
 edition = "2024"
-description = "Experimental Rust port of Choros's offline country and currency catalogs"
+description = "Offline country, currency and subdivision catalogs from a pinned Choros data export"
 readme = "README.md"
 repository = "https://github.com/tabularium-orbis/choros-rs"
 rust-version = "1.85"
 license = "Apache-2.0 AND LGPL-2.1-or-later AND Unicode-3.0"
+keywords = ["country", "currency", "subdivision", "iso-3166", "iso-4217"]
+categories = ["internationalization", "data-structures"]
 
 [lib]
 name = "choros"
