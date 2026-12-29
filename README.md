@@ -33,12 +33,12 @@ The generated tables are built from the pinned ISO JSON snapshots in `data/`.
 checksums. From the repository root, run:
 
 ```sh
-python3 generate.py
-python3 generate.py --check
+cargo run -p choros-gen
+cargo run -p choros-gen -- --check
 ```
 
-Generated tables are checked in, so building the crate does not need Python or
-network access.
+The generator in `generator/` is not published. Generated tables are checked in,
+so the `choros` crate has no dependencies and builds without network access.
 
 ## Licensing
 
