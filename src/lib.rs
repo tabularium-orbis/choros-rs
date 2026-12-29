@@ -1,4 +1,6 @@
 //! Offline country and currency lookups from Choros's pinned ISO data.
+#![doc = ""]
+#![doc = include_str!("../README.md")]
 
 mod generated;
 
