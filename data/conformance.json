@@ -27665,6 +27665,1938 @@
   "want": null
  },
  {
+  "function": "group.by_code",
+  "args": [
+   ""
+  ],
+  "want": null
+ },
+ {
+  "function": "group.by_code",
+  "args": [
+   " "
+  ],
+  "want": null
+ },
+ {
+  "function": "group.by_code",
+  "args": [
+   "ß"
+  ],
+  "want": null
+ },
+ {
+  "function": "group.by_code",
+  "args": [
+   "ıN"
+  ],
+  "want": null
+ },
+ {
+  "function": "group.by_code",
+  "args": [
+   "ıNR"
+  ],
+  "want": null
+ },
+ {
+  "function": "group.by_code",
+  "args": [
+   "ſE"
+  ],
+  "want": null
+ },
+ {
+  "function": "group.by_code",
+  "args": [
+   "Z"
+  ],
+  "want": null
+ },
+ {
+  "function": "group.by_code",
+  "args": [
+   "ZZ"
+  ],
+  "want": null
+ },
+ {
+  "function": "group.by_code",
+  "args": [
+   "ZZZ"
+  ],
+  "want": null
+ },
+ {
+  "function": "group.by_code",
+  "args": [
+   "ZZ-ZZ"
+  ],
+  "want": null
+ },
+ {
+  "function": "group.by_code",
+  "args": [
+   "EU"
+  ],
+  "want": "EU"
+ },
+ {
+  "function": "group.by_code",
+  "args": [
+   "eu"
+  ],
+  "want": "EU"
+ },
+ {
+  "function": "group.by_code",
+  "args": [
+   " EU\t"
+  ],
+  "want": "EU"
+ },
+ {
+  "function": "group.by_code",
+  "args": [
+   "EUX"
+  ],
+  "want": null
+ },
+ {
+  "function": "group.by_code",
+  "args": [
+   "MERCOSUR"
+  ],
+  "want": "MERCOSUR"
+ },
+ {
+  "function": "group.by_code",
+  "args": [
+   "mercosur"
+  ],
+  "want": "MERCOSUR"
+ },
+ {
+  "function": "group.by_code",
+  "args": [
+   " MERCOSUR\t"
+  ],
+  "want": "MERCOSUR"
+ },
+ {
+  "function": "group.by_code",
+  "args": [
+   "MERCOSURX"
+  ],
+  "want": null
+ },
+ {
+  "function": "group.by_code",
+  "args": [
+   "NATO"
+  ],
+  "want": "NATO"
+ },
+ {
+  "function": "group.by_code",
+  "args": [
+   "nato"
+  ],
+  "want": "NATO"
+ },
+ {
+  "function": "group.by_code",
+  "args": [
+   " NATO\t"
+  ],
+  "want": "NATO"
+ },
+ {
+  "function": "group.by_code",
+  "args": [
+   "NATOX"
+  ],
+  "want": null
+ },
+ {
+  "function": "group.by_code",
+  "args": [
+   "SCHENGEN"
+  ],
+  "want": "SCHENGEN"
+ },
+ {
+  "function": "group.by_code",
+  "args": [
+   "schengen"
+  ],
+  "want": "SCHENGEN"
+ },
+ {
+  "function": "group.by_code",
+  "args": [
+   " SCHENGEN\t"
+  ],
+  "want": "SCHENGEN"
+ },
+ {
+  "function": "group.by_code",
+  "args": [
+   "SCHENGENX"
+  ],
+  "want": null
+ },
+ {
+  "function": "group.members",
+  "args": [
+   "EU"
+  ],
+  "want": [
+   "AT",
+   "BE",
+   "BG",
+   "CY",
+   "CZ",
+   "DE",
+   "DK",
+   "EE",
+   "ES",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "HU",
+   "IE",
+   "IT",
+   "LT",
+   "LU",
+   "LV",
+   "MT",
+   "NL",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ]
+ },
+ {
+  "function": "group.members",
+  "args": [
+   "eu"
+  ],
+  "want": [
+   "AT",
+   "BE",
+   "BG",
+   "CY",
+   "CZ",
+   "DE",
+   "DK",
+   "EE",
+   "ES",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "HU",
+   "IE",
+   "IT",
+   "LT",
+   "LU",
+   "LV",
+   "MT",
+   "NL",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ]
+ },
+ {
+  "function": "group.members",
+  "args": [
+   " MERCOSUR "
+  ],
+  "want": [
+   "AR",
+   "BO",
+   "BR",
+   "PY",
+   "UY"
+  ]
+ },
+ {
+  "function": "group.members",
+  "args": [
+   "ZZ"
+  ],
+  "want": []
+ },
+ {
+  "function": "group.members",
+  "args": [
+   ""
+  ],
+  "want": []
+ },
+ {
+  "function": "group.is_member",
+  "args": [
+   "DE",
+   "EU"
+  ],
+  "want": true
+ },
+ {
+  "function": "group.is_member",
+  "args": [
+   "de",
+   "eu"
+  ],
+  "want": true
+ },
+ {
+  "function": "group.is_member",
+  "args": [
+   "BR",
+   "MERCOSUR"
+  ],
+  "want": true
+ },
+ {
+  "function": "group.is_member",
+  "args": [
+   "BR",
+   "EU"
+  ],
+  "want": false
+ },
+ {
+  "function": "group.is_member",
+  "args": [
+   "GB",
+   "EU"
+  ],
+  "want": false
+ },
+ {
+  "function": "group.is_member",
+  "args": [
+   "GB",
+   "NATO"
+  ],
+  "want": true
+ },
+ {
+  "function": "group.is_member",
+  "args": [
+   "ZZ",
+   "EU"
+  ],
+  "want": false
+ },
+ {
+  "function": "group.is_member",
+  "args": [
+   "DE",
+   "ZZ"
+  ],
+  "want": false
+ },
+ {
+  "function": "group.is_member",
+  "args": [
+   "",
+   "EU"
+  ],
+  "want": false
+ },
+ {
+  "function": "group.is_member",
+  "args": [
+   "ß",
+   "EU"
+  ],
+  "want": false
+ },
+ {
+  "function": "group.by_country",
+  "args": [
+   "DE"
+  ],
+  "want": [
+   "EEA",
+   "EU",
+   "EZ",
+   "G20",
+   "G7",
+   "NATO",
+   "OECD",
+   "SCHENGEN",
+   "SEPA",
+   "UN"
+  ]
+ },
+ {
+  "function": "group.by_country",
+  "args": [
+   "br"
+  ],
+  "want": [
+   "BRICS",
+   "G20",
+   "MERCOSUR",
+   "UN"
+  ]
+ },
+ {
+  "function": "group.by_country",
+  "args": [
+   " US "
+  ],
+  "want": [
+   "APEC",
+   "G20",
+   "G7",
+   "NATO",
+   "OECD",
+   "UN",
+   "USMCA"
+  ]
+ },
+ {
+  "function": "group.by_country",
+  "args": [
+   "JP"
+  ],
+  "want": [
+   "APEC",
+   "G20",
+   "G7",
+   "OECD",
+   "UN"
+  ]
+ },
+ {
+  "function": "group.by_country",
+  "args": [
+   "AQ"
+  ],
+  "want": []
+ },
+ {
+  "function": "group.by_country",
+  "args": [
+   "ZZ"
+  ],
+  "want": []
+ },
+ {
+  "function": "group.by_country",
+  "args": [
+   ""
+  ],
+  "want": []
+ },
+ {
+  "function": "group.by_country",
+  "args": [
+   "ß"
+  ],
+  "want": []
+ },
+ {
+  "function": "group.by_category",
+  "args": [
+   "economic"
+  ],
+  "want": [
+   "APEC",
+   "BRICS",
+   "EEA",
+   "EFTA",
+   "EU",
+   "EZ",
+   "G20",
+   "G7",
+   "MERCOSUR",
+   "OECD",
+   "OPEC",
+   "SEPA",
+   "USMCA"
+  ]
+ },
+ {
+  "function": "group.by_category",
+  "args": [
+   "REGIONAL"
+  ],
+  "want": [
+   "ASEAN",
+   "AU",
+   "BENELUX",
+   "CARICOM",
+   "GCC",
+   "NORDIC",
+   "V4"
+  ]
+ },
+ {
+  "function": "group.by_category",
+  "args": [
+   " military "
+  ],
+  "want": [
+   "NATO"
+  ]
+ },
+ {
+  "function": "group.by_category",
+  "args": [
+   "customs"
+  ],
+  "want": [
+   "SCHENGEN"
+  ]
+ },
+ {
+  "function": "group.by_category",
+  "args": [
+   "political"
+  ],
+  "want": [
+   "COMMONWEALTH",
+   "UN"
+  ]
+ },
+ {
+  "function": "group.by_category",
+  "args": [
+   "unknown"
+  ],
+  "want": []
+ },
+ {
+  "function": "group.by_category",
+  "args": [
+   ""
+  ],
+  "want": []
+ },
+ {
+  "function": "locale.by_language",
+  "args": [
+   ""
+  ],
+  "want": null
+ },
+ {
+  "function": "locale.likely_script",
+  "args": [
+   ""
+  ],
+  "want": null
+ },
+ {
+  "function": "locale.by_language",
+  "args": [
+   " "
+  ],
+  "want": null
+ },
+ {
+  "function": "locale.likely_script",
+  "args": [
+   " "
+  ],
+  "want": null
+ },
+ {
+  "function": "locale.by_language",
+  "args": [
+   "pt"
+  ],
+  "want": "pt"
+ },
+ {
+  "function": "locale.likely_script",
+  "args": [
+   "pt"
+  ],
+  "want": "Latn"
+ },
+ {
+  "function": "locale.by_language",
+  "args": [
+   "PT"
+  ],
+  "want": "pt"
+ },
+ {
+  "function": "locale.likely_script",
+  "args": [
+   "PT"
+  ],
+  "want": "Latn"
+ },
+ {
+  "function": "locale.by_language",
+  "args": [
+   " pt "
+  ],
+  "want": "pt"
+ },
+ {
+  "function": "locale.likely_script",
+  "args": [
+   " pt "
+  ],
+  "want": "Latn"
+ },
+ {
+  "function": "locale.by_language",
+  "args": [
+   "por"
+  ],
+  "want": "pt"
+ },
+ {
+  "function": "locale.likely_script",
+  "args": [
+   "por"
+  ],
+  "want": "Latn"
+ },
+ {
+  "function": "locale.by_language",
+  "args": [
+   "POR"
+  ],
+  "want": "pt"
+ },
+ {
+  "function": "locale.likely_script",
+  "args": [
+   "POR"
+  ],
+  "want": "Latn"
+ },
+ {
+  "function": "locale.by_language",
+  "args": [
+   "de"
+  ],
+  "want": "de"
+ },
+ {
+  "function": "locale.likely_script",
+  "args": [
+   "de"
+  ],
+  "want": "Latn"
+ },
+ {
+  "function": "locale.by_language",
+  "args": [
+   "deu"
+  ],
+  "want": "de"
+ },
+ {
+  "function": "locale.likely_script",
+  "args": [
+   "deu"
+  ],
+  "want": "Latn"
+ },
+ {
+  "function": "locale.by_language",
+  "args": [
+   "ger"
+  ],
+  "want": "de"
+ },
+ {
+  "function": "locale.likely_script",
+  "args": [
+   "ger"
+  ],
+  "want": "Latn"
+ },
+ {
+  "function": "locale.by_language",
+  "args": [
+   "fr"
+  ],
+  "want": "fr"
+ },
+ {
+  "function": "locale.likely_script",
+  "args": [
+   "fr"
+  ],
+  "want": "Latn"
+ },
+ {
+  "function": "locale.by_language",
+  "args": [
+   "fra"
+  ],
+  "want": "fr"
+ },
+ {
+  "function": "locale.likely_script",
+  "args": [
+   "fra"
+  ],
+  "want": "Latn"
+ },
+ {
+  "function": "locale.by_language",
+  "args": [
+   "fre"
+  ],
+  "want": "fr"
+ },
+ {
+  "function": "locale.likely_script",
+  "args": [
+   "fre"
+  ],
+  "want": "Latn"
+ },
+ {
+  "function": "locale.by_language",
+  "args": [
+   "zh"
+  ],
+  "want": "zh"
+ },
+ {
+  "function": "locale.likely_script",
+  "args": [
+   "zh"
+  ],
+  "want": "Hans"
+ },
+ {
+  "function": "locale.by_language",
+  "args": [
+   "zho"
+  ],
+  "want": "zh"
+ },
+ {
+  "function": "locale.likely_script",
+  "args": [
+   "zho"
+  ],
+  "want": "Hans"
+ },
+ {
+  "function": "locale.by_language",
+  "args": [
+   "chi"
+  ],
+  "want": "zh"
+ },
+ {
+  "function": "locale.likely_script",
+  "args": [
+   "chi"
+  ],
+  "want": "Hans"
+ },
+ {
+  "function": "locale.by_language",
+  "args": [
+   "he"
+  ],
+  "want": "he"
+ },
+ {
+  "function": "locale.likely_script",
+  "args": [
+   "he"
+  ],
+  "want": "Hebr"
+ },
+ {
+  "function": "locale.by_language",
+  "args": [
+   "heb"
+  ],
+  "want": "he"
+ },
+ {
+  "function": "locale.likely_script",
+  "args": [
+   "heb"
+  ],
+  "want": "Hebr"
+ },
+ {
+  "function": "locale.by_language",
+  "args": [
+   "yue"
+  ],
+  "want": "yue"
+ },
+ {
+  "function": "locale.likely_script",
+  "args": [
+   "yue"
+  ],
+  "want": "Hant"
+ },
+ {
+  "function": "locale.by_language",
+  "args": [
+   "zz"
+  ],
+  "want": null
+ },
+ {
+  "function": "locale.likely_script",
+  "args": [
+   "zz"
+  ],
+  "want": null
+ },
+ {
+  "function": "locale.by_language",
+  "args": [
+   "zzz"
+  ],
+  "want": null
+ },
+ {
+  "function": "locale.likely_script",
+  "args": [
+   "zzz"
+  ],
+  "want": null
+ },
+ {
+  "function": "locale.by_language",
+  "args": [
+   "ß"
+  ],
+  "want": null
+ },
+ {
+  "function": "locale.likely_script",
+  "args": [
+   "ß"
+  ],
+  "want": null
+ },
+ {
+  "function": "locale.by_language",
+  "args": [
+   "ıN"
+  ],
+  "want": null
+ },
+ {
+  "function": "locale.likely_script",
+  "args": [
+   "ıN"
+  ],
+  "want": null
+ },
+ {
+  "function": "locale.by_script",
+  "args": [
+   ""
+  ],
+  "want": null
+ },
+ {
+  "function": "locale.by_script",
+  "args": [
+   " "
+  ],
+  "want": null
+ },
+ {
+  "function": "locale.by_script",
+  "args": [
+   "Latn"
+  ],
+  "want": "Latn"
+ },
+ {
+  "function": "locale.by_script",
+  "args": [
+   "latn"
+  ],
+  "want": "Latn"
+ },
+ {
+  "function": "locale.by_script",
+  "args": [
+   " CYRL "
+  ],
+  "want": "Cyrl"
+ },
+ {
+  "function": "locale.by_script",
+  "args": [
+   "Arab"
+  ],
+  "want": "Arab"
+ },
+ {
+  "function": "locale.by_script",
+  "args": [
+   "Hant"
+  ],
+  "want": "Hant"
+ },
+ {
+  "function": "locale.by_script",
+  "args": [
+   "Deva"
+  ],
+  "want": "Deva"
+ },
+ {
+  "function": "locale.by_script",
+  "args": [
+   "Xyzq"
+  ],
+  "want": null
+ },
+ {
+  "function": "locale.by_script",
+  "args": [
+   "ßabc"
+  ],
+  "want": null
+ },
+ {
+  "function": "locale.by_country",
+  "args": [
+   "BR"
+  ],
+  "want": [
+   "pt"
+  ]
+ },
+ {
+  "function": "locale.spoken_in",
+  "args": [
+   "BR"
+  ],
+  "want": [
+   "pt",
+   "en",
+   "de",
+   "hrx",
+   "it",
+   "vec",
+   "ja",
+   "es",
+   "kgp",
+   "ko",
+   "yrl",
+   "gub",
+   "xav"
+  ]
+ },
+ {
+  "function": "locale.official_in",
+  "args": [
+   "BR"
+  ],
+  "want": [
+   "pt",
+   "vec"
+  ]
+ },
+ {
+  "function": "locale.by_country",
+  "args": [
+   "ch"
+  ],
+  "want": [
+   "de",
+   "fr",
+   "gsw",
+   "it"
+  ]
+ },
+ {
+  "function": "locale.spoken_in",
+  "args": [
+   "ch"
+  ],
+  "want": [
+   "de",
+   "gsw",
+   "en",
+   "fr",
+   "it",
+   "lmo",
+   "pt",
+   "rm",
+   "rmo",
+   "wae"
+  ]
+ },
+ {
+  "function": "locale.official_in",
+  "args": [
+   "ch"
+  ],
+  "want": [
+   "de",
+   "gsw",
+   "fr",
+   "it",
+   "rm"
+  ]
+ },
+ {
+  "function": "locale.by_country",
+  "args": [
+   " CA "
+  ],
+  "want": [
+   "en",
+   "fr"
+  ]
+ },
+ {
+  "function": "locale.spoken_in",
+  "args": [
+   " CA "
+  ],
+  "want": [
+   "en",
+   "fr",
+   "es",
+   "zh",
+   "pa",
+   "ar",
+   "hi",
+   "fil",
+   "yue",
+   "it",
+   "de",
+   "ur",
+   "pt",
+   "ru",
+   "ta",
+   "vi",
+   "fa",
+   "gu",
+   "ko",
+   "pl",
+   "el",
+   "uk",
+   "bn",
+   "ro",
+   "nl",
+   "ja",
+   "sr",
+   "tr",
+   "hr",
+   "hu",
+   "so",
+   "iu",
+   "pdt",
+   "oj",
+   "ojs",
+   "crk",
+   "chp",
+   "moe",
+   "mic",
+   "atj",
+   "bla",
+   "cr",
+   "crl",
+   "csw",
+   "war",
+   "ojw",
+   "den",
+   "dgr",
+   "crg",
+   "moh",
+   "dak",
+   "hur",
+   "nsk",
+   "clc",
+   "kwk",
+   "pqm",
+   "oka",
+   "lil",
+   "gwi"
+  ]
+ },
+ {
+  "function": "locale.official_in",
+  "args": [
+   " CA "
+  ],
+  "want": [
+   "en",
+   "fr",
+   "iu",
+   "crk",
+   "chp",
+   "den",
+   "dgr",
+   "gwi"
+  ]
+ },
+ {
+  "function": "locale.by_country",
+  "args": [
+   "IN"
+  ],
+  "want": [
+   "en",
+   "hi"
+  ]
+ },
+ {
+  "function": "locale.spoken_in",
+  "args": [
+   "IN"
+  ],
+  "want": [
+   "hi",
+   "en",
+   "bn",
+   "te",
+   "mr",
+   "ta",
+   "ur",
+   "gu",
+   "kn",
+   "ml",
+   "or",
+   "pa",
+   "bho",
+   "awa",
+   "as",
+   "bgc",
+   "mag",
+   "mai",
+   "mwr",
+   "hne",
+   "dcc",
+   "bjj",
+   "ne",
+   "sat",
+   "wtm",
+   "rkt",
+   "ks",
+   "knn",
+   "kok",
+   "swv",
+   "gbm",
+   "lmn",
+   "sd",
+   "gon",
+   "kfy",
+   "doi",
+   "kru",
+   "sck",
+   "wbq",
+   "xnr",
+   "khn",
+   "tcy",
+   "wbr",
+   "brx",
+   "noe",
+   "bhb",
+   "mni",
+   "raj",
+   "hoc",
+   "mtr",
+   "unr",
+   "bhi",
+   "hoj",
+   "kha",
+   "kfr",
+   "grt",
+   "unx",
+   "bfy",
+   "srx",
+   "saz",
+   "ccp",
+   "bfq",
+   "njo",
+   "wsg",
+   "ria",
+   "bo",
+   "bpy",
+   "bft",
+   "bra",
+   "lep",
+   "mrh",
+   "kxv",
+   "btv",
+   "lif",
+   "lah",
+   "sa",
+   "kht",
+   "dv",
+   "dz",
+   "pi"
+  ]
+ },
+ {
+  "function": "locale.official_in",
+  "args": [
+   "IN"
+  ],
+  "want": [
+   "hi",
+   "en",
+   "bn",
+   "te",
+   "mr",
+   "ta",
+   "ur",
+   "gu",
+   "kn",
+   "ml",
+   "or",
+   "pa",
+   "as",
+   "mai",
+   "ne",
+   "sat",
+   "ks",
+   "kok",
+   "sd",
+   "kha",
+   "sa"
+  ]
+ },
+ {
+  "function": "locale.by_country",
+  "args": [
+   "US"
+  ],
+  "want": [
+   "en"
+  ]
+ },
+ {
+  "function": "locale.spoken_in",
+  "args": [
+   "US"
+  ],
+  "want": [
+   "en",
+   "es",
+   "zh",
+   "fr",
+   "de",
+   "fil",
+   "it",
+   "vi",
+   "ko",
+   "ru",
+   "mww",
+   "nv",
+   "yi",
+   "pdc",
+   "hnj",
+   "haw",
+   "frc",
+   "chr",
+   "esu",
+   "dak",
+   "cho",
+   "lkt",
+   "ik",
+   "mus",
+   "oka",
+   "cad",
+   "cic",
+   "io",
+   "jbo",
+   "osa"
+  ]
+ },
+ {
+  "function": "locale.official_in",
+  "args": [
+   "US"
+  ],
+  "want": [
+   "en",
+   "es",
+   "haw"
+  ]
+ },
+ {
+  "function": "locale.by_country",
+  "args": [
+   "AQ"
+  ],
+  "want": []
+ },
+ {
+  "function": "locale.spoken_in",
+  "args": [
+   "AQ"
+  ],
+  "want": [
+   "und"
+  ]
+ },
+ {
+  "function": "locale.official_in",
+  "args": [
+   "AQ"
+  ],
+  "want": []
+ },
+ {
+  "function": "locale.by_country",
+  "args": [
+   "ZZ"
+  ],
+  "want": []
+ },
+ {
+  "function": "locale.spoken_in",
+  "args": [
+   "ZZ"
+  ],
+  "want": []
+ },
+ {
+  "function": "locale.official_in",
+  "args": [
+   "ZZ"
+  ],
+  "want": []
+ },
+ {
+  "function": "locale.by_country",
+  "args": [
+   ""
+  ],
+  "want": []
+ },
+ {
+  "function": "locale.spoken_in",
+  "args": [
+   ""
+  ],
+  "want": []
+ },
+ {
+  "function": "locale.official_in",
+  "args": [
+   ""
+  ],
+  "want": []
+ },
+ {
+  "function": "locale.by_country",
+  "args": [
+   "ß"
+  ],
+  "want": []
+ },
+ {
+  "function": "locale.spoken_in",
+  "args": [
+   "ß"
+  ],
+  "want": []
+ },
+ {
+  "function": "locale.official_in",
+  "args": [
+   "ß"
+  ],
+  "want": []
+ },
+ {
+  "function": "locale.parse_bcp47",
+  "args": [
+   "pt"
+  ],
+  "want": "pt"
+ },
+ {
+  "function": "locale.maximize",
+  "args": [
+   "pt"
+  ],
+  "want": "pt-Latn-BR"
+ },
+ {
+  "function": "locale.minimize",
+  "args": [
+   "pt"
+  ],
+  "want": "pt"
+ },
+ {
+  "function": "locale.script_direction",
+  "args": [
+   "pt"
+  ],
+  "want": "LTR"
+ },
+ {
+  "function": "locale.parse_bcp47",
+  "args": [
+   "PT_br"
+  ],
+  "want": "pt-BR"
+ },
+ {
+  "function": "locale.maximize",
+  "args": [
+   "PT_br"
+  ],
+  "want": "pt-Latn-BR"
+ },
+ {
+  "function": "locale.minimize",
+  "args": [
+   "PT_br"
+  ],
+  "want": "pt"
+ },
+ {
+  "function": "locale.script_direction",
+  "args": [
+   "PT_br"
+  ],
+  "want": "LTR"
+ },
+ {
+  "function": "locale.parse_bcp47",
+  "args": [
+   " pt-latn-br "
+  ],
+  "want": "pt-Latn-BR"
+ },
+ {
+  "function": "locale.maximize",
+  "args": [
+   " pt-latn-br "
+  ],
+  "want": "pt-Latn-BR"
+ },
+ {
+  "function": "locale.minimize",
+  "args": [
+   " pt-latn-br "
+  ],
+  "want": "pt"
+ },
+ {
+  "function": "locale.script_direction",
+  "args": [
+   " pt-latn-br "
+  ],
+  "want": "LTR"
+ },
+ {
+  "function": "locale.parse_bcp47",
+  "args": [
+   "es-419"
+  ],
+  "want": "es-419"
+ },
+ {
+  "function": "locale.maximize",
+  "args": [
+   "es-419"
+  ],
+  "want": "es-Latn-419"
+ },
+ {
+  "function": "locale.minimize",
+  "args": [
+   "es-419"
+  ],
+  "want": "es-419"
+ },
+ {
+  "function": "locale.script_direction",
+  "args": [
+   "es-419"
+  ],
+  "want": "LTR"
+ },
+ {
+  "function": "locale.parse_bcp47",
+  "args": [
+   "zh-Hant-TW"
+  ],
+  "want": "zh-Hant-TW"
+ },
+ {
+  "function": "locale.maximize",
+  "args": [
+   "zh-Hant-TW"
+  ],
+  "want": "zh-Hant-TW"
+ },
+ {
+  "function": "locale.minimize",
+  "args": [
+   "zh-Hant-TW"
+  ],
+  "want": "zh-TW"
+ },
+ {
+  "function": "locale.script_direction",
+  "args": [
+   "zh-Hant-TW"
+  ],
+  "want": "LTR"
+ },
+ {
+  "function": "locale.parse_bcp47",
+  "args": [
+   "de-CH-1996"
+  ],
+  "want": "de-CH-1996"
+ },
+ {
+  "function": "locale.maximize",
+  "args": [
+   "de-CH-1996"
+  ],
+  "want": "de-Latn-CH-1996"
+ },
+ {
+  "function": "locale.minimize",
+  "args": [
+   "de-CH-1996"
+  ],
+  "want": "de-CH-1996"
+ },
+ {
+  "function": "locale.script_direction",
+  "args": [
+   "de-CH-1996"
+  ],
+  "want": "LTR"
+ },
+ {
+  "function": "locale.parse_bcp47",
+  "args": [
+   "ca-ES-valencia"
+  ],
+  "want": "ca-ES-valencia"
+ },
+ {
+  "function": "locale.maximize",
+  "args": [
+   "ca-ES-valencia"
+  ],
+  "want": "ca-Latn-ES-valencia"
+ },
+ {
+  "function": "locale.minimize",
+  "args": [
+   "ca-ES-valencia"
+  ],
+  "want": "ca-valencia"
+ },
+ {
+  "function": "locale.script_direction",
+  "args": [
+   "ca-ES-valencia"
+  ],
+  "want": "LTR"
+ },
+ {
+  "function": "locale.parse_bcp47",
+  "args": [
+   "sr-Cyrl-RS"
+  ],
+  "want": "sr-Cyrl-RS"
+ },
+ {
+  "function": "locale.maximize",
+  "args": [
+   "sr-Cyrl-RS"
+  ],
+  "want": "sr-Cyrl-RS"
+ },
+ {
+  "function": "locale.minimize",
+  "args": [
+   "sr-Cyrl-RS"
+  ],
+  "want": "sr"
+ },
+ {
+  "function": "locale.script_direction",
+  "args": [
+   "sr-Cyrl-RS"
+  ],
+  "want": "LTR"
+ },
+ {
+  "function": "locale.parse_bcp47",
+  "args": [
+   "por-BR"
+  ],
+  "want": "por-BR"
+ },
+ {
+  "function": "locale.maximize",
+  "args": [
+   "por-BR"
+  ],
+  "want": "por-Latn-BR"
+ },
+ {
+  "function": "locale.minimize",
+  "args": [
+   "por-BR"
+  ],
+  "want": "por"
+ },
+ {
+  "function": "locale.script_direction",
+  "args": [
+   "por-BR"
+  ],
+  "want": "LTR"
+ },
+ {
+  "function": "locale.parse_bcp47",
+  "args": [
+   "ar-Latn"
+  ],
+  "want": "ar-Latn"
+ },
+ {
+  "function": "locale.maximize",
+  "args": [
+   "ar-Latn"
+  ],
+  "want": "ar-Latn-EG"
+ },
+ {
+  "function": "locale.minimize",
+  "args": [
+   "ar-Latn"
+  ],
+  "want": "ar-Latn"
+ },
+ {
+  "function": "locale.script_direction",
+  "args": [
+   "ar-Latn"
+  ],
+  "want": "LTR"
+ },
+ {
+  "function": "locale.parse_bcp47",
+  "args": [
+   "en-Arab"
+  ],
+  "want": "en-Arab"
+ },
+ {
+  "function": "locale.maximize",
+  "args": [
+   "en-Arab"
+  ],
+  "want": "en-Arab-US"
+ },
+ {
+  "function": "locale.minimize",
+  "args": [
+   "en-Arab"
+  ],
+  "want": "en-Arab"
+ },
+ {
+  "function": "locale.script_direction",
+  "args": [
+   "en-Arab"
+  ],
+  "want": "RTL"
+ },
+ {
+  "function": "locale.parse_bcp47",
+  "args": [
+   ""
+  ],
+  "want": null,
+  "error": "invalid_tag"
+ },
+ {
+  "function": "locale.parse_bcp47",
+  "args": [
+   " "
+  ],
+  "want": null,
+  "error": "invalid_tag"
+ },
+ {
+  "function": "locale.parse_bcp47",
+  "args": [
+   "zz-BR"
+  ],
+  "want": null,
+  "error": "invalid_tag"
+ },
+ {
+  "function": "locale.parse_bcp47",
+  "args": [
+   "pt-Zzzz"
+  ],
+  "want": "pt-Zzzz"
+ },
+ {
+  "function": "locale.maximize",
+  "args": [
+   "pt-Zzzz"
+  ],
+  "want": "pt-Zzzz-BR"
+ },
+ {
+  "function": "locale.minimize",
+  "args": [
+   "pt-Zzzz"
+  ],
+  "want": "pt-Zzzz"
+ },
+ {
+  "function": "locale.script_direction",
+  "args": [
+   "pt-Zzzz"
+  ],
+  "want": "LTR"
+ },
+ {
+  "function": "locale.parse_bcp47",
+  "args": [
+   "pt-ZZ"
+  ],
+  "want": null,
+  "error": "invalid_tag"
+ },
+ {
+  "function": "locale.parse_bcp47",
+  "args": [
+   "pt-999"
+  ],
+  "want": null,
+  "error": "invalid_tag"
+ },
+ {
+  "function": "locale.parse_bcp47",
+  "args": [
+   "pt--BR"
+  ],
+  "want": null,
+  "error": "invalid_tag"
+ },
+ {
+  "function": "locale.parse_bcp47",
+  "args": [
+   "pt-BR-u-nu-latn"
+  ],
+  "want": null,
+  "error": "invalid_tag"
+ },
+ {
+  "function": "locale.parse_bcp47",
+  "args": [
+   "x-private"
+  ],
+  "want": null,
+  "error": "invalid_tag"
+ },
+ {
+  "function": "locale.parse_bcp47",
+  "args": [
+   "de-1996-1996"
+  ],
+  "want": null,
+  "error": "invalid_tag"
+ },
+ {
+  "function": "locale.parse_bcp47",
+  "args": [
+   "pt-123"
+  ],
+  "want": null,
+  "error": "invalid_tag"
+ },
+ {
+  "function": "locale.match_accept_language",
+  "args": [
+   "pt-BR,pt;q=0.9,en-US;q=0.8",
+   [
+    "en-US",
+    "pt-BR",
+    "es"
+   ]
+  ],
+  "want": "pt-BR"
+ },
+ {
+  "function": "locale.match_accept_language",
+  "args": [
+   "pt-PT,pt;q=0.8,en;q=0.5",
+   [
+    "en",
+    "pt-BR"
+   ]
+  ],
+  "want": "pt-BR"
+ },
+ {
+  "function": "locale.match_accept_language",
+  "args": [
+   "zh-TW,en;q=0.5",
+   [
+    "zh-Hans-CN",
+    "zh-Hant-TW",
+    "en"
+   ]
+  ],
+  "want": "zh-Hant-TW"
+ },
+ {
+  "function": "locale.match_accept_language",
+  "args": [
+   "zh-CN",
+   [
+    "zh-Hant-TW",
+    "en"
+   ]
+  ],
+  "want": "zh-Hant-TW"
+ },
+ {
+  "function": "locale.match_accept_language",
+  "args": [
+   "es-CO,en;q=0.5",
+   [
+    "en",
+    "es-ES"
+   ]
+  ],
+  "want": "es-ES"
+ },
+ {
+  "function": "locale.match_accept_language",
+  "args": [
+   "por-BR",
+   [
+    "en",
+    "pt-BR"
+   ]
+  ],
+  "want": "pt-BR"
+ },
+ {
+  "function": "locale.match_accept_language",
+  "args": [
+   "fr-CA;q=0.9,en-GB;q=0.8",
+   [
+    "en-US",
+    "de"
+   ]
+  ],
+  "want": "en-US"
+ },
+ {
+  "function": "locale.match_accept_language",
+  "args": [
+   "en;q=0,fr;q=0.5,*;q=0.1",
+   [
+    "en-US",
+    "de",
+    "fr"
+   ]
+  ],
+  "want": "fr"
+ },
+ {
+  "function": "locale.match_accept_language",
+  "args": [
+   "en-US;q=0.9,en;q=0,*;q=0.5",
+   [
+    "en-US",
+    "en-GB",
+    "de"
+   ]
+  ],
+  "want": "en-US"
+ },
+ {
+  "function": "locale.match_accept_language",
+  "args": [
+   "*;q=0.5",
+   [
+    "ja",
+    "en"
+   ]
+  ],
+  "want": "ja"
+ },
+ {
+  "function": "locale.match_accept_language",
+  "args": [
+   "*,en;q=0",
+   [
+    "en",
+    "ja"
+   ]
+  ],
+  "want": "ja"
+ },
+ {
+  "function": "locale.match_accept_language",
+  "args": [
+   "invalid-tag,pt;q=1.5,de;q=0.7",
+   [
+    "en",
+    "de"
+   ]
+  ],
+  "want": "de"
+ },
+ {
+  "function": "locale.match_accept_language",
+  "args": [
+   "",
+   [
+    "en"
+   ]
+  ],
+  "want": null
+ },
+ {
+  "function": "locale.match_accept_language",
+  "args": [
+   "pt-BR",
+   []
+  ],
+  "want": null
+ },
+ {
   "function": "names.country_short",
   "args": [
    "US",
@@ -28370,6 +30302,960 @@
   "function": "names.native_country",
   "args": [
    "ZZ"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "EU",
+   "en"
+  ],
+  "want": "European Union"
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "eu",
+   "en"
+  ],
+  "want": "European Union"
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "EZ",
+   "en"
+  ],
+  "want": "Eurozone"
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "UN",
+   "en"
+  ],
+  "want": "United Nations"
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "MERCOSUR",
+   "en"
+  ],
+  "want": "Southern Common Market (Mercosur)"
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "NATO",
+   "en"
+  ],
+  "want": "North Atlantic Treaty Organization"
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "G7",
+   "en"
+  ],
+  "want": "Group of Seven"
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "ZZ",
+   "en"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.language",
+  "args": [
+   "pt",
+   "en"
+  ],
+  "want": "Portuguese"
+ },
+ {
+  "function": "names.language",
+  "args": [
+   "por",
+   "en"
+  ],
+  "want": "Portuguese"
+ },
+ {
+  "function": "names.language",
+  "args": [
+   "de",
+   "en"
+  ],
+  "want": "German"
+ },
+ {
+  "function": "names.language",
+  "args": [
+   "ger",
+   "en"
+  ],
+  "want": "German"
+ },
+ {
+  "function": "names.language",
+  "args": [
+   "zh",
+   "en"
+  ],
+  "want": "Chinese"
+ },
+ {
+  "function": "names.language",
+  "args": [
+   "zz",
+   "en"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.script",
+  "args": [
+   "Latn",
+   "en"
+  ],
+  "want": "Latin"
+ },
+ {
+  "function": "names.script",
+  "args": [
+   "cyrl",
+   "en"
+  ],
+  "want": "Cyrillic"
+ },
+ {
+  "function": "names.script",
+  "args": [
+   "Hant",
+   "en"
+  ],
+  "want": "Traditional"
+ },
+ {
+  "function": "names.script",
+  "args": [
+   "Arab",
+   "en"
+  ],
+  "want": "Arabic"
+ },
+ {
+  "function": "names.script",
+  "args": [
+   "Zzzz",
+   "en"
+  ],
+  "want": "Unknown Script"
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "EU",
+   "pt-BR"
+  ],
+  "want": "União Europeia"
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "eu",
+   "pt-BR"
+  ],
+  "want": "União Europeia"
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "EZ",
+   "pt-BR"
+  ],
+  "want": "zona do euro"
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "UN",
+   "pt-BR"
+  ],
+  "want": "Nações Unidas"
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "MERCOSUR",
+   "pt-BR"
+  ],
+  "want": "Mercado Comum do Sul"
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "NATO",
+   "pt-BR"
+  ],
+  "want": "Organização do Tratado do Atlântico Norte"
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "G7",
+   "pt-BR"
+  ],
+  "want": "G7"
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "ZZ",
+   "pt-BR"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.language",
+  "args": [
+   "pt",
+   "pt-BR"
+  ],
+  "want": "português"
+ },
+ {
+  "function": "names.language",
+  "args": [
+   "por",
+   "pt-BR"
+  ],
+  "want": "português"
+ },
+ {
+  "function": "names.language",
+  "args": [
+   "de",
+   "pt-BR"
+  ],
+  "want": "alemão"
+ },
+ {
+  "function": "names.language",
+  "args": [
+   "ger",
+   "pt-BR"
+  ],
+  "want": "alemão"
+ },
+ {
+  "function": "names.language",
+  "args": [
+   "zh",
+   "pt-BR"
+  ],
+  "want": "chinês"
+ },
+ {
+  "function": "names.language",
+  "args": [
+   "zz",
+   "pt-BR"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.script",
+  "args": [
+   "Latn",
+   "pt-BR"
+  ],
+  "want": "latim"
+ },
+ {
+  "function": "names.script",
+  "args": [
+   "cyrl",
+   "pt-BR"
+  ],
+  "want": "cirílico"
+ },
+ {
+  "function": "names.script",
+  "args": [
+   "Hant",
+   "pt-BR"
+  ],
+  "want": "tradicional"
+ },
+ {
+  "function": "names.script",
+  "args": [
+   "Arab",
+   "pt-BR"
+  ],
+  "want": "árabe"
+ },
+ {
+  "function": "names.script",
+  "args": [
+   "Zzzz",
+   "pt-BR"
+  ],
+  "want": "escrita desconhecida"
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "EU",
+   "de"
+  ],
+  "want": "Europäische Union"
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "eu",
+   "de"
+  ],
+  "want": "Europäische Union"
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "EZ",
+   "de"
+  ],
+  "want": "Eurozone"
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "UN",
+   "de"
+  ],
+  "want": "Vereinte Nationen"
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "MERCOSUR",
+   "de"
+  ],
+  "want": "Mercosur"
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "NATO",
+   "de"
+  ],
+  "want": "Nordatlantikvertragsorganisation"
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "G7",
+   "de"
+  ],
+  "want": "G7"
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "ZZ",
+   "de"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.language",
+  "args": [
+   "pt",
+   "de"
+  ],
+  "want": "Portugiesisch"
+ },
+ {
+  "function": "names.language",
+  "args": [
+   "por",
+   "de"
+  ],
+  "want": "Portugiesisch"
+ },
+ {
+  "function": "names.language",
+  "args": [
+   "de",
+   "de"
+  ],
+  "want": "Deutsch"
+ },
+ {
+  "function": "names.language",
+  "args": [
+   "ger",
+   "de"
+  ],
+  "want": "Deutsch"
+ },
+ {
+  "function": "names.language",
+  "args": [
+   "zh",
+   "de"
+  ],
+  "want": "Chinesisch"
+ },
+ {
+  "function": "names.language",
+  "args": [
+   "zz",
+   "de"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.script",
+  "args": [
+   "Latn",
+   "de"
+  ],
+  "want": "Lateinisch"
+ },
+ {
+  "function": "names.script",
+  "args": [
+   "cyrl",
+   "de"
+  ],
+  "want": "Kyrillisch"
+ },
+ {
+  "function": "names.script",
+  "args": [
+   "Hant",
+   "de"
+  ],
+  "want": "Traditionell"
+ },
+ {
+  "function": "names.script",
+  "args": [
+   "Arab",
+   "de"
+  ],
+  "want": "Arabisch"
+ },
+ {
+  "function": "names.script",
+  "args": [
+   "Zzzz",
+   "de"
+  ],
+  "want": "Unbekannte Schrift"
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "EU",
+   "ja"
+  ],
+  "want": "欧州連合"
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "eu",
+   "ja"
+  ],
+  "want": "欧州連合"
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "EZ",
+   "ja"
+  ],
+  "want": "ユーロ圏"
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "UN",
+   "ja"
+  ],
+  "want": "国際連合"
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "MERCOSUR",
+   "ja"
+  ],
+  "want": "メルコスール"
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "NATO",
+   "ja"
+  ],
+  "want": "北大西洋条約機構"
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "G7",
+   "ja"
+  ],
+  "want": "G7"
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "ZZ",
+   "ja"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.language",
+  "args": [
+   "pt",
+   "ja"
+  ],
+  "want": "ポルトガル語"
+ },
+ {
+  "function": "names.language",
+  "args": [
+   "por",
+   "ja"
+  ],
+  "want": "ポルトガル語"
+ },
+ {
+  "function": "names.language",
+  "args": [
+   "de",
+   "ja"
+  ],
+  "want": "ドイツ語"
+ },
+ {
+  "function": "names.language",
+  "args": [
+   "ger",
+   "ja"
+  ],
+  "want": "ドイツ語"
+ },
+ {
+  "function": "names.language",
+  "args": [
+   "zh",
+   "ja"
+  ],
+  "want": "中国語"
+ },
+ {
+  "function": "names.language",
+  "args": [
+   "zz",
+   "ja"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.script",
+  "args": [
+   "Latn",
+   "ja"
+  ],
+  "want": "ラテン文字"
+ },
+ {
+  "function": "names.script",
+  "args": [
+   "cyrl",
+   "ja"
+  ],
+  "want": "キリル文字"
+ },
+ {
+  "function": "names.script",
+  "args": [
+   "Hant",
+   "ja"
+  ],
+  "want": "繁体字"
+ },
+ {
+  "function": "names.script",
+  "args": [
+   "Arab",
+   "ja"
+  ],
+  "want": "アラビア文字"
+ },
+ {
+  "function": "names.script",
+  "args": [
+   "Zzzz",
+   "ja"
+  ],
+  "want": "不明な文字"
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "EU",
+   "es-CO"
+  ],
+  "want": "Unión Europea"
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "eu",
+   "es-CO"
+  ],
+  "want": "Unión Europea"
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "EZ",
+   "es-CO"
+  ],
+  "want": "Eurozona"
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "UN",
+   "es-CO"
+  ],
+  "want": "Naciones Unidas"
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "MERCOSUR",
+   "es-CO"
+  ],
+  "want": "Mercosur"
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "NATO",
+   "es-CO"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "G7",
+   "es-CO"
+  ],
+  "want": "G-7"
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "ZZ",
+   "es-CO"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.language",
+  "args": [
+   "pt",
+   "es-CO"
+  ],
+  "want": "portugués"
+ },
+ {
+  "function": "names.language",
+  "args": [
+   "por",
+   "es-CO"
+  ],
+  "want": "portugués"
+ },
+ {
+  "function": "names.language",
+  "args": [
+   "de",
+   "es-CO"
+  ],
+  "want": "alemán"
+ },
+ {
+  "function": "names.language",
+  "args": [
+   "ger",
+   "es-CO"
+  ],
+  "want": "alemán"
+ },
+ {
+  "function": "names.language",
+  "args": [
+   "zh",
+   "es-CO"
+  ],
+  "want": "chino"
+ },
+ {
+  "function": "names.language",
+  "args": [
+   "zz",
+   "es-CO"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.script",
+  "args": [
+   "Latn",
+   "es-CO"
+  ],
+  "want": "latín"
+ },
+ {
+  "function": "names.script",
+  "args": [
+   "cyrl",
+   "es-CO"
+  ],
+  "want": "cirílico"
+ },
+ {
+  "function": "names.script",
+  "args": [
+   "Hant",
+   "es-CO"
+  ],
+  "want": "tradicional"
+ },
+ {
+  "function": "names.script",
+  "args": [
+   "Arab",
+   "es-CO"
+  ],
+  "want": "árabe"
+ },
+ {
+  "function": "names.script",
+  "args": [
+   "Zzzz",
+   "es-CO"
+  ],
+  "want": "alfabeto desconocido"
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "EU",
+   "zz"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "eu",
+   "zz"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "EZ",
+   "zz"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "UN",
+   "zz"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "MERCOSUR",
+   "zz"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "NATO",
+   "zz"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "G7",
+   "zz"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.group",
+  "args": [
+   "ZZ",
+   "zz"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.language",
+  "args": [
+   "pt",
+   "zz"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.language",
+  "args": [
+   "por",
+   "zz"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.language",
+  "args": [
+   "de",
+   "zz"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.language",
+  "args": [
+   "ger",
+   "zz"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.language",
+  "args": [
+   "zh",
+   "zz"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.language",
+  "args": [
+   "zz",
+   "zz"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.script",
+  "args": [
+   "Latn",
+   "zz"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.script",
+  "args": [
+   "cyrl",
+   "zz"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.script",
+  "args": [
+   "Hant",
+   "zz"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.script",
+  "args": [
+   "Arab",
+   "zz"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.script",
+  "args": [
+   "Zzzz",
+   "zz"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.native_language",
+  "args": [
+   "de"
+  ],
+  "want": "Deutsch"
+ },
+ {
+  "function": "names.native_language",
+  "args": [
+   "el"
+  ],
+  "want": "Ελληνικά"
+ },
+ {
+  "function": "names.native_language",
+  "args": [
+   "ja"
+  ],
+  "want": "日本語"
+ },
+ {
+  "function": "names.native_language",
+  "args": [
+   "por"
+  ],
+  "want": "português"
+ },
+ {
+  "function": "names.native_language",
+  "args": [
+   "ger"
+  ],
+  "want": "Deutsch"
+ },
+ {
+  "function": "names.native_language",
+  "args": [
+   "zz"
   ],
   "want": null
  },
@@ -29814,6 +32700,639 @@
    "America/Argentina/San_Luis",
    "America/Argentina/Tucuman",
    "America/Argentina/Ushuaia"
+  ]
+ },
+ {
+  "function": "search.languages",
+  "args": [
+   ""
+  ],
+  "want": []
+ },
+ {
+  "function": "search.languages",
+  "args": [
+   "  "
+  ],
+  "want": []
+ },
+ {
+  "function": "search.languages",
+  "args": [
+   "!?"
+  ],
+  "want": []
+ },
+ {
+  "function": "search.languages",
+  "args": [
+   "zzzzzzzzzz"
+  ],
+  "want": []
+ },
+ {
+  "function": "search.languages",
+  "args": [
+   "pt"
+  ],
+  "want": [
+   "pt"
+  ]
+ },
+ {
+  "function": "search.languages",
+  "args": [
+   "PT"
+  ],
+  "want": [
+   "pt"
+  ]
+ },
+ {
+  "function": "search.languages",
+  "args": [
+   "por"
+  ],
+  "want": [
+   "pt"
+  ]
+ },
+ {
+  "function": "search.languages",
+  "args": [
+   "ger"
+  ],
+  "want": [
+   "de"
+  ]
+ },
+ {
+  "function": "search.languages",
+  "args": [
+   "fre"
+  ],
+  "want": [
+   "fr"
+  ]
+ },
+ {
+  "function": "search.languages",
+  "args": [
+   "zh"
+  ],
+  "want": [
+   "zh"
+  ]
+ },
+ {
+  "function": "search.languages",
+  "args": [
+   "yue"
+  ],
+  "want": [
+   "yue"
+  ]
+ },
+ {
+  "function": "search.languages",
+  "args": [
+   "ß"
+  ],
+  "want": []
+ },
+ {
+  "function": "search.languages",
+  "args": [
+   "Portugues"
+  ],
+  "want": [
+   "pt",
+   "psr",
+   "cpp",
+   "idb",
+   "mcm",
+   "vkp"
+  ]
+ },
+ {
+  "function": "search.languages",
+  "args": [
+   "portuguese"
+  ],
+  "want": [
+   "pt",
+   "psr",
+   "cpp",
+   "idb",
+   "mcm",
+   "vkp"
+  ]
+ },
+ {
+  "function": "search.languages",
+  "args": [
+   "Deutsch"
+  ],
+  "want": [
+   "de",
+   "gmh",
+   "goh",
+   "gsw",
+   "nds",
+   "pdc",
+   "uln",
+   "wae"
+  ]
+ },
+ {
+  "function": "search.languages",
+  "args": [
+   "日本語"
+  ],
+  "want": [
+   "ja"
+  ]
+ },
+ {
+  "function": "search.languages",
+  "args": [
+   "alemao"
+  ],
+  "want": [
+   "de",
+   "goh",
+   "gsw",
+   "gmh",
+   "nds"
+  ]
+ },
+ {
+  "function": "search.languages",
+  "args": [
+   "Inggeris"
+  ],
+  "want": [
+   "en"
+  ]
+ },
+ {
+  "function": "search.languages",
+  "args": [
+   "ஆங்கிலம்"
+  ],
+  "want": [
+   "en",
+   "ang",
+   "enm"
+  ]
+ },
+ {
+  "function": "search.languages",
+  "args": [
+   "Portuguse"
+  ],
+  "want": [
+   "pt"
+  ]
+ },
+ {
+  "function": "search.languages",
+  "args": [
+   "arabic"
+  ],
+  "want": [
+   "ar",
+   "aao",
+   "abh",
+   "abv",
+   "acm",
+   "acq",
+   "acw",
+   "acx",
+   "acy",
+   "adf",
+   "aeb",
+   "aec",
+   "afb",
+   "aju",
+   "apc",
+   "apd",
+   "arb",
+   "arq",
+   "ars",
+   "ary",
+   "arz",
+   "auz",
+   "avl",
+   "ayh",
+   "ayl",
+   "ayn",
+   "ayp",
+   "jrb",
+   "jye",
+   "pga",
+   "shu",
+   "sqr",
+   "ssh",
+   "xaa",
+   "yhd",
+   "yud",
+   "mxi"
+  ]
+ },
+ {
+  "function": "search.languages",
+  "args": [
+   "chinese"
+  ],
+  "want": [
+   "zh",
+   "cpi",
+   "csl",
+   "cdo",
+   "cjy",
+   "cmn",
+   "cnp",
+   "cpx",
+   "csp",
+   "czh",
+   "czo",
+   "gan",
+   "hak",
+   "hsn",
+   "ltc",
+   "luh",
+   "lzh",
+   "mnp",
+   "nan",
+   "och",
+   "sjc",
+   "wuu",
+   "yue",
+   "ace"
+  ]
+ },
+ {
+  "function": "search.languages",
+  "args": [
+   "span"
+  ],
+  "want": [
+   "es",
+   "ssp",
+   "osp",
+   "spq",
+   "miz",
+   "usp",
+   "kpk",
+   "shn",
+   "spg",
+   "sva"
+  ]
+ },
+ {
+  "function": "search.languages",
+  "args": [
+   "eng"
+  ],
+  "want": [
+   "en"
+  ]
+ },
+ {
+  "function": "search.scripts",
+  "args": [
+   ""
+  ],
+  "want": []
+ },
+ {
+  "function": "search.scripts",
+  "args": [
+   "  "
+  ],
+  "want": []
+ },
+ {
+  "function": "search.scripts",
+  "args": [
+   "!?"
+  ],
+  "want": []
+ },
+ {
+  "function": "search.scripts",
+  "args": [
+   "zzzzzzzzzz"
+  ],
+  "want": []
+ },
+ {
+  "function": "search.scripts",
+  "args": [
+   "Latn"
+  ],
+  "want": [
+   "Latn"
+  ]
+ },
+ {
+  "function": "search.scripts",
+  "args": [
+   "latn"
+  ],
+  "want": [
+   "Latn"
+  ]
+ },
+ {
+  "function": "search.scripts",
+  "args": [
+   "Cyrl"
+  ],
+  "want": [
+   "Cyrl"
+  ]
+ },
+ {
+  "function": "search.scripts",
+  "args": [
+   "Hant"
+  ],
+  "want": [
+   "Hant"
+  ]
+ },
+ {
+  "function": "search.scripts",
+  "args": [
+   "Arab"
+  ],
+  "want": [
+   "Arab"
+  ]
+ },
+ {
+  "function": "search.scripts",
+  "args": [
+   "ßabc"
+  ],
+  "want": []
+ },
+ {
+  "function": "search.scripts",
+  "args": [
+   "Cyrillic"
+  ],
+  "want": [
+   "Cyrl",
+   "Cyrs"
+  ]
+ },
+ {
+  "function": "search.scripts",
+  "args": [
+   "cirilico"
+  ],
+  "want": [
+   "Cyrl",
+   "Cyrs"
+  ]
+ },
+ {
+  "function": "search.scripts",
+  "args": [
+   "Arabic"
+  ],
+  "want": [
+   "Arab",
+   "Aran"
+  ]
+ },
+ {
+  "function": "search.scripts",
+  "args": [
+   "Latin"
+  ],
+  "want": [
+   "Latn",
+   "Latf",
+   "Latg",
+   "Hntl"
+  ]
+ },
+ {
+  "function": "search.scripts",
+  "args": [
+   "Devanagari"
+  ],
+  "want": [
+   "Deva"
+  ]
+ },
+ {
+  "function": "search.scripts",
+  "args": [
+   "cirilco"
+  ],
+  "want": [
+   "Cyrl"
+  ]
+ },
+ {
+  "function": "search.scripts",
+  "args": [
+   "han"
+  ],
+  "want": [
+   "Hani",
+   "Hanb",
+   "Hang",
+   "Hano",
+   "Hans",
+   "Hant",
+   "Hntl",
+   "Rohg",
+   "Jamo",
+   "Jpan",
+   "Kore",
+   "Dupl",
+   "Phlp",
+   "Thaa"
+  ]
+ },
+ {
+  "function": "search.groups",
+  "args": [
+   ""
+  ],
+  "want": []
+ },
+ {
+  "function": "search.groups",
+  "args": [
+   "  "
+  ],
+  "want": []
+ },
+ {
+  "function": "search.groups",
+  "args": [
+   "!?"
+  ],
+  "want": []
+ },
+ {
+  "function": "search.groups",
+  "args": [
+   "zzzzzzzzzz"
+  ],
+  "want": []
+ },
+ {
+  "function": "search.groups",
+  "args": [
+   "EU"
+  ],
+  "want": [
+   "EU"
+  ]
+ },
+ {
+  "function": "search.groups",
+  "args": [
+   "eu"
+  ],
+  "want": [
+   "EU"
+  ]
+ },
+ {
+  "function": "search.groups",
+  "args": [
+   "mercosur"
+  ],
+  "want": [
+   "MERCOSUR"
+  ]
+ },
+ {
+  "function": "search.groups",
+  "args": [
+   "NATO"
+  ],
+  "want": [
+   "NATO"
+  ]
+ },
+ {
+  "function": "search.groups",
+  "args": [
+   "G7"
+  ],
+  "want": [
+   "G7"
+  ]
+ },
+ {
+  "function": "search.groups",
+  "args": [
+   "Uniao Europeia"
+  ],
+  "want": [
+   "EU"
+  ]
+ },
+ {
+  "function": "search.groups",
+  "args": [
+   "Eurozone"
+  ],
+  "want": [
+   "EZ"
+  ]
+ },
+ {
+  "function": "search.groups",
+  "args": [
+   "Schengn"
+  ],
+  "want": [
+   "SCHENGEN"
+  ]
+ },
+ {
+  "function": "search.groups",
+  "args": [
+   "Uniao Africana"
+  ],
+  "want": [
+   "AU"
+  ]
+ },
+ {
+  "function": "search.groups",
+  "args": [
+   "Nordischer Rat"
+  ],
+  "want": [
+   "NORDIC"
+  ]
+ },
+ {
+  "function": "search.groups",
+  "args": [
+   "北大西洋条約機構"
+  ],
+  "want": [
+   "NATO"
+  ]
+ },
+ {
+  "function": "search.groups",
+  "args": [
+   "economic"
+  ],
+  "want": [
+   "APEC",
+   "BRICS",
+   "EEA",
+   "EFTA",
+   "EU",
+   "EZ",
+   "G20",
+   "G7",
+   "MERCOSUR",
+   "OECD",
+   "OPEC",
+   "SEPA",
+   "USMCA"
+  ]
+ },
+ {
+  "function": "search.groups",
+  "args": [
+   "regional"
+  ],
+  "want": [
+   "ASEAN",
+   "AU",
+   "BENELUX",
+   "CARICOM",
+   "GCC",
+   "NORDIC",
+   "V4"
+  ]
+ },
+ {
+  "function": "search.groups",
+  "args": [
+   "union"
+  ],
+  "want": [
+   "AU",
+   "EU",
+   "BENELUX"
   ]
  }
 ]
