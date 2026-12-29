@@ -27663,5 +27663,714 @@
    -181
   ],
   "want": null
+ },
+ {
+  "function": "names.country_short",
+  "args": [
+   "US",
+   "eng"
+  ],
+  "want": "US"
+ },
+ {
+  "function": "names.country",
+  "args": [
+   "SA",
+   "es-CO"
+  ],
+  "want": "Arabia Saudita"
+ },
+ {
+  "function": "names.country",
+  "args": [
+   "BR",
+   "en"
+  ],
+  "want": "Brazil"
+ },
+ {
+  "function": "names.country_short",
+  "args": [
+   "BR",
+   "en"
+  ],
+  "want": "Brazil"
+ },
+ {
+  "function": "names.country",
+  "args": [
+   "US",
+   "en"
+  ],
+  "want": "United States"
+ },
+ {
+  "function": "names.country_short",
+  "args": [
+   "US",
+   "en"
+  ],
+  "want": "US"
+ },
+ {
+  "function": "names.country",
+  "args": [
+   "ZZ",
+   "en"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.country_short",
+  "args": [
+   "ZZ",
+   "en"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.region",
+  "args": [
+   "019",
+   "en"
+  ],
+  "want": "Americas"
+ },
+ {
+  "function": "names.currency",
+  "args": [
+   "USD",
+   "en"
+  ],
+  "want": "US Dollar"
+ },
+ {
+  "function": "names.currency_symbol",
+  "args": [
+   "USD",
+   "en"
+  ],
+  "want": "$"
+ },
+ {
+  "function": "names.timezone_city",
+  "args": [
+   "America/Sao_Paulo",
+   "en"
+  ],
+  "want": "São Paulo"
+ },
+ {
+  "function": "names.timezone_city",
+  "args": [
+   "US/Eastern",
+   "en"
+  ],
+  "want": "New York"
+ },
+ {
+  "function": "names.timezone_city",
+  "args": [
+   "Invalid/Zone",
+   "en"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.country",
+  "args": [
+   "BR",
+   "pt-BR"
+  ],
+  "want": "Brasil"
+ },
+ {
+  "function": "names.country_short",
+  "args": [
+   "BR",
+   "pt-BR"
+  ],
+  "want": "Brasil"
+ },
+ {
+  "function": "names.country",
+  "args": [
+   "US",
+   "pt-BR"
+  ],
+  "want": "Estados Unidos"
+ },
+ {
+  "function": "names.country_short",
+  "args": [
+   "US",
+   "pt-BR"
+  ],
+  "want": "EUA"
+ },
+ {
+  "function": "names.country",
+  "args": [
+   "ZZ",
+   "pt-BR"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.country_short",
+  "args": [
+   "ZZ",
+   "pt-BR"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.region",
+  "args": [
+   "019",
+   "pt-BR"
+  ],
+  "want": "Américas"
+ },
+ {
+  "function": "names.currency",
+  "args": [
+   "USD",
+   "pt-BR"
+  ],
+  "want": "Dólar americano"
+ },
+ {
+  "function": "names.currency_symbol",
+  "args": [
+   "USD",
+   "pt-BR"
+  ],
+  "want": "US$"
+ },
+ {
+  "function": "names.timezone_city",
+  "args": [
+   "America/Sao_Paulo",
+   "pt-BR"
+  ],
+  "want": "São Paulo"
+ },
+ {
+  "function": "names.timezone_city",
+  "args": [
+   "US/Eastern",
+   "pt-BR"
+  ],
+  "want": "Nova York"
+ },
+ {
+  "function": "names.timezone_city",
+  "args": [
+   "Invalid/Zone",
+   "pt-BR"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.country",
+  "args": [
+   "BR",
+   " PT_br-u-nu-latn "
+  ],
+  "want": "Brasil"
+ },
+ {
+  "function": "names.country_short",
+  "args": [
+   "BR",
+   " PT_br-u-nu-latn "
+  ],
+  "want": "Brasil"
+ },
+ {
+  "function": "names.country",
+  "args": [
+   "US",
+   " PT_br-u-nu-latn "
+  ],
+  "want": "Estados Unidos"
+ },
+ {
+  "function": "names.country_short",
+  "args": [
+   "US",
+   " PT_br-u-nu-latn "
+  ],
+  "want": "EUA"
+ },
+ {
+  "function": "names.country",
+  "args": [
+   "ZZ",
+   " PT_br-u-nu-latn "
+  ],
+  "want": null
+ },
+ {
+  "function": "names.country_short",
+  "args": [
+   "ZZ",
+   " PT_br-u-nu-latn "
+  ],
+  "want": null
+ },
+ {
+  "function": "names.region",
+  "args": [
+   "019",
+   " PT_br-u-nu-latn "
+  ],
+  "want": "Américas"
+ },
+ {
+  "function": "names.currency",
+  "args": [
+   "USD",
+   " PT_br-u-nu-latn "
+  ],
+  "want": "Dólar americano"
+ },
+ {
+  "function": "names.currency_symbol",
+  "args": [
+   "USD",
+   " PT_br-u-nu-latn "
+  ],
+  "want": "US$"
+ },
+ {
+  "function": "names.timezone_city",
+  "args": [
+   "America/Sao_Paulo",
+   " PT_br-u-nu-latn "
+  ],
+  "want": "São Paulo"
+ },
+ {
+  "function": "names.timezone_city",
+  "args": [
+   "US/Eastern",
+   " PT_br-u-nu-latn "
+  ],
+  "want": "Nova York"
+ },
+ {
+  "function": "names.timezone_city",
+  "args": [
+   "Invalid/Zone",
+   " PT_br-u-nu-latn "
+  ],
+  "want": null
+ },
+ {
+  "function": "names.country",
+  "args": [
+   "BR",
+   "es-MX"
+  ],
+  "want": "Brasil"
+ },
+ {
+  "function": "names.country_short",
+  "args": [
+   "BR",
+   "es-MX"
+  ],
+  "want": "Brasil"
+ },
+ {
+  "function": "names.country",
+  "args": [
+   "US",
+   "es-MX"
+  ],
+  "want": "Estados Unidos"
+ },
+ {
+  "function": "names.country_short",
+  "args": [
+   "US",
+   "es-MX"
+  ],
+  "want": "EE.UU."
+ },
+ {
+  "function": "names.country",
+  "args": [
+   "ZZ",
+   "es-MX"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.country_short",
+  "args": [
+   "ZZ",
+   "es-MX"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.region",
+  "args": [
+   "019",
+   "es-MX"
+  ],
+  "want": "América"
+ },
+ {
+  "function": "names.currency",
+  "args": [
+   "USD",
+   "es-MX"
+  ],
+  "want": "dólar estadounidense"
+ },
+ {
+  "function": "names.currency_symbol",
+  "args": [
+   "USD",
+   "es-MX"
+  ],
+  "want": "US$"
+ },
+ {
+  "function": "names.timezone_city",
+  "args": [
+   "America/Sao_Paulo",
+   "es-MX"
+  ],
+  "want": "São Paulo"
+ },
+ {
+  "function": "names.timezone_city",
+  "args": [
+   "US/Eastern",
+   "es-MX"
+  ],
+  "want": "Nueva York"
+ },
+ {
+  "function": "names.timezone_city",
+  "args": [
+   "Invalid/Zone",
+   "es-MX"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.country",
+  "args": [
+   "BR",
+   "zh-Hant-TW"
+  ],
+  "want": "巴西"
+ },
+ {
+  "function": "names.country_short",
+  "args": [
+   "BR",
+   "zh-Hant-TW"
+  ],
+  "want": "巴西"
+ },
+ {
+  "function": "names.country",
+  "args": [
+   "US",
+   "zh-Hant-TW"
+  ],
+  "want": "美國"
+ },
+ {
+  "function": "names.country_short",
+  "args": [
+   "US",
+   "zh-Hant-TW"
+  ],
+  "want": "美國"
+ },
+ {
+  "function": "names.country",
+  "args": [
+   "ZZ",
+   "zh-Hant-TW"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.country_short",
+  "args": [
+   "ZZ",
+   "zh-Hant-TW"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.region",
+  "args": [
+   "019",
+   "zh-Hant-TW"
+  ],
+  "want": "美洲"
+ },
+ {
+  "function": "names.currency",
+  "args": [
+   "USD",
+   "zh-Hant-TW"
+  ],
+  "want": "美元"
+ },
+ {
+  "function": "names.currency_symbol",
+  "args": [
+   "USD",
+   "zh-Hant-TW"
+  ],
+  "want": "US$"
+ },
+ {
+  "function": "names.timezone_city",
+  "args": [
+   "America/Sao_Paulo",
+   "zh-Hant-TW"
+  ],
+  "want": "聖保羅"
+ },
+ {
+  "function": "names.timezone_city",
+  "args": [
+   "US/Eastern",
+   "zh-Hant-TW"
+  ],
+  "want": "紐約"
+ },
+ {
+  "function": "names.timezone_city",
+  "args": [
+   "Invalid/Zone",
+   "zh-Hant-TW"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.country",
+  "args": [
+   "BR",
+   "zh-TW"
+  ],
+  "want": "巴西"
+ },
+ {
+  "function": "names.country_short",
+  "args": [
+   "BR",
+   "zh-TW"
+  ],
+  "want": "巴西"
+ },
+ {
+  "function": "names.country",
+  "args": [
+   "US",
+   "zh-TW"
+  ],
+  "want": "美國"
+ },
+ {
+  "function": "names.country_short",
+  "args": [
+   "US",
+   "zh-TW"
+  ],
+  "want": "美國"
+ },
+ {
+  "function": "names.country",
+  "args": [
+   "ZZ",
+   "zh-TW"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.country_short",
+  "args": [
+   "ZZ",
+   "zh-TW"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.region",
+  "args": [
+   "019",
+   "zh-TW"
+  ],
+  "want": "美洲"
+ },
+ {
+  "function": "names.currency",
+  "args": [
+   "USD",
+   "zh-TW"
+  ],
+  "want": "美元"
+ },
+ {
+  "function": "names.currency_symbol",
+  "args": [
+   "USD",
+   "zh-TW"
+  ],
+  "want": "US$"
+ },
+ {
+  "function": "names.timezone_city",
+  "args": [
+   "America/Sao_Paulo",
+   "zh-TW"
+  ],
+  "want": "聖保羅"
+ },
+ {
+  "function": "names.timezone_city",
+  "args": [
+   "US/Eastern",
+   "zh-TW"
+  ],
+  "want": "紐約"
+ },
+ {
+  "function": "names.timezone_city",
+  "args": [
+   "Invalid/Zone",
+   "zh-TW"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.country",
+  "args": [
+   "BR",
+   "zz"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.country_short",
+  "args": [
+   "BR",
+   "zz"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.country",
+  "args": [
+   "US",
+   "zz"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.country_short",
+  "args": [
+   "US",
+   "zz"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.country",
+  "args": [
+   "ZZ",
+   "zz"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.country_short",
+  "args": [
+   "ZZ",
+   "zz"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.region",
+  "args": [
+   "019",
+   "zz"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.currency",
+  "args": [
+   "USD",
+   "zz"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.currency_symbol",
+  "args": [
+   "USD",
+   "zz"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.timezone_city",
+  "args": [
+   "America/Sao_Paulo",
+   "zz"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.timezone_city",
+  "args": [
+   "US/Eastern",
+   "zz"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.timezone_city",
+  "args": [
+   "Invalid/Zone",
+   "zz"
+  ],
+  "want": null
+ },
+ {
+  "function": "names.native_country",
+  "args": [
+   "BR"
+  ],
+  "want": "Brasil"
+ },
+ {
+  "function": "names.native_country",
+  "args": [
+   "JP"
+  ],
+  "want": "日本"
+ },
+ {
+  "function": "names.native_country",
+  "args": [
+   "ZZ"
+  ],
+  "want": null
  }
 ]

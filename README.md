@@ -10,7 +10,7 @@
 <h1 align="center">Choros for Rust</h1>
 
 An experimental Rust implementation using a pinned Choros data export. It
-provides offline country, currency, subdivision, holiday and timezone lookups
+provides offline country, currency, subdivision, holiday, timezone and localized-name lookups
 with no runtime dependencies.
 
 ## Installation
@@ -72,6 +72,11 @@ The `timezone` module provides 312 canonical IANA zones (`zone1970.tab`), 237 le
 aliases (`backward`), and 141 CLDR Windows timezone mappings (`by_id`, `canonical`,
 `resolve`, `is_alias`, `aliases`, `by_country`, `countries_for`, `from_windows`,
 `to_windows`, `nearest`, and `is_valid`).
+
+The `names` module provides localized country, region and currency names, currency
+symbols, native country endonyms, and timezone exemplar cities across the bundled
+CLDR locales. Locale tags use BCP 47 fallback, including script and region parents;
+country names also expose CLDR short forms.
 
 ## Data generation
 
