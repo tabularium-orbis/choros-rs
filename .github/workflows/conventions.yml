@@ -1,0 +1,36 @@
+name: Conventional Commits
+
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened, ready_for_review]
+
+permissions:
+  contents: read
+
+jobs:
+  conventions:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Check PR title and commit subjects
+        env:
+          TITLE: ${{ github.event.pull_request.title }}
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        shell: bash
+        run: |
+          pattern='^(feat|fix|docs|style|refactor|perf|test|build|ci|chore|revert)(\([a-z0-9][a-z0-9._/-]*\))?!?: [^[:space:]]'
+          check_subject() {
+            if [[ ! $2 =~ $pattern ]]; then
+              echo "::error::$1 must use Conventional Commits, e.g. feat(names): add localized country lookups"
+              exit 1
+            fi
+          }
+          check_subject "PR title" "$TITLE"
+          git log --no-merges --format='%H %s' "$BASE..$HEAD_SHA" > "$RUNNER_TEMP/subjects"
+          while IFS= read -r line; do
+            check_subject "Commit ${line%% *}" "${line#* }"
+          done < "$RUNNER_TEMP/subjects"
