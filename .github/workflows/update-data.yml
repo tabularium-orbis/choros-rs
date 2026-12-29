@@ -1,0 +1,87 @@
+name: Update Choros Data
+
+on:
+  schedule:
+    - cron: "0 6 * * 1" # Weekly on Monday at 06:00 UTC
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Optional Choros release tag (defaults to latest release)
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: true
+      - name: Resolve latest Choros data release
+        id: resolve
+        env:
+          GH_TOKEN: ${{ github.token }}
+          INPUT_TAG: ${{ inputs.tag }}
+        run: |
+          if [ -n "$INPUT_TAG" ]; then
+            tag="$INPUT_TAG"
+          else
+            tag="$(gh release list -R tabularium-orbis/choros --exclude-drafts --exclude-pre-releases --limit 1 --json tagName --jq '.[0].tagName')"
+          fi
+          pinned="$(sed -n 's/^[0-9a-f]\{64\}  choros-data-\(v[0-9.]*\)\.tar\.gz$/\1/p' data/choros-data.sha256)"
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          echo "pinned=$pinned" >> "$GITHUB_OUTPUT"
+          if [ "$tag" = "$pinned" ]; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Already pinned to $tag."
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Install Rust
+        if: steps.resolve.outputs.changed == 'true'
+        run: |
+          rustup toolchain install stable --profile minimal --component rustfmt,clippy
+          rustup default stable
+      - name: Refresh data, regenerate tables, and verify
+        if: steps.resolve.outputs.changed == 'true'
+        env:
+          TAG: ${{ steps.resolve.outputs.tag }}
+        run: |
+          scripts/update-data.sh "$TAG"
+          cargo run --locked -p choros-gen
+          cargo run --locked -p choros-gen -- --check
+          cargo fmt --all --check
+          cargo clippy --locked --workspace --all-targets -- -D warnings
+          cargo test --locked --workspace
+      - name: Open or update pull request
+        if: steps.resolve.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.resolve.outputs.tag }}
+          PINNED: ${{ steps.resolve.outputs.pinned }}
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "No changes after regeneration."
+            exit 0
+          fi
+          branch="chore/update-data-$TAG"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$branch"
+          git add data/ LICENSES/ src/generated.rs src/generated_holidays.rs
+          git commit -m "chore(data): update choros-data to $TAG"
+          git push --force-with-lease -u origin "$branch"
+          if gh pr list --head "$branch" --state open --json number --jq '.[0].number' | grep -q .; then
+            echo "Updated existing PR for $branch."
+          else
+            gh pr create \
+              --base main \
+              --head "$branch" \
+              --title "chore(data): update choros-data to $TAG" \
+              --body "Updates pinned Choros data export from \`$PINNED\` to \`$TAG\` via \`scripts/update-data.sh\` and regenerates the Rust catalog tables."
+          fi
