@@ -1,23 +1,24 @@
-//! Offline country and currency lookups from Choros's pinned ISO data.
+//! Offline country and currency lookups from a pinned Choros data export.
 #![doc = ""]
 #![doc = include_str!("../README.md")]
 
 mod generated;
 
-/// Country data from ISO 3166-1.
+/// Country data from ISO 3166-1, plus Kosovo under its user-assigned code `XK`.
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
 pub struct Country {
     /// Two-letter ISO 3166-1 code.
     pub alpha2: &'static str,
     /// Three-letter ISO 3166-1 code.
     pub alpha3: &'static str,
-    /// Three-digit ISO numeric code, preserving leading zeroes.
+    /// Three-digit ISO numeric code, preserving leading zeroes. Empty for Kosovo,
+    /// which has none.
     pub numeric: &'static str,
     /// Short country name.
     pub name: &'static str,
     /// Official country name when present in the source data.
     pub official_name: Option<&'static str>,
-    /// Flag emoji from the source data.
+    /// Flag emoji.
     pub flag: &'static str,
 }
 
@@ -32,12 +33,15 @@ pub struct Currency {
     pub name: &'static str,
 }
 
-/// Returns all country records in the source order.
+/// The Choros release that the bundled data comes from, such as `v1.20261228.2`.
+pub const DATA_VERSION: &str = generated::DATA_VERSION;
+
+/// Returns all country records, sorted by two-letter code.
 pub fn countries() -> &'static [Country] {
     generated::COUNTRIES
 }
 
-/// Returns all currency records in the source order.
+/// Returns all currency records, sorted by code.
 pub fn currencies() -> &'static [Currency] {
     generated::CURRENCIES
 }
@@ -60,7 +64,7 @@ pub fn by_alpha3(code: &str) -> Option<&'static Country> {
 pub fn by_country_numeric(code: &str) -> Option<&'static Country> {
     generated::COUNTRIES
         .iter()
-        .find(|country| country.numeric == code)
+        .find(|country| !code.is_empty() && country.numeric == code)
 }
 
 /// Finds a currency by its three-letter code, ignoring ASCII letter case.
