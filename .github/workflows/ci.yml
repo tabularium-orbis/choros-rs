@@ -25,6 +25,11 @@ jobs:
         run: |
           rustup toolchain install ${{ matrix.rust }} --profile minimal --component rustfmt,clippy
           rustup default ${{ matrix.rust }}
+      - name: Check data files against the pinned release
+        if: matrix.rust == 'stable'
+        run: |
+          scripts/update-data.sh
+          git diff --exit-code
       - name: Check generated tables
         run: cargo run --locked -p choros-gen -- --check
       - name: Check formatting

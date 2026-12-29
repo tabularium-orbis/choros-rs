@@ -6,7 +6,7 @@ description = "Experimental Rust port of Choros's offline country and currency c
 readme = "README.md"
 repository = "https://github.com/tabularium-orbis/choros-rs"
 rust-version = "1.85"
-license = "Apache-2.0 AND LGPL-2.1-or-later"
+license = "Apache-2.0 AND LGPL-2.1-or-later AND Unicode-3.0"
 
 [lib]
 name = "choros"
