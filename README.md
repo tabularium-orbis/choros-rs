@@ -13,6 +13,14 @@ An experimental Rust implementation using a pinned Choros data export. It
 provides offline country, currency and subdivision lookups with no runtime
 dependencies.
 
+## Installation
+
+Requires Rust 1.85 or later.
+
+```sh
+cargo add choros
+```
+
 ## Example
 
 ```rust

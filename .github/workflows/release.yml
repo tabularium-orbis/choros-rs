@@ -37,9 +37,21 @@ jobs:
           cargo run --locked -p choros-gen -- --check
           cargo test --locked --workspace
           cargo package --locked
+      - name: Check whether version is already published
+        id: check_published
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          code="$(curl -s -o /dev/null -w '%{http_code}' -H 'User-Agent: tabularium-orbis-release' "https://crates.io/api/v1/crates/choros/$version")"
+          if [ "$code" = "200" ]; then
+            echo "published=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "published=false" >> "$GITHUB_OUTPUT"
+          fi
       - uses: rust-lang/crates-io-auth-action@3268eb413133e2960fa4ae0e963ca76380c54cd9 # v1
+        if: steps.check_published.outputs.published != 'true'
         id: auth
       - name: Publish to crates.io
+        if: steps.check_published.outputs.published != 'true'
         env:
           CARGO_REGISTRY_TOKEN: ${{ steps.auth.outputs.token }}
         run: cargo publish --locked
