@@ -5,6 +5,13 @@ All notable changes to this crate are documented in this file. Versions follow
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-29
+
+### Added
+
+- The `names` module for localized country names, short forms, endonyms, region names, currency names and symbols, and timezone cities. Use `supported_locales()` to list available locales and `country_entry()` to access alternate forms.
+- Updated bundled data export to `v1.20261229.2`, including 89 localized name conformance cases.
+
 ## [0.3.0] - 2026-12-29
 
 
