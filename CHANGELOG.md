@@ -6,7 +6,7 @@ All notable changes to this crate are documented in this file. Versions follow
 ## [Unreleased]
 
 ### Added
-- Offline lookups for ISO 3166-1 countries and ISO 4217 currencies.
+- The `country` and `currency` modules, with ISO 3166-1 and ISO 4217 lookups by code.
 - `DATA_VERSION`, the Choros release that the bundled data comes from.
 - Kosovo, under its user-assigned code `XK`. It has no ISO numeric code, so its `numeric` is empty.
 - Full country records: aliases, demonym, capital, region, currencies, languages, calling codes, top-level domain, IOC, FIFA and vehicle codes, and whether the country is independent.
@@ -14,6 +14,8 @@ All notable changes to this crate are documented in this file. Versions follow
 - The `subdivision` module, with ISO 3166-2 lookups by code, country, name, category and parent.
 
 ### Changed
+- Country and currency lookups moved from the crate root into the `country` and `currency` modules: `by_alpha2` is `country::by_alpha2`, `by_country_numeric` is `country::by_numeric`, `by_currency_code` is `currency::by_code`, `by_currency_numeric` is `currency::by_numeric`, and `countries` and `currencies` are `country::all` and `currency::all`.
+- Country and currency code lookups ignore surrounding space, as subdivision lookups do.
 - Data comes from the Choros data export `v1.20261228.3` instead of separate ISO snapshots. Countries are now sorted by two-letter code.
 - Choros-authored code is licensed under Apache-2.0 instead of MIT. Bundled ISO data stays under LGPL-2.1-or-later, and the bundled Unicode CLDR data is under Unicode-3.0.
 - `Country` and `Currency` are `#[non_exhaustive]`, so new fields are not a breaking change.
