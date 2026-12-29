@@ -41,6 +41,11 @@ Country records also hold the region, languages, currencies, top-level domain, a
 Olympic, FIFA and vehicle codes. `Currency::minor_units` follows Unicode CLDR where
 available, which can differ from ISO 4217: the Hungarian forint has 0, not 2.
 
+`Country::coordinates` is a reference position: usually the city of the first IANA time zone
+listed for the country. It is not the country's centre and can be far from the capital:
+for Brazil it is the island of Fernando de Noronha. It is `None` for two uninhabited
+territories without a time zone, `BV` and `HM`.
+
 The `country` module has `by_alpha2`, `by_alpha3`, `by_numeric` and `by_name`, and the
 `currency` module has `by_code`, `by_numeric` and `by_name`. In every module, `all`
 returns the records sorted by code. Code lookups ignore surrounding space and ASCII
