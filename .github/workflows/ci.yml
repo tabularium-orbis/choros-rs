@@ -26,15 +26,15 @@ jobs:
           rustup toolchain install ${{ matrix.rust }} --profile minimal --component rustfmt,clippy
           rustup default ${{ matrix.rust }}
       - name: Check generated tables
-        run: python3 generate.py --check
+        run: cargo run --locked -p choros-gen -- --check
       - name: Check formatting
         if: matrix.rust == 'stable'
-        run: cargo fmt --check
+        run: cargo fmt --all --check
       - name: Lint
         if: matrix.rust == 'stable'
-        run: cargo clippy --locked --all-targets -- -D warnings
+        run: cargo clippy --locked --workspace --all-targets -- -D warnings
       - name: Test
-        run: cargo test --locked
+        run: cargo test --locked --workspace
       - name: Check documentation
         if: matrix.rust == 'stable'
         env:
