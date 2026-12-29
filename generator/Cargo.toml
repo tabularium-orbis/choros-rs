@@ -1,0 +1,11 @@
+[package]
+name = "choros-gen"
+version = "0.0.0"
+edition = "2024"
+description = "Generates the static tables of the choros crate"
+rust-version = "1.85"
+license = "Apache-2.0"
+publish = false
+
+[dependencies]
+serde_json = "1"
