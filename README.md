@@ -23,6 +23,7 @@ assert_eq!(brazil.name, "Brazil");
 assert_eq!(brazil.numeric, "076");
 assert_eq!(brazil.capital, Some("Brasília"));
 assert_eq!(brazil.calling_codes, ["55"]);
+assert_eq!(country::by_name("Cote d'Ivoire").unwrap().alpha2, "CI");
 
 let usd = currency::by_code("usd").unwrap();
 assert_eq!(usd.name, "US Dollar");
@@ -40,12 +41,14 @@ Country records also hold the region, languages, currencies, top-level domain, a
 Olympic, FIFA and vehicle codes. `Currency::minor_units` follows Unicode CLDR where
 available, which can differ from ISO 4217: the Hungarian forint has 0, not 2.
 
-The `country` module has `by_alpha2`, `by_alpha3` and `by_numeric`, and the `currency`
-module has `by_code` and `by_numeric`. In every module, `all` returns the records sorted
-by code. Code lookups ignore surrounding space and ASCII letter case.
+The `country` module has `by_alpha2`, `by_alpha3`, `by_numeric` and `by_name`, and the
+`currency` module has `by_code`, `by_numeric` and `by_name`. In every module, `all`
+returns the records sorted by code. Code lookups ignore surrounding space and ASCII
+letter case. Name lookups ignore case and Latin diacritics. A country matches its name,
+official name and aliases.
 
 The `subdivision` module finds ISO 3166-2 records by code, country, name, category
-and parent. Name lookups ignore case and Latin diacritics.
+and parent.
 
 ## Data generation
 

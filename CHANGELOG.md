@@ -7,6 +7,7 @@ All notable changes to this crate are documented in this file. Versions follow
 
 ### Added
 - The `country` and `currency` modules, with ISO 3166-1 and ISO 4217 lookups by code.
+- `country::by_name` and `currency::by_name`, ignoring case and Latin diacritics. A country matches its name, official name and aliases.
 - `DATA_VERSION`, the Choros release that the bundled data comes from.
 - Kosovo, under its user-assigned code `XK`. It has no ISO numeric code, so its `numeric` is empty.
 - Full country records: aliases, demonym, capital, region, currencies, languages, calling codes, top-level domain, IOC, FIFA and vehicle codes, and whether the country is independent.
