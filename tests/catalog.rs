@@ -136,3 +136,16 @@ fn currency_name_lookups() {
         assert_eq!(code(record.name), Some(record.code), "{}", record.name);
     }
 }
+
+#[test]
+fn countries_have_coordinates() {
+    let argentina = country::by_alpha2("AR").unwrap().coordinates.unwrap();
+    assert!((argentina.latitude - -34.6).abs() < 0.1, "{argentina:?}");
+    assert!((argentina.longitude - -58.45).abs() < 0.1, "{argentina:?}");
+    let without: Vec<&str> = country::all()
+        .iter()
+        .filter(|country| country.coordinates.is_none())
+        .map(|country| country.alpha2)
+        .collect();
+    assert_eq!(without, ["BV", "HM"]);
+}
