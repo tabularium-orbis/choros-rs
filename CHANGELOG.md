@@ -5,6 +5,9 @@ All notable changes to this crate are documented in this file. Versions follow
 
 ## [Unreleased]
 
+### Added
+- The `holidays` module, with zero-dependency civil `Date`, `Weekday`, `Calendar`, `Holiday`, `HolidayType`, `HolidayStatus`, `Source`, and `NoCoverage` across 47 countries and 113 subdivisions, verified against the Go conformance suite.
+
 ## [0.1.0] - 2026-12-29
 
 ### Added

@@ -10,7 +10,7 @@
 <h1 align="center">Choros for Rust</h1>
 
 An experimental Rust implementation using a pinned Choros data export. It
-provides offline country, currency and subdivision lookups with no runtime
+provides offline country, currency, subdivision and holiday lookups with no runtime
 dependencies.
 
 ## Installation
@@ -61,6 +61,12 @@ official name and aliases.
 
 The `subdivision` module finds ISO 3166-2 records by code, country, name, category
 and parent.
+
+The `holidays` module provides offline national and regional holiday calendars across
+47 countries and 113 subdivisions (`for_country`, `for_subdivision`, `is_holiday`,
+`holiday_on`, `next_holiday`, `between`, `is_business_day`, `add_business_days`, and
+`business_days_between`) using a zero-dependency civil `Date`. A year without data
+returns `Err(NoCoverage)` rather than an empty result.
 
 ## Data generation
 
