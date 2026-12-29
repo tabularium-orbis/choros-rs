@@ -2,7 +2,7 @@
 # Replaces data/ with files from a Choros data export.
 #
 #   scripts/update-data.sh          download the pinned release again and check it
-#   scripts/update-data.sh <tag>    pin another release, such as v1.20261228.2
+#   scripts/update-data.sh <tag>    pin another release, such as v1.20261228.3
 #
 # data/choros-data.sha256 is the pin: the archive name and its SHA-256.
 set -euo pipefail
@@ -15,7 +15,7 @@ pin=$PWD/data/choros-data.sha256
 pinned_tag=$(sed -n 's/^[0-9a-f]\{64\}  choros-data-\(v[0-9.]*\)\.tar\.gz$/\1/p' "$pin" 2>/dev/null || true)
 tag=${1:-$pinned_tag}
 if [[ ! $tag =~ ^v1\.[0-9]{8}\.[0-9]+$ ]]; then
-	echo "usage: $0 <tag>, such as v1.20261228.2" >&2
+	echo "usage: $0 <tag>, such as v1.20261228.3" >&2
 	exit 2
 fi
 
