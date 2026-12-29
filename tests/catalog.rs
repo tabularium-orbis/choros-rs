@@ -104,3 +104,35 @@ fn countries_and_currencies_refer_to_each_other() {
         }
     }
 }
+
+#[test]
+fn country_name_lookups() {
+    let code = |name| country::by_name(name).map(|c| c.alpha2);
+    assert_eq!(code(" bRaZiL "), Some("BR"));
+    assert_eq!(code("Federative Republic of Brazil"), Some("BR"));
+    assert_eq!(code("Czech Republic"), Some("CZ"));
+    assert_eq!(code("TURKIYE"), Some("TR"));
+    assert_eq!(code("Co\u{302}te d\u{2019}Ivoire"), Some("CI"));
+    for name in ["", " ", "BR", "Atlantis"] {
+        assert_eq!(code(name), None, "{name:?}");
+    }
+    for record in country::all() {
+        let names = [record.name].into_iter().chain(record.official_name);
+        for name in names.chain(record.aliases.iter().copied()) {
+            assert_eq!(code(name), Some(record.alpha2), "{name}");
+        }
+    }
+}
+
+#[test]
+fn currency_name_lookups() {
+    let code = |name| currency::by_name(name).map(|c| c.code);
+    assert_eq!(code(" brazilian REAL "), Some("BRL"));
+    assert_eq!(code("Bolivar Soberano"), Some("VES"));
+    for name in ["", " ", "BRL", "Galactic Credit"] {
+        assert_eq!(code(name), None, "{name:?}");
+    }
+    for record in currency::all().iter().filter(|c| c.code != "VED") {
+        assert_eq!(code(record.name), Some(record.code), "{}", record.name);
+    }
+}
