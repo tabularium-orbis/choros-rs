@@ -26678,5 +26678,990 @@
   ],
   "want": null,
   "error": "no_coverage"
+ },
+ {
+  "function": "timezone.by_id",
+  "args": [
+   ""
+  ],
+  "want": null
+ },
+ {
+  "function": "timezone.canonical",
+  "args": [
+   ""
+  ],
+  "want": null
+ },
+ {
+  "function": "timezone.resolve",
+  "args": [
+   ""
+  ],
+  "want": null
+ },
+ {
+  "function": "timezone.is_alias",
+  "args": [
+   ""
+  ],
+  "want": false
+ },
+ {
+  "function": "timezone.by_id",
+  "args": [
+   " "
+  ],
+  "want": null
+ },
+ {
+  "function": "timezone.canonical",
+  "args": [
+   " "
+  ],
+  "want": null
+ },
+ {
+  "function": "timezone.resolve",
+  "args": [
+   " "
+  ],
+  "want": null
+ },
+ {
+  "function": "timezone.is_alias",
+  "args": [
+   " "
+  ],
+  "want": false
+ },
+ {
+  "function": "timezone.by_id",
+  "args": [
+   "America/Sao_Paulo"
+  ],
+  "want": "America/Sao_Paulo"
+ },
+ {
+  "function": "timezone.canonical",
+  "args": [
+   "America/Sao_Paulo"
+  ],
+  "want": "America/Sao_Paulo"
+ },
+ {
+  "function": "timezone.resolve",
+  "args": [
+   "America/Sao_Paulo"
+  ],
+  "want": "America/Sao_Paulo"
+ },
+ {
+  "function": "timezone.is_alias",
+  "args": [
+   "America/Sao_Paulo"
+  ],
+  "want": false
+ },
+ {
+  "function": "timezone.by_id",
+  "args": [
+   "america/sao_paulo"
+  ],
+  "want": "America/Sao_Paulo"
+ },
+ {
+  "function": "timezone.canonical",
+  "args": [
+   "america/sao_paulo"
+  ],
+  "want": "America/Sao_Paulo"
+ },
+ {
+  "function": "timezone.resolve",
+  "args": [
+   "america/sao_paulo"
+  ],
+  "want": "America/Sao_Paulo"
+ },
+ {
+  "function": "timezone.is_alias",
+  "args": [
+   "america/sao_paulo"
+  ],
+  "want": false
+ },
+ {
+  "function": "timezone.by_id",
+  "args": [
+   " Europe/Zurich\t"
+  ],
+  "want": "Europe/Zurich"
+ },
+ {
+  "function": "timezone.canonical",
+  "args": [
+   " Europe/Zurich\t"
+  ],
+  "want": "Europe/Zurich"
+ },
+ {
+  "function": "timezone.resolve",
+  "args": [
+   " Europe/Zurich\t"
+  ],
+  "want": "Europe/Zurich"
+ },
+ {
+  "function": "timezone.is_alias",
+  "args": [
+   " Europe/Zurich\t"
+  ],
+  "want": false
+ },
+ {
+  "function": "timezone.by_id",
+  "args": [
+   "Asia/Calcutta"
+  ],
+  "want": null
+ },
+ {
+  "function": "timezone.canonical",
+  "args": [
+   "Asia/Calcutta"
+  ],
+  "want": "Asia/Kolkata"
+ },
+ {
+  "function": "timezone.resolve",
+  "args": [
+   "Asia/Calcutta"
+  ],
+  "want": "Asia/Kolkata"
+ },
+ {
+  "function": "timezone.is_alias",
+  "args": [
+   "Asia/Calcutta"
+  ],
+  "want": true
+ },
+ {
+  "function": "timezone.by_id",
+  "args": [
+   "US/Eastern"
+  ],
+  "want": null
+ },
+ {
+  "function": "timezone.canonical",
+  "args": [
+   "US/Eastern"
+  ],
+  "want": "America/New_York"
+ },
+ {
+  "function": "timezone.resolve",
+  "args": [
+   "US/Eastern"
+  ],
+  "want": "America/New_York"
+ },
+ {
+  "function": "timezone.is_alias",
+  "args": [
+   "US/Eastern"
+  ],
+  "want": true
+ },
+ {
+  "function": "timezone.by_id",
+  "args": [
+   "UTC"
+  ],
+  "want": null
+ },
+ {
+  "function": "timezone.canonical",
+  "args": [
+   "UTC"
+  ],
+  "want": null
+ },
+ {
+  "function": "timezone.resolve",
+  "args": [
+   "UTC"
+  ],
+  "want": null
+ },
+ {
+  "function": "timezone.is_alias",
+  "args": [
+   "UTC"
+  ],
+  "want": false
+ },
+ {
+  "function": "timezone.by_id",
+  "args": [
+   "Etc/UTC"
+  ],
+  "want": null
+ },
+ {
+  "function": "timezone.canonical",
+  "args": [
+   "Etc/UTC"
+  ],
+  "want": null
+ },
+ {
+  "function": "timezone.resolve",
+  "args": [
+   "Etc/UTC"
+  ],
+  "want": null
+ },
+ {
+  "function": "timezone.is_alias",
+  "args": [
+   "Etc/UTC"
+  ],
+  "want": false
+ },
+ {
+  "function": "timezone.by_id",
+  "args": [
+   "Mars/Olympus_Mons"
+  ],
+  "want": null
+ },
+ {
+  "function": "timezone.canonical",
+  "args": [
+   "Mars/Olympus_Mons"
+  ],
+  "want": null
+ },
+ {
+  "function": "timezone.resolve",
+  "args": [
+   "Mars/Olympus_Mons"
+  ],
+  "want": null
+ },
+ {
+  "function": "timezone.is_alias",
+  "args": [
+   "Mars/Olympus_Mons"
+  ],
+  "want": false
+ },
+ {
+  "function": "timezone.by_id",
+  "args": [
+   "Amerıca/Sao_Paulo"
+  ],
+  "want": null
+ },
+ {
+  "function": "timezone.canonical",
+  "args": [
+   "Amerıca/Sao_Paulo"
+  ],
+  "want": null
+ },
+ {
+  "function": "timezone.resolve",
+  "args": [
+   "Amerıca/Sao_Paulo"
+  ],
+  "want": null
+ },
+ {
+  "function": "timezone.is_alias",
+  "args": [
+   "Amerıca/Sao_Paulo"
+  ],
+  "want": false
+ },
+ {
+  "function": "timezone.canonical",
+  "args": [
+   "Asia/Calcutta"
+  ],
+  "want": "Asia/Kolkata"
+ },
+ {
+  "function": "timezone.resolve",
+  "args": [
+   "Asia/Calcutta"
+  ],
+  "want": "Asia/Kolkata"
+ },
+ {
+  "function": "timezone.is_alias",
+  "args": [
+   "Asia/Calcutta"
+  ],
+  "want": true
+ },
+ {
+  "function": "timezone.canonical",
+  "args": [
+   "asia/calcutta"
+  ],
+  "want": "Asia/Kolkata"
+ },
+ {
+  "function": "timezone.resolve",
+  "args": [
+   "asia/calcutta"
+  ],
+  "want": "Asia/Kolkata"
+ },
+ {
+  "function": "timezone.is_alias",
+  "args": [
+   "asia/calcutta"
+  ],
+  "want": true
+ },
+ {
+  "function": "timezone.canonical",
+  "args": [
+   " US/Eastern "
+  ],
+  "want": "America/New_York"
+ },
+ {
+  "function": "timezone.resolve",
+  "args": [
+   " US/Eastern "
+  ],
+  "want": "America/New_York"
+ },
+ {
+  "function": "timezone.is_alias",
+  "args": [
+   " US/Eastern "
+  ],
+  "want": true
+ },
+ {
+  "function": "timezone.canonical",
+  "args": [
+   "Europe/Kiev"
+  ],
+  "want": "Europe/Kyiv"
+ },
+ {
+  "function": "timezone.resolve",
+  "args": [
+   "Europe/Kiev"
+  ],
+  "want": "Europe/Kyiv"
+ },
+ {
+  "function": "timezone.is_alias",
+  "args": [
+   "Europe/Kiev"
+  ],
+  "want": true
+ },
+ {
+  "function": "timezone.canonical",
+  "args": [
+   "America/Buenos_Aires"
+  ],
+  "want": "America/Argentina/Buenos_Aires"
+ },
+ {
+  "function": "timezone.resolve",
+  "args": [
+   "America/Buenos_Aires"
+  ],
+  "want": "America/Argentina/Buenos_Aires"
+ },
+ {
+  "function": "timezone.is_alias",
+  "args": [
+   "America/Buenos_Aires"
+  ],
+  "want": true
+ },
+ {
+  "function": "timezone.canonical",
+  "args": [
+   "Brazil/East"
+  ],
+  "want": "America/Sao_Paulo"
+ },
+ {
+  "function": "timezone.resolve",
+  "args": [
+   "Brazil/East"
+  ],
+  "want": "America/Sao_Paulo"
+ },
+ {
+  "function": "timezone.is_alias",
+  "args": [
+   "Brazil/East"
+  ],
+  "want": true
+ },
+ {
+  "function": "timezone.canonical",
+  "args": [
+   "Iceland"
+  ],
+  "want": "Africa/Abidjan"
+ },
+ {
+  "function": "timezone.resolve",
+  "args": [
+   "Iceland"
+  ],
+  "want": "Africa/Abidjan"
+ },
+ {
+  "function": "timezone.is_alias",
+  "args": [
+   "Iceland"
+  ],
+  "want": true
+ },
+ {
+  "function": "timezone.canonical",
+  "args": [
+   "W-SU"
+  ],
+  "want": "Europe/Moscow"
+ },
+ {
+  "function": "timezone.resolve",
+  "args": [
+   "W-SU"
+  ],
+  "want": "Europe/Moscow"
+ },
+ {
+  "function": "timezone.is_alias",
+  "args": [
+   "W-SU"
+  ],
+  "want": true
+ },
+ {
+  "function": "timezone.aliases",
+  "args": [
+   "America/Sao_Paulo"
+  ],
+  "want": [
+   "Brazil/East"
+  ]
+ },
+ {
+  "function": "timezone.countries_for",
+  "args": [
+   "America/Sao_Paulo"
+  ],
+  "want": [
+   "BR"
+  ]
+ },
+ {
+  "function": "timezone.aliases",
+  "args": [
+   "america/sao_paulo"
+  ],
+  "want": [
+   "Brazil/East"
+  ]
+ },
+ {
+  "function": "timezone.countries_for",
+  "args": [
+   "america/sao_paulo"
+  ],
+  "want": [
+   "BR"
+  ]
+ },
+ {
+  "function": "timezone.aliases",
+  "args": [
+   " Europe/Kyiv "
+  ],
+  "want": [
+   "Europe/Kiev",
+   "Europe/Uzhgorod",
+   "Europe/Zaporozhye"
+  ]
+ },
+ {
+  "function": "timezone.countries_for",
+  "args": [
+   " Europe/Kyiv "
+  ],
+  "want": [
+   "UA"
+  ]
+ },
+ {
+  "function": "timezone.aliases",
+  "args": [
+   "Asia/Tokyo"
+  ],
+  "want": [
+   "Japan"
+  ]
+ },
+ {
+  "function": "timezone.countries_for",
+  "args": [
+   "Asia/Tokyo"
+  ],
+  "want": [
+   "JP",
+   "AU"
+  ]
+ },
+ {
+  "function": "timezone.aliases",
+  "args": [
+   "Asia/Calcutta"
+  ],
+  "want": []
+ },
+ {
+  "function": "timezone.countries_for",
+  "args": [
+   "Asia/Calcutta"
+  ],
+  "want": []
+ },
+ {
+  "function": "timezone.aliases",
+  "args": [
+   "UTC"
+  ],
+  "want": []
+ },
+ {
+  "function": "timezone.countries_for",
+  "args": [
+   "UTC"
+  ],
+  "want": []
+ },
+ {
+  "function": "timezone.aliases",
+  "args": [
+   "Mars/Olympus_Mons"
+  ],
+  "want": []
+ },
+ {
+  "function": "timezone.countries_for",
+  "args": [
+   "Mars/Olympus_Mons"
+  ],
+  "want": []
+ },
+ {
+  "function": "timezone.aliases",
+  "args": [
+   ""
+  ],
+  "want": []
+ },
+ {
+  "function": "timezone.countries_for",
+  "args": [
+   ""
+  ],
+  "want": []
+ },
+ {
+  "function": "timezone.by_country",
+  "args": [
+   "BR"
+  ],
+  "want": [
+   "America/Noronha",
+   "America/Belem",
+   "America/Fortaleza",
+   "America/Recife",
+   "America/Araguaina",
+   "America/Maceio",
+   "America/Bahia",
+   "America/Sao_Paulo",
+   "America/Campo_Grande",
+   "America/Cuiaba",
+   "America/Santarem",
+   "America/Porto_Velho",
+   "America/Boa_Vista",
+   "America/Manaus",
+   "America/Eirunepe",
+   "America/Rio_Branco"
+  ]
+ },
+ {
+  "function": "timezone.by_country",
+  "args": [
+   "br"
+  ],
+  "want": [
+   "America/Noronha",
+   "America/Belem",
+   "America/Fortaleza",
+   "America/Recife",
+   "America/Araguaina",
+   "America/Maceio",
+   "America/Bahia",
+   "America/Sao_Paulo",
+   "America/Campo_Grande",
+   "America/Cuiaba",
+   "America/Santarem",
+   "America/Porto_Velho",
+   "America/Boa_Vista",
+   "America/Manaus",
+   "America/Eirunepe",
+   "America/Rio_Branco"
+  ]
+ },
+ {
+  "function": "timezone.by_country",
+  "args": [
+   " US "
+  ],
+  "want": [
+   "America/New_York",
+   "America/Detroit",
+   "America/Kentucky/Louisville",
+   "America/Kentucky/Monticello",
+   "America/Indiana/Indianapolis",
+   "America/Indiana/Vincennes",
+   "America/Indiana/Winamac",
+   "America/Indiana/Marengo",
+   "America/Indiana/Petersburg",
+   "America/Indiana/Vevay",
+   "America/Chicago",
+   "America/Indiana/Tell_City",
+   "America/Indiana/Knox",
+   "America/Menominee",
+   "America/North_Dakota/Center",
+   "America/North_Dakota/New_Salem",
+   "America/North_Dakota/Beulah",
+   "America/Denver",
+   "America/Boise",
+   "America/Phoenix",
+   "America/Los_Angeles",
+   "America/Anchorage",
+   "America/Juneau",
+   "America/Sitka",
+   "America/Metlakatla",
+   "America/Yakutat",
+   "America/Nome",
+   "America/Adak",
+   "Pacific/Honolulu"
+  ]
+ },
+ {
+  "function": "timezone.by_country",
+  "args": [
+   "CH"
+  ],
+  "want": [
+   "Europe/Zurich"
+  ]
+ },
+ {
+  "function": "timezone.by_country",
+  "args": [
+   "XK"
+  ],
+  "want": [
+   "Europe/Belgrade"
+  ]
+ },
+ {
+  "function": "timezone.by_country",
+  "args": [
+   "xk"
+  ],
+  "want": [
+   "Europe/Belgrade"
+  ]
+ },
+ {
+  "function": "timezone.by_country",
+  "args": [
+   "BV"
+  ],
+  "want": []
+ },
+ {
+  "function": "timezone.by_country",
+  "args": [
+   "HM"
+  ],
+  "want": []
+ },
+ {
+  "function": "timezone.by_country",
+  "args": [
+   "ZZ"
+  ],
+  "want": []
+ },
+ {
+  "function": "timezone.by_country",
+  "args": [
+   ""
+  ],
+  "want": []
+ },
+ {
+  "function": "timezone.by_country",
+  "args": [
+   "ß"
+  ],
+  "want": []
+ },
+ {
+  "function": "timezone.by_country",
+  "args": [
+   "ıN"
+  ],
+  "want": []
+ },
+ {
+  "function": "timezone.from_windows",
+  "args": [
+   "E. South America Standard Time"
+  ],
+  "want": "America/Sao_Paulo"
+ },
+ {
+  "function": "timezone.from_windows",
+  "args": [
+   " e. south america standard time "
+  ],
+  "want": "America/Sao_Paulo"
+ },
+ {
+  "function": "timezone.from_windows",
+  "args": [
+   "Eastern Standard Time"
+  ],
+  "want": "America/New_York"
+ },
+ {
+  "function": "timezone.from_windows",
+  "args": [
+   "Eastern Standard Time",
+   "CA"
+  ],
+  "want": "America/Toronto"
+ },
+ {
+  "function": "timezone.from_windows",
+  "args": [
+   "eastern standard time",
+   " ca "
+  ],
+  "want": "America/Toronto"
+ },
+ {
+  "function": "timezone.from_windows",
+  "args": [
+   "Eastern Standard Time",
+   "ZZ"
+  ],
+  "want": "America/New_York"
+ },
+ {
+  "function": "timezone.from_windows",
+  "args": [
+   "India Standard Time"
+  ],
+  "want": "Asia/Kolkata"
+ },
+ {
+  "function": "timezone.from_windows",
+  "args": [
+   "Central Europe Standard Time",
+   "CZ"
+  ],
+  "want": "Europe/Prague"
+ },
+ {
+  "function": "timezone.from_windows",
+  "args": [
+   "UTC"
+  ],
+  "want": "Etc/UTC"
+ },
+ {
+  "function": "timezone.from_windows",
+  "args": [
+   "utc",
+   "BR"
+  ],
+  "want": "Etc/UTC"
+ },
+ {
+  "function": "timezone.from_windows",
+  "args": [
+   "Not A Real Zone"
+  ],
+  "want": null
+ },
+ {
+  "function": "timezone.from_windows",
+  "args": [
+   ""
+  ],
+  "want": null
+ },
+ {
+  "function": "timezone.to_windows",
+  "args": [
+   "America/Sao_Paulo"
+  ],
+  "want": "E. South America Standard Time"
+ },
+ {
+  "function": "timezone.to_windows",
+  "args": [
+   "america/new_york"
+  ],
+  "want": "Eastern Standard Time"
+ },
+ {
+  "function": "timezone.to_windows",
+  "args": [
+   "Asia/Calcutta"
+  ],
+  "want": "India Standard Time"
+ },
+ {
+  "function": "timezone.to_windows",
+  "args": [
+   " Europe/Kiev "
+  ],
+  "want": "FLE Standard Time"
+ },
+ {
+  "function": "timezone.to_windows",
+  "args": [
+   "UTC"
+  ],
+  "want": "UTC"
+ },
+ {
+  "function": "timezone.to_windows",
+  "args": [
+   "Etc/UTC"
+  ],
+  "want": "UTC"
+ },
+ {
+  "function": "timezone.to_windows",
+  "args": [
+   " etc/utc "
+  ],
+  "want": "UTC"
+ },
+ {
+  "function": "timezone.to_windows",
+  "args": [
+   "Mars/Olympus_Mons"
+  ],
+  "want": null
+ },
+ {
+  "function": "timezone.to_windows",
+  "args": [
+   ""
+  ],
+  "want": null
+ },
+ {
+  "function": "timezone.nearest",
+  "args": [
+   -23.5505,
+   -46.6333
+  ],
+  "want": "America/Sao_Paulo"
+ },
+ {
+  "function": "timezone.nearest",
+  "args": [
+   35.6762,
+   139.6503
+  ],
+  "want": "Asia/Tokyo"
+ },
+ {
+  "function": "timezone.nearest",
+  "args": [
+   40.7128,
+   -74.006
+  ],
+  "want": "America/New_York"
+ },
+ {
+  "function": "timezone.nearest",
+  "args": [
+   51.5074,
+   -0.1278
+  ],
+  "want": "Europe/London"
+ },
+ {
+  "function": "timezone.nearest",
+  "args": [
+   0,
+   0
+  ],
+  "want": "Africa/Abidjan"
+ },
+ {
+  "function": "timezone.nearest",
+  "args": [
+   91,
+   0
+  ],
+  "want": null
+ },
+ {
+  "function": "timezone.nearest",
+  "args": [
+   -91,
+   0
+  ],
+  "want": null
+ },
+ {
+  "function": "timezone.nearest",
+  "args": [
+   0,
+   181
+  ],
+  "want": null
+ },
+ {
+  "function": "timezone.nearest",
+  "args": [
+   0,
+   -181
+  ],
+  "want": null
  }
 ]
