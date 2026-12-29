@@ -5,6 +5,13 @@ All notable changes to this crate are documented in this file. Versions follow
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-29
+
+### Added
+
+- The `search` module (`countries`, `currencies`, and `timezones`) for ranked, typo-tolerant multilingual lookup backed by static pre-folded `.rodata` tables with exact identifier, symbol, TLD, flag, and calling-code precedence.
+- Updated bundled data export to `v1.20261229.3`, including 136 ranked search conformance cases.
+
 ## [0.4.0] - 2026-12-29
 
 ### Added
