@@ -1,4 +1,4 @@
-use choros::{by_alpha2, subdivision};
+use choros::{country, subdivision};
 
 fn code(country: &str, name: &str) -> Option<&'static str> {
     subdivision::by_name(country, name).map(|s| s.code)
@@ -22,7 +22,11 @@ fn every_record_is_found() {
     assert!(all.is_sorted_by_key(|s| s.code));
     for record in all {
         assert_eq!(subdivision::by_code(record.code), Some(record));
-        assert!(by_alpha2(record.country).is_some(), "{}", record.code);
+        assert!(
+            country::by_alpha2(record.country).is_some(),
+            "{}",
+            record.code
+        );
         assert!(subdivision::by_country(record.country).contains(record));
         assert!(subdivision::by_name(record.country, record.name).is_some());
         if let Some(parent) = record.parent {
