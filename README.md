@@ -78,6 +78,11 @@ symbols, native country endonyms, and timezone exemplar cities across the bundle
 CLDR locales. Locale tags use BCP 47 fallback, including script and region parents;
 country names also expose CLDR short forms.
 
+The `search` module provides ranked, typo-tolerant lookup across countries,
+currencies, and IANA timezones (`countries`, `currencies`, and `timezones`),
+combining exact code, symbol, TLD, flag, and calling-code precedence with
+multilingual text matching across all bundled CLDR locales.
+
 ## Data generation
 
 The files in `data/` come from a [Choros](https://github.com/tabularium-orbis/choros)

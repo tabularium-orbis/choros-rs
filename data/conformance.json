@@ -28372,5 +28372,1448 @@
    "ZZ"
   ],
   "want": null
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   ""
+  ],
+  "want": []
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "  "
+  ],
+  "want": []
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "!?"
+  ],
+  "want": []
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "zzzzzzzzzz"
+  ],
+  "want": []
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "br"
+  ],
+  "want": [
+   "BR"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   " BR "
+  ],
+  "want": [
+   "BR"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "bRa"
+  ],
+  "want": [
+   "BR"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "076"
+  ],
+  "want": [
+   "BR"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   " 076 "
+  ],
+  "want": [
+   "BR"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "76"
+  ],
+  "want": []
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "KSA"
+  ],
+  "want": [
+   "SA"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "RSA"
+  ],
+  "want": [
+   "ZA"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "SUI"
+  ],
+  "want": [
+   "CH"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "KVX"
+  ],
+  "want": [
+   "XK"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "BRN"
+  ],
+  "want": [
+   "BN",
+   "BH"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "brn"
+  ],
+  "want": [
+   "BN",
+   "BH"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   ".uk"
+  ],
+  "want": [
+   "GB"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   ".BR"
+  ],
+  "want": [
+   "BR"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   ".brazil"
+  ],
+  "want": [
+   "BR"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "🇯🇵"
+  ],
+  "want": [
+   "JP"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   " 🇧🇷 "
+  ],
+  "want": [
+   "BR"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "🇽🇰"
+  ],
+  "want": [
+   "XK"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "🇿🇿"
+  ],
+  "want": []
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "🇯🇵🇧🇷"
+  ],
+  "want": []
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "+55"
+  ],
+  "want": [
+   "BR"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "+1"
+  ],
+  "want": [
+   "AG",
+   "AI",
+   "AS",
+   "BB",
+   "BM",
+   "BS",
+   "CA",
+   "DM",
+   "DO",
+   "GD",
+   "GU",
+   "JM",
+   "KN",
+   "KY",
+   "LC",
+   "MP",
+   "MS",
+   "PR",
+   "SX",
+   "TC",
+   "TT",
+   "US",
+   "VC",
+   "VG",
+   "VI"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "+44"
+  ],
+  "want": [
+   "GB",
+   "GG",
+   "IM",
+   "JE"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "+999"
+  ],
+  "want": []
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "+ 55"
+  ],
+  "want": []
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "ß"
+  ],
+  "want": []
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "ıN"
+  ],
+  "want": [
+   "GB",
+   "ID",
+   "IN",
+   "PG",
+   "WS",
+   "IO",
+   "TF"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "ſE"
+  ],
+  "want": []
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   " brasil "
+  ],
+  "want": [
+   "BR"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "Brazilian"
+  ],
+  "want": [
+   "BR"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "Czech Republic"
+  ],
+  "want": [
+   "CZ"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "Deutschland"
+  ],
+  "want": [
+   "DE"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "日本"
+  ],
+  "want": [
+   "JP"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "Ελλάδα"
+  ],
+  "want": [
+   "GR"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "Magyarország"
+  ],
+  "want": [
+   "HU"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "Ísland"
+  ],
+  "want": [
+   "IS",
+   "AX",
+   "BV",
+   "CC",
+   "CK",
+   "CX",
+   "FK",
+   "FO",
+   "GG",
+   "GS",
+   "HM",
+   "KY",
+   "MH",
+   "MP",
+   "NF",
+   "PN",
+   "SB",
+   "TC",
+   "UM",
+   "VG",
+   "VI",
+   "IE"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "Hrvatska"
+  ],
+  "want": [
+   "HR"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "Česko"
+  ],
+  "want": [
+   "CZ"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "Amerika Syarikat"
+  ],
+  "want": [
+   "US"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "சிங்கப்பூர்"
+  ],
+  "want": [
+   "SG"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "இந்தியா"
+  ],
+  "want": [
+   "IN"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "टोंगा"
+  ],
+  "want": [
+   "TO"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "टोगो"
+  ],
+  "want": [
+   "TG"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "مصر"
+  ],
+  "want": [
+   "EG"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "مِصْر"
+  ],
+  "want": [
+   "EG"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "ישראל"
+  ],
+  "want": [
+   "IL"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "יִשְׂרָאֵל"
+  ],
+  "want": [
+   "IL"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "São Tomé"
+  ],
+  "want": [
+   "ST"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "sao tome"
+  ],
+  "want": [
+   "ST"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "Côte d’Ivoire"
+  ],
+  "want": [
+   "CI"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "cote d ivoire"
+  ],
+  "want": [
+   "CI"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "Türkiye"
+  ],
+  "want": [
+   "TR"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "Turkiye"
+  ],
+  "want": [
+   "TR"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "Åland"
+  ],
+  "want": [
+   "AX",
+   "NZ"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "Việt Nam"
+  ],
+  "want": [
+   "VN"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "Congo (DRC)"
+  ],
+  "want": [
+   "CD"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "Congo (Republic)"
+  ],
+  "want": [
+   "CG"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "Macau"
+  ],
+  "want": [
+   "MO"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "guinea"
+  ],
+  "want": [
+   "GN",
+   "GQ",
+   "GW",
+   "PG"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "GUINEA"
+  ],
+  "want": [
+   "GN",
+   "GQ",
+   "GW",
+   "PG"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "united"
+  ],
+  "want": [
+   "AE",
+   "GB",
+   "MX",
+   "TZ",
+   "UM",
+   "US",
+   "VI"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "island"
+  ],
+  "want": [
+   "IS",
+   "AX",
+   "BV",
+   "CC",
+   "CK",
+   "CX",
+   "FK",
+   "FO",
+   "GG",
+   "GS",
+   "HM",
+   "KY",
+   "MH",
+   "MP",
+   "NF",
+   "PN",
+   "SB",
+   "TC",
+   "UM",
+   "VG",
+   "VI",
+   "IE"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "stan"
+  ],
+  "want": [
+   "US",
+   "UM",
+   "VI",
+   "AF",
+   "AM",
+   "BG",
+   "GE",
+   "GR",
+   "HR",
+   "HU",
+   "IN",
+   "KG",
+   "KZ",
+   "MN",
+   "PK",
+   "RS",
+   "SA",
+   "SH",
+   "TJ",
+   "TM",
+   "UZ"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "a"
+  ],
+  "want": [
+   "AD",
+   "AF",
+   "AG",
+   "AI",
+   "AL",
+   "AM",
+   "AO",
+   "AQ",
+   "AR",
+   "AS",
+   "AT",
+   "AU",
+   "AW",
+   "AX",
+   "AZ",
+   "DE",
+   "DZ",
+   "EG",
+   "ET",
+   "GQ",
+   "IN",
+   "NZ",
+   "SA",
+   "UM",
+   "US",
+   "VI",
+   "ZA"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "el"
+  ],
+  "want": [
+   "CI",
+   "SV",
+   "SH",
+   "UM"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "raz"
+  ],
+  "want": [
+   "BR",
+   "CG",
+   "CW"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "brz"
+  ],
+  "want": [
+   "CI"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "Brazli"
+  ],
+  "want": [
+   "BR"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "Brazl"
+  ],
+  "want": [
+   "BR"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "Brrazil"
+  ],
+  "want": [
+   "BR"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "Brazyl"
+  ],
+  "want": [
+   "BR"
+  ]
+ },
+ {
+  "function": "search.countries",
+  "args": [
+   "टोंग"
+  ],
+  "want": [
+   "TO"
+  ]
+ },
+ {
+  "function": "search.currencies",
+  "args": [
+   ""
+  ],
+  "want": []
+ },
+ {
+  "function": "search.currencies",
+  "args": [
+   "  "
+  ],
+  "want": []
+ },
+ {
+  "function": "search.currencies",
+  "args": [
+   "!?"
+  ],
+  "want": []
+ },
+ {
+  "function": "search.currencies",
+  "args": [
+   "zzzzzzzzzz"
+  ],
+  "want": []
+ },
+ {
+  "function": "search.currencies",
+  "args": [
+   "brl"
+  ],
+  "want": [
+   "BRL"
+  ]
+ },
+ {
+  "function": "search.currencies",
+  "args": [
+   " BRL "
+  ],
+  "want": [
+   "BRL"
+  ]
+ },
+ {
+  "function": "search.currencies",
+  "args": [
+   "986"
+  ],
+  "want": [
+   "BRL"
+  ]
+ },
+ {
+  "function": "search.currencies",
+  "args": [
+   "008"
+  ],
+  "want": [
+   "ALL"
+  ]
+ },
+ {
+  "function": "search.currencies",
+  "args": [
+   "8"
+  ],
+  "want": []
+ },
+ {
+  "function": "search.currencies",
+  "args": [
+   "ß"
+  ],
+  "want": []
+ },
+ {
+  "function": "search.currencies",
+  "args": [
+   "ıNR"
+  ],
+  "want": []
+ },
+ {
+  "function": "search.currencies",
+  "args": [
+   "R$"
+  ],
+  "want": [
+   "BRL"
+  ]
+ },
+ {
+  "function": "search.currencies",
+  "args": [
+   "r$"
+  ],
+  "want": [
+   "BRL"
+  ]
+ },
+ {
+  "function": "search.currencies",
+  "args": [
+   "US$"
+  ],
+  "want": [
+   "USD"
+  ]
+ },
+ {
+  "function": "search.currencies",
+  "args": [
+   "us$"
+  ],
+  "want": [
+   "USD"
+  ]
+ },
+ {
+  "function": "search.currencies",
+  "args": [
+   "$"
+  ],
+  "want": [
+   "USD",
+   "ARS",
+   "BBD",
+   "BMD",
+   "BND",
+   "BSD",
+   "CLP",
+   "COP",
+   "CVE",
+   "FJD",
+   "GYD",
+   "KYD",
+   "LRD",
+   "NAD",
+   "SBD",
+   "SRD",
+   "TWD",
+   "SVC"
+  ]
+ },
+ {
+  "function": "search.currencies",
+  "args": [
+   "£"
+  ],
+  "want": [
+   "GBP",
+   "EGP",
+   "FKP",
+   "GIP",
+   "LBP",
+   "SDG",
+   "SHP",
+   "SSP",
+   "SYP"
+  ]
+ },
+ {
+  "function": "search.currencies",
+  "args": [
+   "€"
+  ],
+  "want": [
+   "EUR"
+  ]
+ },
+ {
+  "function": "search.currencies",
+  "args": [
+   "¥"
+  ],
+  "want": [
+   "CNY",
+   "JPY"
+  ]
+ },
+ {
+  "function": "search.currencies",
+  "args": [
+   "kr"
+  ],
+  "want": [
+   "DKK",
+   "NOK",
+   "ISK",
+   "SEK"
+  ]
+ },
+ {
+  "function": "search.currencies",
+  "args": [
+   "KR"
+  ],
+  "want": [
+   "DKK",
+   "NOK",
+   "ISK",
+   "SEK"
+  ]
+ },
+ {
+  "function": "search.currencies",
+  "args": [
+   "Real brasileiro"
+  ],
+  "want": [
+   "BRL"
+  ]
+ },
+ {
+  "function": "search.currencies",
+  "args": [
+   "dolar americano"
+  ],
+  "want": [
+   "USD"
+  ]
+ },
+ {
+  "function": "search.currencies",
+  "args": [
+   "libra esterlina"
+  ],
+  "want": [
+   "GBP"
+  ]
+ },
+ {
+  "function": "search.currencies",
+  "args": [
+   "Bolivar Soberano"
+  ],
+  "want": [
+   "VES",
+   "VED"
+  ]
+ },
+ {
+  "function": "search.currencies",
+  "args": [
+   "Bolívar Soberano"
+  ],
+  "want": [
+   "VES",
+   "VED"
+  ]
+ },
+ {
+  "function": "search.currencies",
+  "args": [
+   "சிங்கப்பூர் டாலர்"
+  ],
+  "want": [
+   "SGD"
+  ]
+ },
+ {
+  "function": "search.currencies",
+  "args": [
+   "日本円"
+  ],
+  "want": [
+   "JPY"
+  ]
+ },
+ {
+  "function": "search.currencies",
+  "args": [
+   "dollar"
+  ],
+  "want": [
+   "AUD",
+   "BBD",
+   "BMD",
+   "BND",
+   "BSD",
+   "BZD",
+   "CAD",
+   "FJD",
+   "GYD",
+   "HKD",
+   "JMD",
+   "KYD",
+   "LRD",
+   "NAD",
+   "NZD",
+   "SBD",
+   "SGD",
+   "SRD",
+   "TTD",
+   "USD",
+   "XCD",
+   "USN",
+   "TWD"
+  ]
+ },
+ {
+  "function": "search.currencies",
+  "args": [
+   "peso"
+  ],
+  "want": [
+   "ARS",
+   "CLP",
+   "COP",
+   "CUP",
+   "DOP",
+   "MXN",
+   "PHP",
+   "UYU",
+   "UYI"
+  ]
+ },
+ {
+  "function": "search.currencies",
+  "args": [
+   "franc"
+  ],
+  "want": [
+   "BIF",
+   "CDF",
+   "CHF",
+   "DJF",
+   "GNF",
+   "KMF",
+   "RWF",
+   "XAF",
+   "XOF",
+   "XPF",
+   "CHW"
+  ]
+ },
+ {
+  "function": "search.currencies",
+  "args": [
+   "dol"
+  ],
+  "want": [
+   "AUD",
+   "BBD",
+   "BMD",
+   "BND",
+   "BSD",
+   "BZD",
+   "CAD",
+   "FJD",
+   "GYD",
+   "HKD",
+   "JMD",
+   "KYD",
+   "LRD",
+   "NAD",
+   "NZD",
+   "SBD",
+   "SGD",
+   "SRD",
+   "TTD",
+   "TWD",
+   "USD",
+   "XCD",
+   "USN",
+   "BOV"
+  ]
+ },
+ {
+  "function": "search.currencies",
+  "args": [
+   "euor"
+  ],
+  "want": [
+   "EUR"
+  ]
+ },
+ {
+  "function": "search.timezones",
+  "args": [
+   ""
+  ],
+  "want": []
+ },
+ {
+  "function": "search.timezones",
+  "args": [
+   "  "
+  ],
+  "want": []
+ },
+ {
+  "function": "search.timezones",
+  "args": [
+   "!?"
+  ],
+  "want": []
+ },
+ {
+  "function": "search.timezones",
+  "args": [
+   "zzzzzzzzzz"
+  ],
+  "want": []
+ },
+ {
+  "function": "search.timezones",
+  "args": [
+   "America/Sao_Paulo"
+  ],
+  "want": [
+   "America/Sao_Paulo"
+  ]
+ },
+ {
+  "function": "search.timezones",
+  "args": [
+   "america/sao_paulo"
+  ],
+  "want": [
+   "America/Sao_Paulo"
+  ]
+ },
+ {
+  "function": "search.timezones",
+  "args": [
+   "Asia/Calcutta"
+  ],
+  "want": [
+   "Asia/Kolkata"
+  ]
+ },
+ {
+  "function": "search.timezones",
+  "args": [
+   "us/eastern"
+  ],
+  "want": [
+   "America/New_York"
+  ]
+ },
+ {
+  "function": "search.timezones",
+  "args": [
+   "Europe/Kiev"
+  ],
+  "want": [
+   "Europe/Kyiv"
+  ]
+ },
+ {
+  "function": "search.timezones",
+  "args": [
+   "UTC"
+  ],
+  "want": [
+   "America/Puerto_Rico",
+   "Europe/Brussels"
+  ]
+ },
+ {
+  "function": "search.timezones",
+  "args": [
+   "Etc/UTC"
+  ],
+  "want": []
+ },
+ {
+  "function": "search.timezones",
+  "args": [
+   "São Paulo"
+  ],
+  "want": [
+   "America/Sao_Paulo"
+  ]
+ },
+ {
+  "function": "search.timezones",
+  "args": [
+   "sao paulo"
+  ],
+  "want": [
+   "America/Sao_Paulo"
+  ]
+ },
+ {
+  "function": "search.timezones",
+  "args": [
+   "calcutta"
+  ],
+  "want": [
+   "Asia/Kolkata"
+  ]
+ },
+ {
+  "function": "search.timezones",
+  "args": [
+   "kiev"
+  ],
+  "want": [
+   "Europe/Kyiv"
+  ]
+ },
+ {
+  "function": "search.timezones",
+  "args": [
+   "new york"
+  ],
+  "want": [
+   "America/New_York"
+  ]
+ },
+ {
+  "function": "search.timezones",
+  "args": [
+   "Nova York"
+  ],
+  "want": [
+   "America/New_York"
+  ]
+ },
+ {
+  "function": "search.timezones",
+  "args": [
+   "サンパウロ"
+  ],
+  "want": [
+   "America/Sao_Paulo"
+  ]
+ },
+ {
+  "function": "search.timezones",
+  "args": [
+   "ニューヨーク"
+  ],
+  "want": [
+   "America/New_York"
+  ]
+ },
+ {
+  "function": "search.timezones",
+  "args": [
+   "indiana knox"
+  ],
+  "want": [
+   "America/Indiana/Knox"
+  ]
+ },
+ {
+  "function": "search.timezones",
+  "args": [
+   "lord howe"
+  ],
+  "want": [
+   "Australia/Lord_Howe"
+  ]
+ },
+ {
+  "function": "search.timezones",
+  "args": [
+   "tokoy"
+  ],
+  "want": [
+   "Asia/Tokyo"
+  ]
+ },
+ {
+  "function": "search.timezones",
+  "args": [
+   "日本"
+  ],
+  "want": [
+   "Asia/Tokyo"
+  ]
+ },
+ {
+  "function": "search.timezones",
+  "args": [
+   "Brasil"
+  ],
+  "want": [
+   "America/Araguaina",
+   "America/Bahia",
+   "America/Belem",
+   "America/Boa_Vista",
+   "America/Campo_Grande",
+   "America/Cuiaba",
+   "America/Eirunepe",
+   "America/Fortaleza",
+   "America/Maceio",
+   "America/Manaus",
+   "America/Noronha",
+   "America/Porto_Velho",
+   "America/Recife",
+   "America/Rio_Branco",
+   "America/Santarem",
+   "America/Sao_Paulo"
+  ]
+ },
+ {
+  "function": "search.timezones",
+  "args": [
+   "Singapore"
+  ],
+  "want": [
+   "Asia/Singapore"
+  ]
+ },
+ {
+  "function": "search.timezones",
+  "args": [
+   "சிங்கப்பூர்"
+  ],
+  "want": [
+   "Asia/Singapore"
+  ]
+ },
+ {
+  "function": "search.timezones",
+  "args": [
+   "Argentina"
+  ],
+  "want": [
+   "America/Argentina/Buenos_Aires",
+   "America/Argentina/Catamarca",
+   "America/Argentina/Cordoba",
+   "America/Argentina/Jujuy",
+   "America/Argentina/La_Rioja",
+   "America/Argentina/Mendoza",
+   "America/Argentina/Rio_Gallegos",
+   "America/Argentina/Salta",
+   "America/Argentina/San_Juan",
+   "America/Argentina/San_Luis",
+   "America/Argentina/Tucuman",
+   "America/Argentina/Ushuaia"
+  ]
  }
 ]
