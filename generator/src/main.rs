@@ -27,6 +27,7 @@ const GEO_OUTPUT: &str = "src/generated_geo.rs";
 const HISTORIC_OUTPUT: &str = "src/generated_historic.rs";
 const PREFERENCES_OUTPUT: &str = "src/generated_preferences.rs";
 const TRAVEL_OUTPUT: &str = "src/generated_travel.rs";
+const PHONE_OUTPUT: &str = "src/generated_phone.rs";
 const NAMES_OUTPUT: &str = "src/generated_names.rs";
 const SEARCH_OUTPUT: &str = "src/generated_search.rs";
 
@@ -67,6 +68,7 @@ fn run() -> Result<()> {
         (HISTORIC_OUTPUT, generate_historic(&export)?),
         (PREFERENCES_OUTPUT, generate_preferences(&export)?),
         (TRAVEL_OUTPUT, generate_travel(&export)?),
+        (PHONE_OUTPUT, generate_phone(&export)?),
         (NAMES_OUTPUT, generate_names(&export.names)?),
         (SEARCH_OUTPUT, generate_search(&export)?),
     ];
@@ -102,6 +104,7 @@ struct Export {
     historic: Vec<Value>,
     preferences: Vec<Value>,
     travel: Value,
+    phone: Vec<Value>,
     names: Value,
 }
 
@@ -128,6 +131,7 @@ impl Export {
             historic: records(&dir, &manifest, "historic.json")?,
             preferences: records(&dir, &manifest, "preferences.json")?,
             travel: json_file(&dir, &manifest, "travel.json")?,
+            phone: records(&dir, &manifest, "phone.json")?,
             names: json_file(&dir, &manifest, "names.json")?,
         })
     }
@@ -1947,6 +1951,292 @@ fn generate_travel(export: &Export) -> Result<String> {
     Ok(out)
 }
 
+fn validate_phone_pattern(pattern: &str, allow_captures: bool, allow_dollar: bool) -> Result<()> {
+    let bytes = pattern.as_bytes();
+    let mut i = 0usize;
+    let mut depth = 0usize;
+    let mut captures = 0usize;
+    while i < bytes.len() {
+        match bytes[i] {
+            b'0'..=b'9' | b'|' | b'?' => i += 1,
+            b'$' if allow_dollar => i += 1,
+            b'\\' => {
+                if i + 1 >= bytes.len() || bytes[i + 1] != b'd' {
+                    return Err(format!("unsupported escape in phone pattern {pattern:?}").into());
+                }
+                i += 2;
+            }
+            b'(' => {
+                if i + 2 < bytes.len() && bytes[i + 1] == b'?' && bytes[i + 2] == b':' {
+                    depth += 1;
+                    i += 3;
+                } else if allow_captures {
+                    captures += 1;
+                    if captures > 9 {
+                        return Err(
+                            format!("too many captures in phone pattern {pattern:?}").into()
+                        );
+                    }
+                    depth += 1;
+                    i += 1;
+                } else {
+                    return Err(
+                        format!("unexpected capture group in phone pattern {pattern:?}").into(),
+                    );
+                }
+            }
+            b')' => {
+                if depth == 0 {
+                    return Err(format!("unbalanced ')' in phone pattern {pattern:?}").into());
+                }
+                depth -= 1;
+                i += 1;
+            }
+            b'[' => {
+                i += 1;
+                let start = i;
+                while i < bytes.len() && bytes[i] != b']' {
+                    if !bytes[i].is_ascii_digit() && bytes[i] != b'-' {
+                        return Err(
+                            format!("unsupported char class in phone pattern {pattern:?}").into(),
+                        );
+                    }
+                    i += 1;
+                }
+                if i >= bytes.len() || i == start {
+                    return Err(
+                        format!("unterminated char class in phone pattern {pattern:?}").into(),
+                    );
+                }
+                i += 1;
+            }
+            b'{' => {
+                i += 1;
+                let start = i;
+                while i < bytes.len() && bytes[i].is_ascii_digit() {
+                    i += 1;
+                }
+                if i == start {
+                    return Err(format!("bad quantifier in phone pattern {pattern:?}").into());
+                }
+                if i < bytes.len() && bytes[i] == b',' {
+                    i += 1;
+                    let mstart = i;
+                    while i < bytes.len() && bytes[i].is_ascii_digit() {
+                        i += 1;
+                    }
+                    if i == mstart {
+                        return Err(
+                            format!("unbounded quantifier in phone pattern {pattern:?}").into()
+                        );
+                    }
+                }
+                if i >= bytes.len() || bytes[i] != b'}' {
+                    return Err(
+                        format!("unterminated quantifier in phone pattern {pattern:?}").into(),
+                    );
+                }
+                i += 1;
+            }
+            _ => return Err(format!("unsupported syntax in phone pattern {pattern:?}").into()),
+        }
+    }
+    if depth != 0 {
+        return Err(format!("unbalanced '(' in phone pattern {pattern:?}").into());
+    }
+    Ok(())
+}
+
+fn generate_phone(export: &Export) -> Result<String> {
+    let mut out = String::new();
+    writeln!(out, "// @generated by choros-gen; do not edit.")?;
+    writeln!(
+        out,
+        "// Source data: Choros data export {}.",
+        export.data_version
+    )?;
+    writeln!(out, "// License: Apache-2.0.\n")?;
+    writeln!(
+        out,
+        "use crate::phone::{{FormatRule, Metadata, NationalPrefixRule, TypePatterns}};\n"
+    )?;
+
+    let mut by_cc_main: BTreeMap<String, Vec<usize>> = BTreeMap::new();
+    let mut by_cc_other: BTreeMap<String, Vec<usize>> = BTreeMap::new();
+    let mut np_rules: Vec<String> = Vec::with_capacity(export.phone.len());
+    let mut specific_rows: Vec<String> = Vec::with_capacity(export.phone.len());
+    let mut type_rows: Vec<String> = Vec::with_capacity(export.phone.len());
+    let mut format_rows: Vec<String> = Vec::with_capacity(export.phone.len());
+
+    out.push_str("pub(crate) static PHONE: &[Metadata] = &[\n");
+    for (idx, record) in export.phone.iter().enumerate() {
+        let country = required(record, "country")?;
+        let cc = required(record, "calling_code")?;
+        let main_country = record
+            .get("main_country")
+            .and_then(Value::as_bool)
+            .unwrap_or(false);
+        if main_country {
+            by_cc_main.entry(cc.to_owned()).or_default().push(idx);
+        } else {
+            by_cc_other.entry(cc.to_owned()).or_default().push(idx);
+        }
+        let opt_str = |key: &str| -> Result<String> {
+            Ok(match optional(record, key)? {
+                Some(s) if !s.is_empty() => format!("Some({})", literal(s)),
+                _ => "None".to_owned(),
+            })
+        };
+        let idd = opt_str("international_prefix")?;
+        let np = opt_str("national_prefix")?;
+        let ld_raw = optional(record, "leading_digits")?.unwrap_or("");
+        if !ld_raw.is_empty() {
+            validate_phone_pattern(ld_raw, false, false)?;
+        }
+        let ld = if ld_raw.is_empty() {
+            "None".to_owned()
+        } else {
+            format!("Some({})", literal(ld_raw))
+        };
+        let nat_pat = optional(record, "national_pattern")?.unwrap_or("");
+        if !nat_pat.is_empty() {
+            validate_phone_pattern(nat_pat, false, false)?;
+        }
+        let mut lengths = Vec::new();
+        if let Some(arr) = record.get("national_lengths").and_then(Value::as_array) {
+            for item in arr {
+                let v = item
+                    .as_u64()
+                    .ok_or_else(|| format!("phone.json: bad length in {country}"))?;
+                lengths.push(v.to_string());
+            }
+        }
+        let example = opt_str("example_number")?;
+        writeln!(
+            out,
+            "    Metadata {{ country: {}, calling_code: {}, main_country: {main_country}, international_prefix: {idd}, national_prefix: {np}, leading_digits: {ld}, national_pattern: {}, national_lengths: &[{}], example_number: {example} }},",
+            literal(country),
+            literal(cc),
+            literal(nat_pat),
+            lengths.join(", "),
+        )?;
+
+        if let Some(rule) = record
+            .get("national_prefix_rule")
+            .and_then(Value::as_object)
+        {
+            let pat = rule
+                .get("pattern")
+                .and_then(Value::as_str)
+                .ok_or_else(|| format!("phone.json: bad national_prefix_rule in {country}"))?;
+            let transform = rule.get("transform").and_then(Value::as_str).unwrap_or("");
+            validate_phone_pattern(pat, true, true)?;
+            np_rules.push(format!(
+                "Some(NationalPrefixRule {{ pattern: {}, transform: {} }})",
+                literal(pat),
+                literal(transform)
+            ));
+        } else {
+            np_rules.push("None".to_owned());
+        }
+
+        let spec = optional(record, "specific_pattern")?.unwrap_or("");
+        if !spec.is_empty() {
+            validate_phone_pattern(spec, false, false)?;
+        }
+        specific_rows.push(literal(spec));
+
+        if let Some(tp) = record.get("types").and_then(Value::as_object) {
+            let get_tp = |k: &str| -> Result<&str> {
+                let s = tp.get(k).and_then(Value::as_str).unwrap_or("");
+                if !s.is_empty() {
+                    validate_phone_pattern(s, false, false)?;
+                }
+                Ok(s)
+            };
+            type_rows.push(format!(
+                "Some(TypePatterns {{ fixed_line: {}, mobile: {}, toll_free: {}, premium_rate: {}, shared_cost: {}, voip: {}, personal_number: {}, pager: {}, uan: {}, voicemail: {} }})",
+                literal(get_tp("fixed_line")?),
+                literal(get_tp("mobile")?),
+                literal(get_tp("toll_free")?),
+                literal(get_tp("premium_rate")?),
+                literal(get_tp("shared_cost")?),
+                literal(get_tp("voip")?),
+                literal(get_tp("personal_number")?),
+                literal(get_tp("pager")?),
+                literal(get_tp("uan")?),
+                literal(get_tp("voicemail")?),
+            ));
+        } else {
+            type_rows.push("None".to_owned());
+        }
+
+        let mut fmt_items = Vec::new();
+        if let Some(arr) = record.get("formats").and_then(Value::as_array) {
+            for f in arr {
+                let pat = required(f, "pattern")?;
+                let fmt = optional(f, "format")?.unwrap_or("");
+                let intl = optional(f, "intl_format")?.unwrap_or("");
+                let ld = optional(f, "leading_digits")?.unwrap_or("");
+                let np_rule = optional(f, "np_rule")?.unwrap_or("");
+                validate_phone_pattern(pat, true, false)?;
+                if !ld.is_empty() {
+                    validate_phone_pattern(ld, false, false)?;
+                }
+                fmt_items.push(format!(
+                    "FormatRule {{ pattern: {}, format: {}, intl_format: {}, leading_digits: {}, np_rule: {} }}",
+                    literal(pat),
+                    literal(fmt),
+                    literal(intl),
+                    literal(ld),
+                    literal(np_rule),
+                ));
+            }
+        }
+        format_rows.push(format!("&[{}]", fmt_items.join(", ")));
+    }
+    out.push_str("];\n\n");
+
+    let mut by_cc: BTreeMap<String, Vec<usize>> = BTreeMap::new();
+    for (cc, list) in by_cc_main {
+        by_cc.entry(cc).or_default().extend(list);
+    }
+    for (cc, list) in by_cc_other {
+        by_cc.entry(cc).or_default().extend(list);
+    }
+    out.push_str("pub(crate) static BY_CALLING_CODE: &[(&str, &[usize])] = &[\n");
+    for (cc, list) in &by_cc {
+        let items: Vec<String> = list.iter().map(|i| i.to_string()).collect();
+        writeln!(out, "    ({}, &[{}]),", literal(cc), items.join(", "))?;
+    }
+    out.push_str("];\n\n");
+
+    out.push_str("pub(crate) static NATIONAL_PREFIX_RULES: &[Option<NationalPrefixRule>] = &[\n");
+    for row in &np_rules {
+        writeln!(out, "    {row},")?;
+    }
+    out.push_str("];\n\n");
+
+    out.push_str("pub(crate) static SPECIFIC_PATTERNS: &[&str] = &[\n");
+    for row in &specific_rows {
+        writeln!(out, "    {row},")?;
+    }
+    out.push_str("];\n\n");
+
+    out.push_str("pub(crate) static TYPE_PATTERNS: &[Option<TypePatterns>] = &[\n");
+    for row in &type_rows {
+        writeln!(out, "    {row},")?;
+    }
+    out.push_str("];\n\n");
+
+    out.push_str("pub(crate) static FORMATS: &[&[FormatRule]] = &[\n");
+    for row in &format_rows {
+        writeln!(out, "    {row},")?;
+    }
+    out.push_str("];\n");
+    Ok(out)
+}
+
 /// Renders an array of strings. A missing field is an empty array.
 fn list(record: &Value, name: &str) -> Result<String> {
     let items = match record.get(name) {
@@ -2026,6 +2316,7 @@ mod tests {
             historic: vec![],
             preferences: vec![],
             travel: json!({"countries": [], "plugs": [], "sockets": []}),
+            phone: vec![],
             names: json!({"locales": [], "countries": [], "regions": [], "groups": [], "currencies": [], "symbols": [], "languages": [], "scripts": [], "timezone_cities": [], "aliases": [], "parents": [], "native_countries": [], "native_languages": []}),
         }
     }
