@@ -1,0 +1,365 @@
+[
+ {
+  "code": "AIDJ",
+  "alpha2": "AI",
+  "alpha3": "AFI",
+  "numeric": "262",
+  "name": "French Afars and Issas",
+  "withdrawn": "1977",
+  "successors": [
+   "DJ"
+  ]
+ },
+ {
+  "code": "ANHH",
+  "alpha2": "AN",
+  "alpha3": "ANT",
+  "numeric": "530",
+  "name": "Netherlands Antilles",
+  "withdrawn": "2010-12-15",
+  "successors": [
+   "CW",
+   "SX",
+   "BQ"
+  ]
+ },
+ {
+  "code": "BQAQ",
+  "alpha2": "BQ",
+  "alpha3": "ATB",
+  "name": "British Antarctic Territory",
+  "withdrawn": "1979",
+  "successors": [
+   "AQ"
+  ]
+ },
+ {
+  "code": "BUMM",
+  "alpha2": "BU",
+  "alpha3": "BUR",
+  "numeric": "104",
+  "name": "Burma, Socialist Republic of the Union of",
+  "withdrawn": "1989-12-05",
+  "successors": [
+   "MM"
+  ]
+ },
+ {
+  "code": "BYAA",
+  "alpha2": "BY",
+  "alpha3": "BYS",
+  "numeric": "112",
+  "name": "Byelorussian SSR Soviet Socialist Republic",
+  "withdrawn": "1992-06-15",
+  "successors": [
+   "BY"
+  ]
+ },
+ {
+  "code": "CSHH",
+  "alpha2": "CS",
+  "alpha3": "CSK",
+  "numeric": "200",
+  "name": "Czechoslovakia, Czechoslovak Socialist Republic",
+  "withdrawn": "1993-06-15",
+  "successors": [
+   "CZ",
+   "SK"
+  ]
+ },
+ {
+  "code": "CSXX",
+  "alpha2": "CS",
+  "alpha3": "SCG",
+  "numeric": "891",
+  "name": "Serbia and Montenegro",
+  "withdrawn": "2006-09-26",
+  "successors": [
+   "RS",
+   "ME"
+  ]
+ },
+ {
+  "code": "CTKI",
+  "alpha2": "CT",
+  "alpha3": "CTE",
+  "numeric": "128",
+  "name": "Canton and Enderbury Islands",
+  "withdrawn": "1984",
+  "successors": [
+   "KI"
+  ]
+ },
+ {
+  "code": "DDDE",
+  "alpha2": "DD",
+  "alpha3": "DDR",
+  "numeric": "278",
+  "name": "German Democratic Republic",
+  "withdrawn": "1990-10-30",
+  "successors": [
+   "DE"
+  ]
+ },
+ {
+  "code": "DYBJ",
+  "alpha2": "DY",
+  "alpha3": "DHY",
+  "numeric": "204",
+  "name": "Dahomey",
+  "withdrawn": "1977",
+  "successors": [
+   "BJ"
+  ]
+ },
+ {
+  "code": "FQHH",
+  "alpha2": "FQ",
+  "alpha3": "ATF",
+  "name": "French Southern and Antarctic Territories",
+  "withdrawn": "1979",
+  "successors": [
+   "TF"
+  ]
+ },
+ {
+  "code": "FXFR",
+  "alpha2": "FX",
+  "alpha3": "FXX",
+  "numeric": "249",
+  "name": "France, Metropolitan",
+  "withdrawn": "1997-07-14",
+  "successors": [
+   "FR"
+  ]
+ },
+ {
+  "code": "GEHH",
+  "alpha2": "GE",
+  "alpha3": "GEL",
+  "numeric": "296",
+  "name": "Gilbert and Ellice Islands",
+  "withdrawn": "1979",
+  "successors": [
+   "KI",
+   "TV"
+  ]
+ },
+ {
+  "code": "HVBF",
+  "alpha2": "HV",
+  "alpha3": "HVO",
+  "numeric": "854",
+  "name": "Upper Volta, Republic of",
+  "withdrawn": "1984",
+  "successors": [
+   "BF"
+  ]
+ },
+ {
+  "code": "JTUM",
+  "alpha2": "JT",
+  "alpha3": "JTN",
+  "numeric": "396",
+  "name": "Johnston Island",
+  "withdrawn": "1986",
+  "successors": [
+   "UM"
+  ]
+ },
+ {
+  "code": "MIUM",
+  "alpha2": "MI",
+  "alpha3": "MID",
+  "numeric": "488",
+  "name": "Midway Islands",
+  "withdrawn": "1986",
+  "successors": [
+   "UM"
+  ]
+ },
+ {
+  "code": "NHVU",
+  "alpha2": "NH",
+  "alpha3": "NHB",
+  "numeric": "548",
+  "name": "New Hebrides",
+  "withdrawn": "1980",
+  "successors": [
+   "VU"
+  ]
+ },
+ {
+  "code": "NQAQ",
+  "alpha2": "NQ",
+  "alpha3": "ATN",
+  "numeric": "216",
+  "name": "Dronning Maud Land",
+  "withdrawn": "1983",
+  "successors": [
+   "AQ"
+  ]
+ },
+ {
+  "code": "NTHH",
+  "alpha2": "NT",
+  "alpha3": "NTZ",
+  "numeric": "536",
+  "name": "Neutral Zone",
+  "withdrawn": "1993-07-12",
+  "successors": [
+   "SA",
+   "IQ"
+  ]
+ },
+ {
+  "code": "PCHH",
+  "alpha2": "PC",
+  "alpha3": "PCI",
+  "numeric": "582",
+  "name": "Pacific Islands (trust territory)",
+  "withdrawn": "1986",
+  "successors": [
+   "FM",
+   "MH",
+   "PW"
+  ]
+ },
+ {
+  "code": "PUUM",
+  "alpha2": "PU",
+  "alpha3": "PUS",
+  "numeric": "849",
+  "name": "US Miscellaneous Pacific Islands",
+  "withdrawn": "1986",
+  "successors": [
+   "UM"
+  ]
+ },
+ {
+  "code": "PZPA",
+  "alpha2": "PZ",
+  "alpha3": "PCZ",
+  "name": "Panama Canal Zone",
+  "withdrawn": "1980",
+  "successors": [
+   "PA"
+  ]
+ },
+ {
+  "code": "RHZW",
+  "alpha2": "RH",
+  "alpha3": "RHO",
+  "numeric": "716",
+  "name": "Southern Rhodesia",
+  "withdrawn": "1980",
+  "successors": [
+   "ZW"
+  ]
+ },
+ {
+  "code": "SKIN",
+  "alpha2": "SK",
+  "alpha3": "SKM",
+  "name": "Sikkim",
+  "withdrawn": "1975",
+  "successors": [
+   "IN"
+  ]
+ },
+ {
+  "code": "SUHH",
+  "alpha2": "SU",
+  "alpha3": "SUN",
+  "numeric": "810",
+  "name": "USSR, Union of Soviet Socialist Republics",
+  "withdrawn": "1992-08-30",
+  "successors": [
+   "RU",
+   "UA",
+   "BY",
+   "KZ",
+   "UZ",
+   "TM",
+   "KG",
+   "TJ",
+   "AZ",
+   "AM",
+   "GE",
+   "MD",
+   "EE",
+   "LV",
+   "LT"
+  ]
+ },
+ {
+  "code": "TPTL",
+  "alpha2": "TP",
+  "alpha3": "TMP",
+  "numeric": "626",
+  "name": "East Timor",
+  "withdrawn": "2002-05-20",
+  "successors": [
+   "TL"
+  ]
+ },
+ {
+  "code": "VDVN",
+  "alpha2": "VD",
+  "alpha3": "VDR",
+  "name": "Viet-Nam, Democratic Republic of",
+  "withdrawn": "1977",
+  "successors": [
+   "VN"
+  ]
+ },
+ {
+  "code": "WKUM",
+  "alpha2": "WK",
+  "alpha3": "WAK",
+  "numeric": "872",
+  "name": "Wake Island",
+  "withdrawn": "1986",
+  "successors": [
+   "UM"
+  ]
+ },
+ {
+  "code": "YDYE",
+  "alpha2": "YD",
+  "alpha3": "YMD",
+  "numeric": "720",
+  "name": "Yemen, Democratic, People's Democratic Republic of",
+  "withdrawn": "1990-08-14",
+  "successors": [
+   "YE"
+  ]
+ },
+ {
+  "code": "YUCS",
+  "alpha2": "YU",
+  "alpha3": "YUG",
+  "numeric": "891",
+  "name": "Yugoslavia, (Socialist) Federal Republic of",
+  "withdrawn": "2003-07-23",
+  "successors": [
+   "RS",
+   "HR",
+   "SI",
+   "BA",
+   "MK",
+   "ME"
+  ]
+ },
+ {
+  "code": "ZRCD",
+  "alpha2": "ZR",
+  "alpha3": "ZAR",
+  "numeric": "180",
+  "name": "Zaire, Republic of",
+  "withdrawn": "1997-07-14",
+  "successors": [
+   "CD"
+  ]
+ }
+]

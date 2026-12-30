@@ -94,6 +94,26 @@ currencies, IANA timezones, languages, scripts, and groups (`countries`,
 identifier, symbol, TLD, flag, and calling-code precedence with multilingual text
 matching across all bundled CLDR locales.
 
+The `geo` module provides land-border adjacency (`neighbors`, `neighbor_countries`,
+`shares_border`, `has_land_borders`), landlocked classification (`is_landlocked`,
+`landlocked`), great-circle distances and bearings (`distance_km`, `distance_miles`,
+`bearing`), and nearest-country lookup (`nearest`).
+
+The `historic` module provides ISO 3166-3 formerly used country codes with withdrawal
+dates and successor alpha-2 codes (`all`, `by_code`, `by_former_alpha2`, `by_successor`).
+
+The `preferences` module provides CLDR regional defaults per country (measurement,
+temperature, paper size, currency/number formatting, clock, date order/format, calendar,
+numbering system, week start, and weekend days) and weekend-based business-day helpers
+(`is_weekend`, `is_business_day`, `next_business_day`, `add_business_days`,
+`add_business_days_fn`, `business_days_between`).
+
+The `travel` module provides driving side, electrical supplies, emergency numbers and
+pattern matching, A–O plug and socket specifications (with English, Portuguese, and
+Spanish descriptions), and verified plug usage citations (`by_country`, `by_driving_side`,
+`by_plug_type`, `is_emergency_number`, `electrical_supplies`, `plug_details`,
+`plug_description`, `socket_details`, `plug_usages`).
+
 ## Data generation
 
 The files in `data/` come from a [Choros](https://github.com/tabularium-orbis/choros)
