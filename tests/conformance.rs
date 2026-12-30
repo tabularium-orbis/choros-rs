@@ -2,7 +2,7 @@
 
 use choros::{
     Coordinates, Date, Subdivision, country, currency, geo, group, historic, holidays, locale,
-    names, preferences, search, subdivision, timezone, travel,
+    names, phone, preferences, search, subdivision, timezone, travel,
 };
 use serde_json::{Value, json};
 
@@ -40,7 +40,7 @@ fn lookups_and_holidays_match_the_go_library() {
         }
         checked += 1;
     }
-    assert!(checked > 4000, "only {checked} cases");
+    assert!(checked > 4500, "only {checked} cases");
 }
 
 fn str_arg(args: &[Value], index: usize) -> &str {
@@ -471,6 +471,78 @@ fn call(function: &str, args: &[Value]) -> (Value, Option<&'static str>) {
                 .iter()
                 .map(|u| json!([u.plug_type.as_str(), u.status.as_str()]))
                 .collect(),
+            None,
+        ),
+        "phone.by_country" => (
+            json!(phone::by_country(str_arg(args, 0)).map(|m| m.country)),
+            None,
+        ),
+        "phone.validate_national" => (
+            json!(phone::validate_national(str_arg(args, 0), str_arg(args, 1))),
+            None,
+        ),
+        "phone.validate_e164" => (json!(phone::validate_e164(str_arg(args, 0))), None),
+        "phone.classify" => (
+            json!(phone::classify(str_arg(args, 0), str_arg(args, 1)).as_str()),
+            None,
+        ),
+        "phone.format_e164" => (
+            json!(phone::format_e164(str_arg(args, 0), str_arg(args, 1))),
+            None,
+        ),
+        "phone.format_national" => (
+            json!(phone::format_national(str_arg(args, 0), str_arg(args, 1))),
+            None,
+        ),
+        "phone.format_international" => (
+            json!(phone::format_international(
+                str_arg(args, 0),
+                str_arg(args, 1)
+            )),
+            None,
+        ),
+        "phone.format_dialing" => (
+            json!(phone::format_dialing(
+                str_arg(args, 0),
+                str_arg(args, 1),
+                str_arg(args, 2)
+            )),
+            None,
+        ),
+        "phone.parse_e164" => match phone::parse_e164(str_arg(args, 0)) {
+            Ok(n) => (
+                json!({"country": n.country, "e164": n.e164, "type": n.number_type.as_str()}),
+                None,
+            ),
+            Err(_) => (Value::Null, Some("invalid_number")),
+        },
+        "phone.parse_e164_candidates" => match phone::parse_e164_candidates(str_arg(args, 0)) {
+            Ok(list) => (list.into_iter().map(|n| n.country).collect(), None),
+            Err(_) => (Value::Null, Some("invalid_number")),
+        },
+        "phone.parse" => match phone::parse(str_arg(args, 0), str_arg(args, 1)) {
+            Ok(n) => (
+                json!({"country": n.country, "e164": n.e164, "type": n.number_type.as_str()}),
+                None,
+            ),
+            Err(_) => (Value::Null, Some("invalid_number")),
+        },
+        "phone.parse_with_extension" => {
+            match phone::parse_with_extension(str_arg(args, 0), str_arg(args, 1)) {
+                Ok((n, ext)) => (
+                    json!({
+                        "country": n.country,
+                        "e164": n.e164,
+                        "type": n.number_type.as_str(),
+                        "extension": ext,
+                    }),
+                    None,
+                ),
+                Err(_) => (Value::Null, Some("invalid_number")),
+            }
+        }
+        "phone.rfc3966" => (
+            json!(phone::format_rfc3966(str_arg(args, 0), str_arg(args, 1))),
             None,
         ),
         _ => panic!("no test for {function} with {args:?}"),
