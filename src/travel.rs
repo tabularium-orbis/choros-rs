@@ -44,21 +44,37 @@ impl DrivingSide {
 
 /// Common A–O classification for household mains plugs and sockets.
 #[derive(Clone, Copy, Debug, Eq, Hash, Ord, PartialEq, PartialOrd)]
+#[non_exhaustive]
 pub enum PlugType {
+    /// Type A (NEMA 1-15 ungrounded flat parallel pins).
     A = 0,
+    /// Type B (NEMA 5-15 grounded flat parallel pins).
     B = 1,
+    /// Type C (Europlug CEE 7/16 ungrounded two round pins).
     C = 2,
+    /// Type D (BS 546 5 A three large round pins in a triangle).
     D = 3,
+    /// Type E (French CEE 7/5 socket with male earth pin).
     E = 4,
+    /// Type F (Schuko CEE 7/4 with side earth clips).
     F = 5,
+    /// Type G (BS 1363 three rectangular pins, fused).
     G = 6,
+    /// Type H (SI 32 Israeli three round/flat pins).
     H = 7,
+    /// Type I (AS/NZS 3112 angled flat pins).
     I = 8,
+    /// Type J (SEV 1011 Swiss three round pins).
     J = 9,
+    /// Type K (DS 60884-2-D1 Danish grounded plug).
     K = 10,
+    /// Type L (CEI 23-50 Italian three inline round pins).
     L = 11,
+    /// Type M (BS 546 15 A three large round pins).
     M = 12,
+    /// Type N (IEC 60906-1 / NBR 14136 three round pins).
     N = 13,
+    /// Type O (TIS 166-2549 Thai three round pins).
     O = 14,
 }
 
