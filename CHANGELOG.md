@@ -5,6 +5,13 @@ All notable changes to this crate are documented in this file. Versions follow
 
 ## [Unreleased]
 
+## [0.8.0] - 2026-12-30
+
+### Added
+
+- The `phone` module (`all`, `by_country`, `validate_national`, `validate_e164`, `classify`, `format_e164`, `format_national`, `format_international`, `format_dialing`, `parse_e164`, `parse_e164_candidates`, `parse`, `parse_with_extension`, and `format_rfc3966`) backed by static `.rodata` tables across 243 territories and a shared zero-dependency, zero-allocation pattern matcher.
+- Updated bundled data export to `v1.20261230.0`, including 329 `phone.*` conformance cases (4,669 total across 102 functions).
+
 ## [0.7.0] - 2026-12-29
 
 ### Added
