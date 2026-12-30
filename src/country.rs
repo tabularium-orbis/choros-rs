@@ -29,6 +29,21 @@ impl Coordinates {
         let a = (sin_dlat * sin_dlat + lat1.cos() * lat2.cos() * sin_dlon * sin_dlon).min(1.0);
         2.0 * EARTH_RADIUS_KM * a.sqrt().asin()
     }
+
+    /// Great-circle distance in statute miles to `other`.
+    pub fn distance_miles(self, other: Coordinates) -> f64 {
+        self.distance_km(other) * 0.621371192237334
+    }
+
+    /// Initial compass bearing in degrees `[0, 360)` from `self` to `other`.
+    pub fn bearing(self, other: Coordinates) -> f64 {
+        let lat1 = self.latitude.to_radians();
+        let lat2 = other.latitude.to_radians();
+        let dlon = (other.longitude - self.longitude).to_radians();
+        let y = dlon.sin() * lat2.cos();
+        let x = lat1.cos() * lat2.sin() - lat1.sin() * lat2.cos() * dlon.cos();
+        (y.atan2(x).to_degrees() + 360.0) % 360.0
+    }
 }
 
 /// Country data from ISO 3166-1, plus Kosovo under its user-assigned code `XK`.
