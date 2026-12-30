@@ -479,10 +479,7 @@ fn match_chain(
             let mut matched = false;
             while j < end && pat[j] != b']' {
                 if j + 2 < end && pat[j + 1] == b'-' && pat[j + 2] != b']' {
-                    if let Some(c) = ch
-                        && c >= pat[j]
-                        && c <= pat[j + 2]
-                    {
+                    if ch.is_some_and(|c| c >= pat[j] && c <= pat[j + 2]) {
                         matched = true;
                     }
                     j += 3;
