@@ -1,8 +1,8 @@
 //! Runs every test case of the data export, which record the results of the Go library.
 
 use choros::{
-    Coordinates, Date, Subdivision, country, currency, geo, group, historic, holidays, locale,
-    names, phone, preferences, search, subdivision, timezone, travel,
+    Coordinates, Date, Subdivision, address, country, currency, geo, group, historic, holidays,
+    locale, names, phone, preferences, search, subdivision, timezone, travel,
 };
 use serde_json::{Value, json};
 
@@ -40,7 +40,7 @@ fn lookups_and_holidays_match_the_go_library() {
         }
         checked += 1;
     }
-    assert!(checked > 4500, "only {checked} cases");
+    assert!(checked > 4700, "only {checked} cases");
 }
 
 fn str_arg(args: &[Value], index: usize) -> &str {
@@ -337,6 +337,20 @@ fn call(function: &str, args: &[Value]) -> (Value, Option<&'static str>) {
                 .collect(),
             None,
         ),
+        "search.subdivisions" => {
+            let countries: Vec<&str> = args
+                .get(1)
+                .and_then(Value::as_array)
+                .map(|arr| arr.iter().map(|v| v.as_str().unwrap()).collect())
+                .unwrap_or_default();
+            (
+                search::subdivisions(str_arg(args, 0), &countries)
+                    .into_iter()
+                    .map(|s| s.code)
+                    .collect(),
+                None,
+            )
+        }
         "geo.neighbors" => (json!(geo::neighbors(str_arg(args, 0))), None),
         "geo.shares_border" => (
             json!(geo::shares_border(str_arg(args, 0), str_arg(args, 1))),
@@ -545,8 +559,96 @@ fn call(function: &str, args: &[Value]) -> (Value, Option<&'static str>) {
             json!(phone::format_rfc3966(str_arg(args, 0), str_arg(args, 1))),
             None,
         ),
+        "address.by_country" => (
+            json!(address::by_country(str_arg(args, 0)).map(|f| f.country)),
+            None,
+        ),
+        "address.requires_field" => (
+            json!(
+                address::Field::parse(str_arg(args, 1))
+                    .is_some_and(|f| address::requires_field(str_arg(args, 0), f))
+            ),
+            None,
+        ),
+        "address.subdivisions" => (
+            address::subdivisions(str_arg(args, 0))
+                .iter()
+                .map(|s| s.key)
+                .collect(),
+            None,
+        ),
+        "address.by_subdivision" => (
+            json!(address::by_subdivision(str_arg(args, 0)).map(|s| s.key)),
+            None,
+        ),
+        "address.validate_postal_code" => (
+            json!(address::validate_postal_code(
+                str_arg(args, 0),
+                str_arg(args, 1)
+            )),
+            None,
+        ),
+        "address.validate_subdivision_postal_code" => (
+            json!(address::validate_subdivision_postal_code(
+                str_arg(args, 0),
+                str_arg(args, 1),
+                str_arg(args, 2)
+            )),
+            None,
+        ),
+        "address.render" => {
+            let (streets, input) = address_input(args, 1);
+            let input = address::Input {
+                street_lines: &streets,
+                ..input
+            };
+            (json!(address::render(str_arg(args, 0), &input)), None)
+        }
+        "address.render_latin" => {
+            let (streets, input) = address_input(args, 1);
+            let input = address::Input {
+                street_lines: &streets,
+                ..input
+            };
+            (json!(address::render_latin(str_arg(args, 0), &input)), None)
+        }
+        "address.validate" => {
+            let (streets, input) = address_input(args, 1);
+            let input = address::Input {
+                street_lines: &streets,
+                ..input
+            };
+            (
+                address::validate(str_arg(args, 0), &input)
+                    .into_iter()
+                    .map(|iss| json!([iss.field.map_or("", |f| f.as_str()), iss.code.as_str()]))
+                    .collect(),
+                None,
+            )
+        }
         _ => panic!("no test for {function} with {args:?}"),
     }
+}
+
+fn address_input(args: &[Value], index: usize) -> (Vec<&str>, address::Input<'_>) {
+    let obj = args[index].as_object().unwrap();
+    let get = |k: &str| obj.get(k).and_then(Value::as_str).unwrap_or("");
+    let streets: Vec<&str> = obj
+        .get("street_lines")
+        .and_then(Value::as_array)
+        .map(|arr| arr.iter().map(|v| v.as_str().unwrap()).collect())
+        .unwrap_or_default();
+    let input = address::Input {
+        name: get("name"),
+        organization: get("organization"),
+        street_lines: &[],
+        dependent_locality: get("dependent_locality"),
+        city: get("city"),
+        state: get("state"),
+        postal_code: get("postal_code"),
+        sorting_code: get("sorting_code"),
+    };
+    (streets, input)
 }
 
 fn codes(records: impl IntoIterator<Item = &'static Subdivision>) -> Value {

@@ -38063,6 +38063,1402 @@
   "want": null
  },
  {
+  "function": "address.by_country",
+  "args": [
+   ""
+  ],
+  "want": null
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   " "
+  ],
+  "want": null
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   "ß"
+  ],
+  "want": null
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   "ıN"
+  ],
+  "want": null
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   "ıNR"
+  ],
+  "want": null
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   "ſE"
+  ],
+  "want": null
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   "Z"
+  ],
+  "want": null
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   "ZZ"
+  ],
+  "want": null
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   "ZZZ"
+  ],
+  "want": null
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   "ZZ-ZZ"
+  ],
+  "want": null
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   "BR"
+  ],
+  "want": "BR"
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   "br"
+  ],
+  "want": "BR"
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   " BR\t"
+  ],
+  "want": "BR"
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   "BRX"
+  ],
+  "want": null
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   "US"
+  ],
+  "want": "US"
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   "us"
+  ],
+  "want": "US"
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   " US\t"
+  ],
+  "want": "US"
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   "USX"
+  ],
+  "want": null
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   "GB"
+  ],
+  "want": "GB"
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   "gb"
+  ],
+  "want": "GB"
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   " GB\t"
+  ],
+  "want": "GB"
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   "GBX"
+  ],
+  "want": null
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   "JP"
+  ],
+  "want": "JP"
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   "jp"
+  ],
+  "want": "JP"
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   " JP\t"
+  ],
+  "want": "JP"
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   "JPX"
+  ],
+  "want": null
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   "DE"
+  ],
+  "want": "DE"
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   "de"
+  ],
+  "want": "DE"
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   " DE\t"
+  ],
+  "want": "DE"
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   "DEX"
+  ],
+  "want": null
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   "IE"
+  ],
+  "want": "IE"
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   "ie"
+  ],
+  "want": "IE"
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   " IE\t"
+  ],
+  "want": "IE"
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   "IEX"
+  ],
+  "want": null
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   "HK"
+  ],
+  "want": "HK"
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   "hk"
+  ],
+  "want": "HK"
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   " HK\t"
+  ],
+  "want": "HK"
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   "HKX"
+  ],
+  "want": null
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   "AX"
+  ],
+  "want": "AX"
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   "ax"
+  ],
+  "want": "AX"
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   " AX\t"
+  ],
+  "want": "AX"
+ },
+ {
+  "function": "address.by_country",
+  "args": [
+   "AXX"
+  ],
+  "want": null
+ },
+ {
+  "function": "address.requires_field",
+  "args": [
+   "BR",
+   "Z"
+  ],
+  "want": true
+ },
+ {
+  "function": "address.requires_field",
+  "args": [
+   "br",
+   "S"
+  ],
+  "want": true
+ },
+ {
+  "function": "address.requires_field",
+  "args": [
+   "BR",
+   "C"
+  ],
+  "want": true
+ },
+ {
+  "function": "address.requires_field",
+  "args": [
+   "BR",
+   "N"
+  ],
+  "want": false
+ },
+ {
+  "function": "address.requires_field",
+  "args": [
+   "US",
+   "A"
+  ],
+  "want": true
+ },
+ {
+  "function": "address.requires_field",
+  "args": [
+   "US",
+   "Z"
+  ],
+  "want": true
+ },
+ {
+  "function": "address.requires_field",
+  "args": [
+   "IE",
+   "Z"
+  ],
+  "want": false
+ },
+ {
+  "function": "address.requires_field",
+  "args": [
+   "HK",
+   "Z"
+  ],
+  "want": false
+ },
+ {
+  "function": "address.requires_field",
+  "args": [
+   "ZZ",
+   "C"
+  ],
+  "want": false
+ },
+ {
+  "function": "address.subdivisions",
+  "args": [
+   "BR"
+  ],
+  "want": [
+   "AC",
+   "AL",
+   "AP",
+   "AM",
+   "BA",
+   "CE",
+   "DF",
+   "ES",
+   "GO",
+   "MA",
+   "MT",
+   "MS",
+   "MG",
+   "PA",
+   "PB",
+   "PR",
+   "PE",
+   "PI",
+   "RJ",
+   "RN",
+   "RS",
+   "RO",
+   "RR",
+   "SC",
+   "SP",
+   "SE",
+   "TO"
+  ]
+ },
+ {
+  "function": "address.subdivisions",
+  "args": [
+   "br"
+  ],
+  "want": [
+   "AC",
+   "AL",
+   "AP",
+   "AM",
+   "BA",
+   "CE",
+   "DF",
+   "ES",
+   "GO",
+   "MA",
+   "MT",
+   "MS",
+   "MG",
+   "PA",
+   "PB",
+   "PR",
+   "PE",
+   "PI",
+   "RJ",
+   "RN",
+   "RS",
+   "RO",
+   "RR",
+   "SC",
+   "SP",
+   "SE",
+   "TO"
+  ]
+ },
+ {
+  "function": "address.subdivisions",
+  "args": [
+   "US"
+  ],
+  "want": [
+   "AL",
+   "AK",
+   "AS",
+   "AZ",
+   "AR",
+   "AA",
+   "AE",
+   "AP",
+   "CA",
+   "CO",
+   "CT",
+   "DE",
+   "DC",
+   "FL",
+   "GA",
+   "GU",
+   "HI",
+   "ID",
+   "IL",
+   "IN",
+   "IA",
+   "KS",
+   "KY",
+   "LA",
+   "ME",
+   "MH",
+   "MD",
+   "MA",
+   "MI",
+   "FM",
+   "MN",
+   "MS",
+   "MO",
+   "MT",
+   "NE",
+   "NV",
+   "NH",
+   "NJ",
+   "NM",
+   "NY",
+   "NC",
+   "ND",
+   "MP",
+   "OH",
+   "OK",
+   "OR",
+   "PW",
+   "PA",
+   "PR",
+   "RI",
+   "SC",
+   "SD",
+   "TN",
+   "TX",
+   "UT",
+   "VT",
+   "VI",
+   "VA",
+   "WA",
+   "WV",
+   "WI",
+   "WY"
+  ]
+ },
+ {
+  "function": "address.subdivisions",
+  "args": [
+   "JP"
+  ],
+  "want": [
+   "北海道",
+   "青森県",
+   "岩手県",
+   "宮城県",
+   "秋田県",
+   "山形県",
+   "福島県",
+   "茨城県",
+   "栃木県",
+   "群馬県",
+   "埼玉県",
+   "千葉県",
+   "東京都",
+   "神奈川県",
+   "新潟県",
+   "富山県",
+   "石川県",
+   "福井県",
+   "山梨県",
+   "長野県",
+   "岐阜県",
+   "静岡県",
+   "愛知県",
+   "三重県",
+   "滋賀県",
+   "京都府",
+   "大阪府",
+   "兵庫県",
+   "奈良県",
+   "和歌山県",
+   "鳥取県",
+   "島根県",
+   "岡山県",
+   "広島県",
+   "山口県",
+   "徳島県",
+   "香川県",
+   "愛媛県",
+   "高知県",
+   "福岡県",
+   "佐賀県",
+   "長崎県",
+   "熊本県",
+   "大分県",
+   "宮崎県",
+   "鹿児島県",
+   "沖縄県"
+  ]
+ },
+ {
+  "function": "address.subdivisions",
+  "args": [
+   "CA"
+  ],
+  "want": [
+   "AB",
+   "BC",
+   "MB",
+   "NB",
+   "NL",
+   "NT",
+   "NS",
+   "NU",
+   "ON",
+   "PE",
+   "QC",
+   "SK",
+   "YT"
+  ]
+ },
+ {
+  "function": "address.subdivisions",
+  "args": [
+   "DE"
+  ],
+  "want": []
+ },
+ {
+  "function": "address.subdivisions",
+  "args": [
+   "ZZ"
+  ],
+  "want": []
+ },
+ {
+  "function": "address.subdivisions",
+  "args": [
+   ""
+  ],
+  "want": []
+ },
+ {
+  "function": "address.by_subdivision",
+  "args": [
+   "BR-SP"
+  ],
+  "want": "SP"
+ },
+ {
+  "function": "address.by_subdivision",
+  "args": [
+   "br-sp"
+  ],
+  "want": "SP"
+ },
+ {
+  "function": "address.by_subdivision",
+  "args": [
+   "US-CA"
+  ],
+  "want": "CA"
+ },
+ {
+  "function": "address.by_subdivision",
+  "args": [
+   "JP-13"
+  ],
+  "want": "東京都"
+ },
+ {
+  "function": "address.by_subdivision",
+  "args": [
+   "DE-BY"
+  ],
+  "want": null
+ },
+ {
+  "function": "address.by_subdivision",
+  "args": [
+   "BR-INVALID"
+  ],
+  "want": null
+ },
+ {
+  "function": "address.by_subdivision",
+  "args": [
+   "ZZ-ZZ"
+  ],
+  "want": null
+ },
+ {
+  "function": "address.by_subdivision",
+  "args": [
+   ""
+  ],
+  "want": null
+ },
+ {
+  "function": "address.validate_postal_code",
+  "args": [
+   "BR",
+   "01310-100"
+  ],
+  "want": true
+ },
+ {
+  "function": "address.validate_postal_code",
+  "args": [
+   " br ",
+   " 01310-100 "
+  ],
+  "want": true
+ },
+ {
+  "function": "address.validate_postal_code",
+  "args": [
+   "BR",
+   "01310"
+  ],
+  "want": false
+ },
+ {
+  "function": "address.validate_postal_code",
+  "args": [
+   "BR",
+   "ABCDE"
+  ],
+  "want": false
+ },
+ {
+  "function": "address.validate_postal_code",
+  "args": [
+   "BR",
+   "  "
+  ],
+  "want": false
+ },
+ {
+  "function": "address.validate_postal_code",
+  "args": [
+   "US",
+   "94043"
+  ],
+  "want": true
+ },
+ {
+  "function": "address.validate_postal_code",
+  "args": [
+   "US",
+   "94043-1234"
+  ],
+  "want": true
+ },
+ {
+  "function": "address.validate_postal_code",
+  "args": [
+   "US",
+   "9404"
+  ],
+  "want": false
+ },
+ {
+  "function": "address.validate_postal_code",
+  "args": [
+   "GB",
+   " sw1a 1aa "
+  ],
+  "want": true
+ },
+ {
+  "function": "address.validate_postal_code",
+  "args": [
+   "GB",
+   "ſw1a 1aa"
+  ],
+  "want": false
+ },
+ {
+  "function": "address.validate_postal_code",
+  "args": [
+   "CA",
+   "k1a 0b1"
+  ],
+  "want": true
+ },
+ {
+  "function": "address.validate_postal_code",
+  "args": [
+   "NL",
+   "1234 ab"
+  ],
+  "want": true
+ },
+ {
+  "function": "address.validate_postal_code",
+  "args": [
+   "JP",
+   "154-0023"
+  ],
+  "want": true
+ },
+ {
+  "function": "address.validate_postal_code",
+  "args": [
+   "DE",
+   "10117"
+  ],
+  "want": true
+ },
+ {
+  "function": "address.validate_postal_code",
+  "args": [
+   "IE",
+   "D02 X285"
+  ],
+  "want": true
+ },
+ {
+  "function": "address.validate_postal_code",
+  "args": [
+   "IE",
+   "02108"
+  ],
+  "want": false
+ },
+ {
+  "function": "address.validate_postal_code",
+  "args": [
+   "HK",
+   "999077"
+  ],
+  "want": false
+ },
+ {
+  "function": "address.validate_postal_code",
+  "args": [
+   "AX",
+   "22100"
+  ],
+  "want": true
+ },
+ {
+  "function": "address.validate_postal_code",
+  "args": [
+   "AS",
+   "96799-1234"
+  ],
+  "want": true
+ },
+ {
+  "function": "address.validate_postal_code",
+  "args": [
+   "ZZ",
+   "12345"
+  ],
+  "want": false
+ },
+ {
+  "function": "address.validate_subdivision_postal_code",
+  "args": [
+   "BR",
+   "SP",
+   "01310-100"
+  ],
+  "want": true
+ },
+ {
+  "function": "address.validate_subdivision_postal_code",
+  "args": [
+   "BR",
+   "SP",
+   "20040-002"
+  ],
+  "want": false
+ },
+ {
+  "function": "address.validate_subdivision_postal_code",
+  "args": [
+   "BR",
+   "São Paulo",
+   "13000-000"
+  ],
+  "want": true
+ },
+ {
+  "function": "address.validate_subdivision_postal_code",
+  "args": [
+   "BR",
+   "Sao Paulo",
+   "20040-002"
+  ],
+  "want": false
+ },
+ {
+  "function": "address.validate_subdivision_postal_code",
+  "args": [
+   "BR",
+   "BR-RJ",
+   "20040-002"
+  ],
+  "want": true
+ },
+ {
+  "function": "address.validate_subdivision_postal_code",
+  "args": [
+   " br ",
+   " br-sp ",
+   " 01310-100 "
+  ],
+  "want": true
+ },
+ {
+  "function": "address.validate_subdivision_postal_code",
+  "args": [
+   "BR",
+   "",
+   "01310-100"
+  ],
+  "want": true
+ },
+ {
+  "function": "address.validate_subdivision_postal_code",
+  "args": [
+   "BR",
+   "unknown",
+   "01310-100"
+  ],
+  "want": true
+ },
+ {
+  "function": "address.validate_subdivision_postal_code",
+  "args": [
+   "US",
+   "CA",
+   "94043"
+  ],
+  "want": true
+ },
+ {
+  "function": "address.validate_subdivision_postal_code",
+  "args": [
+   "US",
+   "CA",
+   "10001"
+  ],
+  "want": false
+ },
+ {
+  "function": "address.validate_subdivision_postal_code",
+  "args": [
+   "CA",
+   "ON",
+   "k1a 0b1"
+  ],
+  "want": true
+ },
+ {
+  "function": "address.validate_subdivision_postal_code",
+  "args": [
+   "CA",
+   "BC",
+   "k1a 0b1"
+  ],
+  "want": false
+ },
+ {
+  "function": "address.validate_subdivision_postal_code",
+  "args": [
+   "JP",
+   "Tokyo",
+   "154-0023"
+  ],
+  "want": true
+ },
+ {
+  "function": "address.validate_subdivision_postal_code",
+  "args": [
+   "JP",
+   "Tokyo",
+   "530-0001"
+  ],
+  "want": false
+ },
+ {
+  "function": "address.validate_subdivision_postal_code",
+  "args": [
+   "ZZ",
+   "SP",
+   "01310-100"
+  ],
+  "want": false
+ },
+ {
+  "function": "address.render",
+  "args": [
+   "US",
+   {
+    "city": "Mountain View",
+    "name": "Jane Doe",
+    "postal_code": "94043",
+    "state": "CA",
+    "street_lines": [
+     "1600 Amphitheatre Pkwy"
+    ]
+   }
+  ],
+  "want": [
+   "Jane Doe",
+   "1600 Amphitheatre Pkwy",
+   "MOUNTAIN VIEW, CA 94043"
+  ]
+ },
+ {
+  "function": "address.render_latin",
+  "args": [
+   "US",
+   {
+    "city": "Mountain View",
+    "name": "Jane Doe",
+    "postal_code": "94043",
+    "state": "CA",
+    "street_lines": [
+     "1600 Amphitheatre Pkwy"
+    ]
+   }
+  ],
+  "want": [
+   "Jane Doe",
+   "1600 Amphitheatre Pkwy",
+   "MOUNTAIN VIEW, CA 94043"
+  ]
+ },
+ {
+  "function": "address.render",
+  "args": [
+   "us",
+   {
+    "city": "Miami",
+    "postal_code": "33101",
+    "street_lines": [
+     "1 Main St"
+    ]
+   }
+  ],
+  "want": [
+   "1 Main St",
+   "MIAMI 33101"
+  ]
+ },
+ {
+  "function": "address.render_latin",
+  "args": [
+   "us",
+   {
+    "city": "Miami",
+    "postal_code": "33101",
+    "street_lines": [
+     "1 Main St"
+    ]
+   }
+  ],
+  "want": [
+   "1 Main St",
+   "MIAMI 33101"
+  ]
+ },
+ {
+  "function": "address.render",
+  "args": [
+   "BR",
+   {
+    "city": "São Paulo",
+    "dependent_locality": "Bela Vista",
+    "name": "Maria Silva",
+    "postal_code": "01310-200",
+    "state": "SP",
+    "street_lines": [
+     "Av. Paulista, 1578"
+    ]
+   }
+  ],
+  "want": [
+   "Maria Silva",
+   "Av. Paulista, 1578",
+   "Bela Vista",
+   "SÃO PAULO-SP",
+   "01310-200"
+  ]
+ },
+ {
+  "function": "address.render_latin",
+  "args": [
+   "BR",
+   {
+    "city": "São Paulo",
+    "dependent_locality": "Bela Vista",
+    "name": "Maria Silva",
+    "postal_code": "01310-200",
+    "state": "SP",
+    "street_lines": [
+     "Av. Paulista, 1578"
+    ]
+   }
+  ],
+  "want": [
+   "Maria Silva",
+   "Av. Paulista, 1578",
+   "Bela Vista",
+   "SÃO PAULO-SP",
+   "01310-200"
+  ]
+ },
+ {
+  "function": "address.render",
+  "args": [
+   "DE",
+   {
+    "city": "Berlin",
+    "name": "Max Mustermann",
+    "postal_code": "10117",
+    "street_lines": [
+     "Unter den Linden 1"
+    ]
+   }
+  ],
+  "want": [
+   "Max Mustermann",
+   "Unter den Linden 1",
+   "10117 BERLIN"
+  ]
+ },
+ {
+  "function": "address.render_latin",
+  "args": [
+   "DE",
+   {
+    "city": "Berlin",
+    "name": "Max Mustermann",
+    "postal_code": "10117",
+    "street_lines": [
+     "Unter den Linden 1"
+    ]
+   }
+  ],
+  "want": [
+   "Max Mustermann",
+   "Unter den Linden 1",
+   "10117 BERLIN"
+  ]
+ },
+ {
+  "function": "address.render",
+  "args": [
+   "JP",
+   {
+    "name": "Taro Yamada",
+    "postal_code": "154-0023",
+    "state": "Tokyo",
+    "street_lines": [
+     "1-2-3 Setagaya"
+    ]
+   }
+  ],
+  "want": [
+   "〒154-0023",
+   "TOKYO",
+   "1-2-3 Setagaya",
+   "Taro Yamada"
+  ]
+ },
+ {
+  "function": "address.render_latin",
+  "args": [
+   "JP",
+   {
+    "name": "Taro Yamada",
+    "postal_code": "154-0023",
+    "state": "Tokyo",
+    "street_lines": [
+     "1-2-3 Setagaya"
+    ]
+   }
+  ],
+  "want": [
+   "Taro Yamada",
+   "1-2-3 Setagaya, TOKYO",
+   "154-0023"
+  ]
+ },
+ {
+  "function": "address.render",
+  "args": [
+   "AX",
+   {
+    "city": "Mariehamn",
+    "postal_code": "22100",
+    "street_lines": [
+     "Torggatan 1"
+    ]
+   }
+  ],
+  "want": [
+   "Torggatan 1",
+   "AX-22100 MARIEHAMN",
+   "ÅLAND"
+  ]
+ },
+ {
+  "function": "address.render_latin",
+  "args": [
+   "AX",
+   {
+    "city": "Mariehamn",
+    "postal_code": "22100",
+    "street_lines": [
+     "Torggatan 1"
+    ]
+   }
+  ],
+  "want": [
+   "Torggatan 1",
+   "AX-22100 MARIEHAMN",
+   "ÅLAND"
+  ]
+ },
+ {
+  "function": "address.render",
+  "args": [
+   "GI",
+   {}
+  ],
+  "want": []
+ },
+ {
+  "function": "address.render_latin",
+  "args": [
+   "GI",
+   {}
+  ],
+  "want": []
+ },
+ {
+  "function": "address.render",
+  "args": [
+   "ZZ",
+   {
+    "city": "London",
+    "name": "Ada",
+    "street_lines": [
+     "Main St"
+    ]
+   }
+  ],
+  "want": [
+   "Ada",
+   "Main St",
+   "London"
+  ]
+ },
+ {
+  "function": "address.render_latin",
+  "args": [
+   "ZZ",
+   {
+    "city": "London",
+    "name": "Ada",
+    "street_lines": [
+     "Main St"
+    ]
+   }
+  ],
+  "want": [
+   "Ada",
+   "Main St",
+   "London"
+  ]
+ },
+ {
+  "function": "address.validate",
+  "args": [
+   "US",
+   {
+    "city": "  ",
+    "postal_code": "123",
+    "street_lines": [
+     " ",
+     "\t"
+    ]
+   }
+  ],
+  "want": [
+   [
+    "A",
+    "missing_required"
+   ],
+   [
+    "C",
+    "missing_required"
+   ],
+   [
+    "S",
+    "missing_required"
+   ],
+   [
+    "Z",
+    "invalid_postal_code"
+   ]
+  ]
+ },
+ {
+  "function": "address.validate",
+  "args": [
+   "US",
+   {
+    "city": "Boston",
+    "postal_code": " ",
+    "state": "MA",
+    "street_lines": [
+     "",
+     "Main St"
+    ]
+   }
+  ],
+  "want": [
+   [
+    "Z",
+    "missing_required"
+   ]
+  ]
+ },
+ {
+  "function": "address.validate",
+  "args": [
+   "US",
+   {
+    "city": "Boston",
+    "postal_code": "02108",
+    "state": "MA",
+    "street_lines": [
+     "",
+     "Main St"
+    ]
+   }
+  ],
+  "want": []
+ },
+ {
+  "function": "address.validate",
+  "args": [
+   "US",
+   {
+    "city": "San Francisco",
+    "postal_code": "10001",
+    "state": "CA",
+    "street_lines": [
+     "1 Main St"
+    ]
+   }
+  ],
+  "want": [
+   [
+    "Z",
+    "postal_code_state_mismatch"
+   ]
+  ]
+ },
+ {
+  "function": "address.validate",
+  "args": [
+   "IE",
+   {
+    "city": "Dublin",
+    "postal_code": " ",
+    "street_lines": [
+     "",
+     "Main St"
+    ]
+   }
+  ],
+  "want": []
+ },
+ {
+  "function": "address.validate",
+  "args": [
+   "IE",
+   {
+    "city": "Dublin",
+    "postal_code": "02108",
+    "street_lines": [
+     "",
+     "Main St"
+    ]
+   }
+  ],
+  "want": [
+   [
+    "Z",
+    "invalid_postal_code"
+   ]
+  ]
+ },
+ {
+  "function": "address.validate",
+  "args": [
+   "HK",
+   {
+    "city": "Hong Kong",
+    "postal_code": "02108",
+    "state": "HK",
+    "street_lines": [
+     "1 Main St"
+    ]
+   }
+  ],
+  "want": []
+ },
+ {
+  "function": "address.validate",
+  "args": [
+   "ZZ",
+   {
+    "city": "Nowhere",
+    "street_lines": [
+     "1 Main St"
+    ]
+   }
+  ],
+  "want": [
+   [
+    "",
+    "unknown_country"
+   ]
+  ]
+ },
+ {
   "function": "names.country_short",
   "args": [
    "US",
@@ -41799,6 +43195,299 @@
    "AU",
    "EU",
    "BENELUX"
+  ]
+ },
+ {
+  "function": "search.subdivisions",
+  "args": [
+   ""
+  ],
+  "want": []
+ },
+ {
+  "function": "search.subdivisions",
+  "args": [
+   "  "
+  ],
+  "want": []
+ },
+ {
+  "function": "search.subdivisions",
+  "args": [
+   "zzzzzzzzzz"
+  ],
+  "want": []
+ },
+ {
+  "function": "search.subdivisions",
+  "args": [
+   "BR-SP"
+  ],
+  "want": [
+   "BR-SP"
+  ]
+ },
+ {
+  "function": "search.subdivisions",
+  "args": [
+   "br-sp"
+  ],
+  "want": [
+   "BR-SP"
+  ]
+ },
+ {
+  "function": "search.subdivisions",
+  "args": [
+   " US-CA "
+  ],
+  "want": [
+   "US-CA"
+  ]
+ },
+ {
+  "function": "search.subdivisions",
+  "args": [
+   "BR-SP",
+   [
+    "BR"
+   ]
+  ],
+  "want": [
+   "BR-SP"
+  ]
+ },
+ {
+  "function": "search.subdivisions",
+  "args": [
+   "BR-SP",
+   [
+    "US"
+   ]
+  ],
+  "want": []
+ },
+ {
+  "function": "search.subdivisions",
+  "args": [
+   "CA",
+   [
+    "US"
+   ]
+  ],
+  "want": [
+   "US-CA"
+  ]
+ },
+ {
+  "function": "search.subdivisions",
+  "args": [
+   "sp",
+   [
+    "br"
+   ]
+  ],
+  "want": [
+   "BR-SP"
+  ]
+ },
+ {
+  "function": "search.subdivisions",
+  "args": [
+   "CA",
+   [
+    "US",
+    "BR"
+   ]
+  ],
+  "want": [
+   "US-CA"
+  ]
+ },
+ {
+  "function": "search.subdivisions",
+  "args": [
+   "CA",
+   [
+    "ZZ"
+   ]
+  ],
+  "want": []
+ },
+ {
+  "function": "search.subdivisions",
+  "args": [
+   "Cataluña"
+  ],
+  "want": [
+   "ES-CT"
+  ]
+ },
+ {
+  "function": "search.subdivisions",
+  "args": [
+   "Catalunya"
+  ],
+  "want": [
+   "ES-CT"
+  ]
+ },
+ {
+  "function": "search.subdivisions",
+  "args": [
+   "Madrid",
+   [
+    "ES"
+   ]
+  ],
+  "want": [
+   "ES-M",
+   "ES-MD"
+  ]
+ },
+ {
+  "function": "search.subdivisions",
+  "args": [
+   "Tokyo"
+  ],
+  "want": [
+   "JP-13"
+  ]
+ },
+ {
+  "function": "search.subdivisions",
+  "args": [
+   "東京都"
+  ],
+  "want": []
+ },
+ {
+  "function": "search.subdivisions",
+  "args": [
+   "Tokyo",
+   [
+    "JP"
+   ]
+  ],
+  "want": [
+   "JP-13"
+  ]
+ },
+ {
+  "function": "search.subdivisions",
+  "args": [
+   "Osaka",
+   [
+    "JP"
+   ]
+  ],
+  "want": [
+   "JP-27"
+  ]
+ },
+ {
+  "function": "search.subdivisions",
+  "args": [
+   "Seoul",
+   [
+    "KR"
+   ]
+  ],
+  "want": [
+   "KR-11"
+  ]
+ },
+ {
+  "function": "search.subdivisions",
+  "args": [
+   "서울",
+   [
+    "KR"
+   ]
+  ],
+  "want": [
+   "KR-11"
+  ]
+ },
+ {
+  "function": "search.subdivisions",
+  "args": [
+   "Guangdong",
+   [
+    "CN"
+   ]
+  ],
+  "want": [
+   "CN-GD"
+  ]
+ },
+ {
+  "function": "search.subdivisions",
+  "args": [
+   "广东",
+   [
+    "CN"
+   ]
+  ],
+  "want": [
+   "CN-GD"
+  ]
+ },
+ {
+  "function": "search.subdivisions",
+  "args": [
+   "Bayern",
+   [
+    "DE"
+   ]
+  ],
+  "want": [
+   "DE-BY"
+  ]
+ },
+ {
+  "function": "search.subdivisions",
+  "args": [
+   "Sao Paulo",
+   [
+    "BR"
+   ]
+  ],
+  "want": [
+   "BR-SP"
+  ]
+ },
+ {
+  "function": "search.subdivisions",
+  "args": [
+   "São Paulo"
+  ],
+  "want": [
+   "BR-SP"
+  ]
+ },
+ {
+  "function": "search.subdivisions",
+  "args": [
+   "Califronia",
+   [
+    "US"
+   ]
+  ],
+  "want": [
+   "US-CA"
+  ]
+ },
+ {
+  "function": "search.subdivisions",
+  "args": [
+   "Sao Pualo",
+   [
+    "BR"
+   ]
+  ],
+  "want": [
+   "BR-SP"
   ]
  }
 ]
