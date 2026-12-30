@@ -5,6 +5,16 @@ All notable changes to this crate are documented in this file. Versions follow
 
 ## [Unreleased]
 
+## [0.7.0] - 2026-12-29
+
+### Added
+
+- The `geo` module (`neighbors`, `neighbor_countries`, `shares_border`, `has_land_borders`, `is_landlocked`, `landlocked`, `distance_km`, `distance_miles`, `bearing`, and `nearest`), plus `Coordinates::distance_miles` and `Coordinates::bearing`.
+- The `historic` module (`all`, `by_code`, `by_former_alpha2`, and `by_successor`) covering ISO 3166-3 formerly used country codes.
+- The `preferences` module (`all`, `by_country`, `is_weekend`, `is_business_day`, `next_business_day`, `add_business_days`, `add_business_days_fn`, and `business_days_between`) covering CLDR regional defaults.
+- The `travel` module (`all`, `by_country`, `by_driving_side`, `by_plug_type`, `is_emergency_number`, `electrical_supplies`, `plug_details`, `plug_description`, `socket_details`, and `plug_usages`) with a zero-dependency, zero-allocation emergency-number matcher.
+- Updated bundled data export to `v1.20261229.5`, including 603 new conformance cases (4,340 total across 89 functions).
+
 ## [0.6.0] - 2026-12-29
 
 ### Added
