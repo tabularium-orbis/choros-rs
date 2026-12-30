@@ -9,6 +9,12 @@
 
 <h1 align="center">Choros for Rust</h1>
 
+[![Crates.io](https://img.shields.io/crates/v/choros.svg)](https://crates.io/crates/choros)
+[![docs.rs](https://docs.rs/choros/badge.svg)](https://docs.rs/choros)
+[![CI](https://github.com/tabularium-orbis/choros-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/tabularium-orbis/choros-rs/actions/workflows/ci.yml)
+[![MSRV](https://img.shields.io/badge/rustc-1.85%2B-orange.svg)](https://www.rust-lang.org/)
+[![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](#)
+
 A zero-dependency Rust library built from a pinned Choros data export. It
 provides offline lookups across 15 catalogs — countries, currencies,
 subdivisions, holidays, timezones, localized names, groups, locales, search,
