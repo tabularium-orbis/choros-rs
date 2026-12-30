@@ -8,19 +8,20 @@
 use crate::country::{self, Country};
 use crate::currency::{self, Currency};
 use crate::fold::{cmp_ascii_upper, rune_mask, words};
-use crate::generated::{COUNTRIES, CURRENCIES};
+use crate::generated::{COUNTRIES, CURRENCIES, SUBDIVISIONS};
 use crate::generated_groups::GROUPS;
 use crate::generated_locales::{LANGUAGES, SCRIPTS};
 use crate::generated_search::{
     COUNTRY_BY_CALLING_CODE, COUNTRY_BY_FIFA, COUNTRY_BY_IOC, COUNTRY_BY_TLD, COUNTRY_LABEL_RANGES,
     COUNTRY_LABELS, CURRENCY_BY_SYMBOL, CURRENCY_BY_SYMBOL_LOWER, CURRENCY_LABEL_RANGES,
     CURRENCY_LABELS, GROUP_LABEL_RANGES, GROUP_LABELS, LANGUAGE_LABEL_RANGES, LANGUAGE_LABELS,
-    SCRIPT_LABEL_RANGES, SCRIPT_LABELS, TIMEZONE_COUNTRY_INDICES, TIMEZONE_LABEL_RANGES,
-    TIMEZONE_LABELS,
+    SCRIPT_LABEL_RANGES, SCRIPT_LABELS, SUBDIVISION_COUNTRY_RANGES, SUBDIVISION_LABEL_RANGES,
+    SUBDIVISION_LABELS, TIMEZONE_COUNTRY_INDICES, TIMEZONE_LABEL_RANGES, TIMEZONE_LABELS,
 };
 use crate::generated_timezones::ZONES;
 use crate::group::{self, Group};
 use crate::locale::{self, Language, Script};
+use crate::subdivision::{self, Subdivision};
 use crate::timezone::{self, Zone};
 
 const NO_MATCH: u8 = 5;
@@ -337,6 +338,85 @@ pub fn groups(query: &str) -> Vec<&'static Group> {
     }
     hits.sort_unstable();
     hits.into_iter().map(|(_, idx)| &GROUPS[idx]).collect()
+}
+
+/// Searches ISO 3166-2 subdivisions by exact code, optional country-filtered local
+/// suffix (e.g. `"CA"` with `&["US"]`), or ranked text across ISO 3166-2 names and
+/// Google `libaddressinput` native/Latin subdivision names. Ties sort by code.
+pub fn subdivisions(query: &str, countries: &[&str]) -> Vec<&'static Subdivision> {
+    let raw = query.trim();
+    if raw.is_empty() {
+        return Vec::new();
+    }
+
+    let mut filter: Vec<&'static str> = Vec::new();
+    if !countries.is_empty() {
+        for &c in countries {
+            if let Some(entry) = country::by_alpha2(c) {
+                if !filter.contains(&entry.alpha2) {
+                    filter.push(entry.alpha2);
+                }
+            }
+        }
+        if filter.is_empty() {
+            return Vec::new();
+        }
+    }
+
+    if let Some(sub) = subdivision::by_code(raw) {
+        if filter.is_empty() || filter.contains(&sub.country) {
+            return vec![sub];
+        }
+        return Vec::new();
+    }
+
+    if !filter.is_empty() && !raw.contains('-') && raw.is_ascii() {
+        let upper = raw.to_ascii_uppercase();
+        let mut exact: Vec<&'static Subdivision> = Vec::new();
+        for &cc in &filter {
+            let candidate = format!("{cc}-{upper}");
+            if let Some(sub) = subdivision::by_code(&candidate) {
+                exact.push(sub);
+            }
+        }
+        if !exact.is_empty() {
+            exact.sort_unstable_by(|a, b| a.code.cmp(b.code));
+            return exact;
+        }
+    }
+
+    let q = words(raw);
+    if q.is_empty() {
+        return Vec::new();
+    }
+    let matcher = Matcher::new(&q);
+    let mut hits: Vec<(u8, usize)> = Vec::new();
+    if filter.is_empty() {
+        for (idx, &(start, end)) in SUBDIVISION_LABEL_RANGES.iter().enumerate() {
+            let best = matcher.best(&SUBDIVISION_LABELS[start as usize..end as usize]);
+            if best < NO_MATCH {
+                hits.push((best, idx));
+            }
+        }
+    } else {
+        for &cc in &filter {
+            if let Ok(pos) = SUBDIVISION_COUNTRY_RANGES.binary_search_by_key(&cc, |&(k, _)| k) {
+                let (c_start, c_end) = SUBDIVISION_COUNTRY_RANGES[pos].1;
+                for (offset, &(start, end)) in
+                    SUBDIVISION_LABEL_RANGES[c_start..c_end].iter().enumerate()
+                {
+                    let best = matcher.best(&SUBDIVISION_LABELS[start as usize..end as usize]);
+                    if best < NO_MATCH {
+                        hits.push((best, c_start + offset));
+                    }
+                }
+            }
+        }
+    }
+    hits.sort_unstable();
+    hits.into_iter()
+        .map(|(_, idx)| &SUBDIVISIONS[idx])
+        .collect()
 }
 
 struct Matcher<'a> {
