@@ -37,7 +37,7 @@ impl Weekday {
         1u8 << (self as u8)
     }
 
-    const fn from_index(index: u8) -> Self {
+    pub(crate) const fn from_index(index: u8) -> Self {
         match index {
             0 => Self::Monday,
             1 => Self::Tuesday,

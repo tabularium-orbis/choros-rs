@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "data_version": "v1.20261229.4",
+ "data_version": "v1.20261229.5",
  "upstream": {
   "source_releases": {
    "cldr-json": "49.0.0",
@@ -35,8 +35,8 @@
    "size": 30
   },
   "conformance.json": {
-   "sha256": "2ce04bddb2ea09af4c0257c68a60c391b2697bc11c8edd3bd7beae38081b3544",
-   "size": 447528
+   "sha256": "5af910b3d81bd6b961b1b6ed61fd374d536c339bc5ea678475db365ea6fb6d8d",
+   "size": 518195
   },
   "countries.json": {
    "sha256": "2059a235daca21c780d0aa73a9258f353cc2eb62ce4aaf014ed7c47da75648d1",
@@ -50,9 +50,17 @@
    "sha256": "3c56748b9350c3077ed4210aa7efbd668ab6774ac2b3c9d20c8c7b67d4877b51",
    "size": 10262
   },
+  "geo.json": {
+   "sha256": "1906be00b78746c10ecc5164750cce28db1d29271ba5df3326c57c83b8e274b6",
+   "size": 8578
+  },
   "groups.json": {
    "sha256": "3df1ae6db122ff9c2c749b5e9103a7b030dd2a88be82182ded3c64af777f46e6",
    "size": 8413
+  },
+  "historic.json": {
+   "sha256": "93946a9c89b65f8ed7002deea6dbb65ed2caf071e0768f638c74205fb5977b10",
+   "size": 5616
   },
   "holidays.json": {
    "sha256": "bd0bfeaaeb1e136943c081fd61d306a386a0908bdccb06a4efe78b5b88b9eb5f",
@@ -66,6 +74,10 @@
    "sha256": "1f4606fd48c1ac210db0fad5eb997eddcf8db1c4cab153653e8b3a21eea637ed",
    "size": 2730144
   },
+  "preferences.json": {
+   "sha256": "65646494532902eae781067af0e91d6b84f388390fa0f3140ed24834710d3538",
+   "size": 115139
+  },
   "subdivisions.json": {
    "sha256": "bb5a0ca918bf6d2c01005a95a039c20b2e05fd491fe78954747ffc40f5603b31",
    "size": 517416
@@ -73,6 +85,10 @@
   "timezones.json": {
    "sha256": "57ba406058c853b477f7ade118349914a4f097eff10880d716f0fb7e5b46ce7e",
    "size": 91320
+  },
+  "travel.json": {
+   "sha256": "d16ff94d23b6196e12c5763e49f64e4339458f545348dace162d61c1499bc423",
+   "size": 215876
   }
  }
 }

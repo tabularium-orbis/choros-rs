@@ -1,8 +1,8 @@
 //! Runs every test case of the data export, which record the results of the Go library.
 
 use choros::{
-    Coordinates, Date, Subdivision, country, currency, group, holidays, locale, names, search,
-    subdivision, timezone,
+    Coordinates, Date, Subdivision, country, currency, geo, group, historic, holidays, locale,
+    names, preferences, search, subdivision, timezone, travel,
 };
 use serde_json::{Value, json};
 
@@ -14,16 +14,33 @@ fn lookups_and_holidays_match_the_go_library() {
     let mut checked = 0;
     for case in &cases {
         let function = case["function"].as_str().unwrap();
-        let args = case["args"].as_array().unwrap();
+        let args = case["args"].as_array().map(Vec::as_slice).unwrap_or(&[]);
         let want_error = case.get("error").and_then(Value::as_str);
         let (got, got_error) = call(function, args);
         assert_eq!(got_error, want_error, "{function} {args:?}");
         if want_error.is_none() {
-            assert_eq!(got, case["want"], "{function} {args:?}");
+            if matches!(
+                function,
+                "geo.distance_km" | "geo.distance_miles" | "geo.bearing"
+            ) {
+                if let Some(want_f) = case["want"].as_f64() {
+                    let got_f = got
+                        .as_f64()
+                        .unwrap_or_else(|| panic!("{function} {args:?}: got {got}, want {want_f}"));
+                    assert!(
+                        (got_f - want_f).abs() <= 1e-6,
+                        "{function} {args:?}: got {got_f}, want {want_f}"
+                    );
+                } else {
+                    assert_eq!(got, case["want"], "{function} {args:?}");
+                }
+            } else {
+                assert_eq!(got, case["want"], "{function} {args:?}");
+            }
         }
         checked += 1;
     }
-    assert!(checked > 2900, "only {checked} cases");
+    assert!(checked > 4000, "only {checked} cases");
 }
 
 fn str_arg(args: &[Value], index: usize) -> &str {
@@ -317,6 +334,142 @@ fn call(function: &str, args: &[Value]) -> (Value, Option<&'static str>) {
             search::groups(str_arg(args, 0))
                 .into_iter()
                 .map(|g| g.code)
+                .collect(),
+            None,
+        ),
+        "geo.neighbors" => (json!(geo::neighbors(str_arg(args, 0))), None),
+        "geo.shares_border" => (
+            json!(geo::shares_border(str_arg(args, 0), str_arg(args, 1))),
+            None,
+        ),
+        "geo.has_land_borders" => (json!(geo::has_land_borders(str_arg(args, 0))), None),
+        "geo.is_landlocked" => (json!(geo::is_landlocked(str_arg(args, 0))), None),
+        "geo.landlocked" => (json!(geo::landlocked()), None),
+        "geo.distance_km" => (
+            json!(geo::distance_km(str_arg(args, 0), str_arg(args, 1))),
+            None,
+        ),
+        "geo.distance_miles" => (
+            json!(geo::distance_miles(str_arg(args, 0), str_arg(args, 1))),
+            None,
+        ),
+        "geo.bearing" => (
+            json!(geo::bearing(str_arg(args, 0), str_arg(args, 1))),
+            None,
+        ),
+        "geo.nearest" => {
+            let coords = Coordinates {
+                latitude: args[0].as_f64().unwrap(),
+                longitude: args[1].as_f64().unwrap(),
+            };
+            (json!(geo::nearest(coords).map(|(c, _)| c.alpha2)), None)
+        }
+        "historic.by_code" => (
+            json!(historic::by_code(str_arg(args, 0)).map(|h| h.code)),
+            None,
+        ),
+        "historic.by_former_alpha2" => (
+            historic::by_former_alpha2(str_arg(args, 0))
+                .map(|h| h.code)
+                .collect(),
+            None,
+        ),
+        "historic.by_successor" => (
+            historic::by_successor(str_arg(args, 0))
+                .map(|h| h.code)
+                .collect(),
+            None,
+        ),
+        "preferences.by_country" => (
+            json!(preferences::by_country(str_arg(args, 0)).map(|p| p.country)),
+            None,
+        ),
+        "preferences.is_weekend" => (
+            json!(preferences::is_weekend(str_arg(args, 0), date_arg(args, 1))),
+            None,
+        ),
+        "preferences.is_business_day" => (
+            json!(preferences::is_business_day(
+                str_arg(args, 0),
+                date_arg(args, 1)
+            )),
+            None,
+        ),
+        "preferences.next_business_day" => (
+            json!(preferences::next_business_day(str_arg(args, 0), date_arg(args, 1)).to_string()),
+            None,
+        ),
+        "preferences.add_business_days" => (
+            json!(
+                preferences::add_business_days(
+                    str_arg(args, 0),
+                    date_arg(args, 1),
+                    args[2].as_i64().unwrap() as i32
+                )
+                .to_string()
+            ),
+            None,
+        ),
+        "preferences.business_days_between" => (
+            json!(preferences::business_days_between(
+                str_arg(args, 0),
+                date_arg(args, 1),
+                date_arg(args, 2)
+            )),
+            None,
+        ),
+        "travel.by_country" => (
+            json!(travel::by_country(str_arg(args, 0)).map(|t| t.country)),
+            None,
+        ),
+        "travel.by_driving_side" => (
+            travel::by_driving_side(str_arg(args, 0))
+                .map(|t| t.country)
+                .collect(),
+            None,
+        ),
+        "travel.by_plug_type" => (
+            travel::by_plug_type(str_arg(args, 0))
+                .map(|t| t.country)
+                .collect(),
+            None,
+        ),
+        "travel.is_emergency_number" => (
+            json!(travel::is_emergency_number(
+                str_arg(args, 0),
+                str_arg(args, 1)
+            )),
+            None,
+        ),
+        "travel.electrical_supplies" => (
+            travel::electrical_supplies(str_arg(args, 0))
+                .iter()
+                .map(|s| json!([s.voltage, s.frequency]))
+                .collect(),
+            None,
+        ),
+        "travel.plug_details" => (
+            json!(travel::plug_details(str_arg(args, 0)).map(|p| p.plug_type.as_str())),
+            None,
+        ),
+        "travel.plug_description" => (
+            json!(travel::plug_description(str_arg(args, 0), str_arg(args, 1))),
+            None,
+        ),
+        "travel.socket_details" => (
+            match travel::socket_details(str_arg(args, 0)) {
+                Some(s) => json!({
+                    "accepts": s.accepts.iter().map(|p| p.as_str()).collect::<Vec<_>>(),
+                    "variant_dependent": s.variant_dependent.iter().map(|p| p.as_str()).collect::<Vec<_>>(),
+                }),
+                None => Value::Null,
+            },
+            None,
+        ),
+        "travel.plug_usages" => (
+            travel::plug_usages(str_arg(args, 0))
+                .iter()
+                .map(|u| json!([u.plug_type.as_str(), u.status.as_str()]))
                 .collect(),
             None,
         ),
