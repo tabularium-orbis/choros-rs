@@ -2,6 +2,7 @@
 //! historic, regional preferences, travel, phone, address, and name lookups from a pinned Choros data export.
 #![doc = ""]
 #![doc = include_str!("../README.md")]
+#![warn(missing_docs)]
 
 pub mod address;
 pub mod country;
@@ -55,11 +56,15 @@ pub use country::{Coordinates, Country};
 pub use currency::Currency;
 pub use group::{Category as GroupCategory, Group};
 pub use historic::Country as HistoricCountry;
-pub use holidays::{Calendar, Date, Holiday, HolidayStatus, HolidayType, NoCoverage, Weekday};
+pub use holidays::{
+    Calendar, Date, Holiday, HolidayStatus, HolidayType, NoCoverage, ParseDateError,
+    Source as HolidaySource, Weekday,
+};
 pub use locale::{
     CountryLanguage, Direction, InvalidTag, Language, LanguageScope, LanguageStatus, LanguageType,
     Script, Tag, WeightedTag,
 };
+pub use names::Entry as NameEntry;
 pub use phone::{
     InvalidNumber, Metadata as PhoneMetadata, Number as PhoneNumber, Type as PhoneType,
 };
@@ -74,5 +79,5 @@ pub use travel::{
     PlugVariant, SocketInfo,
 };
 
-/// The Choros release that the bundled data comes from, such as `v1.20261229.1`.
+/// The Choros release that the bundled data comes from, such as `v1.20261230.1`.
 pub const DATA_VERSION: &str = generated::DATA_VERSION;

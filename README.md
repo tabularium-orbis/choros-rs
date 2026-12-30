@@ -9,9 +9,11 @@
 
 <h1 align="center">Choros for Rust</h1>
 
-An experimental Rust implementation using a pinned Choros data export. It
-provides offline country, currency, subdivision, holiday, timezone and localized-name lookups
-with no runtime dependencies.
+A zero-dependency Rust library built from a pinned Choros data export. It
+provides offline lookups across 15 catalogs — countries, currencies,
+subdivisions, holidays, timezones, localized names, groups, locales, search,
+geography, historic codes, regional preferences, travel, phone numbers, and
+postal addresses — backed by static tables with zero initialization overhead.
 
 ## Installation
 
@@ -134,7 +136,7 @@ release. `data/choros-data.sha256` pins the release archive by checksum, and
 To move to another release and rebuild the tables, run from the repository root:
 
 ```sh
-scripts/update-data.sh v1.20261229.0
+scripts/update-data.sh v1.20261230.1
 cargo run -p choros-gen
 ```
 

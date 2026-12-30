@@ -28,10 +28,15 @@ impl Error for InvalidTag {}
 
 /// Official status of a language within a country from Unicode CLDR `territoryInfo`.
 #[derive(Clone, Copy, Debug, Eq, PartialEq, Hash)]
+#[non_exhaustive]
 pub enum LanguageStatus {
+    /// Nationwide de jure official language.
     Official,
+    /// Nationwide de facto official language.
     DeFactoOfficial,
+    /// Official language in a specific region or subdivision.
     OfficialRegional,
+    /// Spoken language without official status in CLDR.
     Unofficial,
 }
 
@@ -49,19 +54,29 @@ pub struct CountryLanguage {
 
 /// ISO 639-3 scope classification.
 #[derive(Clone, Copy, Debug, Eq, PartialEq, Hash)]
+#[non_exhaustive]
 pub enum LanguageScope {
+    /// Single individual language.
     Individual,
+    /// Macrolanguage encompassing multiple closely related individual languages.
     Macrolanguage,
+    /// Special ISO 639-3 code (such as `und` or `mul`).
     Special,
 }
 
 /// ISO 639-3 language type classification.
 #[derive(Clone, Copy, Debug, Eq, PartialEq, Hash)]
+#[non_exhaustive]
 pub enum LanguageType {
+    /// Living language with native speakers.
     Living,
+    /// Extinct language in recent times.
     Extinct,
+    /// Historical language distinct from any modern descendant.
     Historical,
+    /// Constructed language (such as Esperanto).
     Constructed,
+    /// Special ISO 639-3 classification.
     Special,
 }
 
@@ -88,7 +103,9 @@ pub struct Language {
 /// Primary text layout direction of a writing script.
 #[derive(Clone, Copy, Debug, Eq, PartialEq, Hash)]
 pub enum Direction {
+    /// Left-to-right text direction.
     Ltr,
+    /// Right-to-left text direction.
     Rtl,
 }
 
@@ -126,18 +143,26 @@ impl Script {
 /// A parsed BCP 47 language tag (such as `"pt-Latn-BR"` or `"es-419"`).
 #[derive(Clone, Debug, Default, Eq, PartialEq)]
 pub struct Tag {
+    /// Primary ISO 639 language subtag (lowercase).
     pub language: String,
+    /// Optional ISO 15924 script subtag (Title Case, e.g. `"Latn"`).
     pub script: Option<String>,
+    /// Optional ISO 3166-1 alpha-2 region subtag (uppercase, e.g. `"BR"`).
     pub region: Option<String>,
+    /// Optional UN M49 three-digit region subtag (e.g. `"419"`).
     pub region_m49: Option<String>,
+    /// Registered BCP 47 variant subtags.
     pub variants: Vec<String>,
 }
 
 /// A weighted entry parsed from an HTTP `Accept-Language` header.
 #[derive(Clone, Debug, PartialEq)]
 pub struct WeightedTag {
+    /// Parsed BCP 47 tag, or `None` when [`Self::wildcard`] is `true`.
     pub tag: Option<Tag>,
+    /// Quality weight (`q` parameter) in `[0.0, 1.0]`.
     pub quality: f64,
+    /// Whether this entry represents the `*` wildcard range.
     pub wildcard: bool,
 }
 
