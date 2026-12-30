@@ -89,10 +89,10 @@ CLDR speaker demographics (`by_language`, `by_script`, `likely_script`,
 (`parse_bcp47`, `parse_accept_language`, `match_accept_language`).
 
 The `search` module provides ranked, typo-tolerant lookup across countries,
-currencies, IANA timezones, languages, scripts, and groups (`countries`,
-`currencies`, `timezones`, `languages`, `scripts`, and `groups`), combining exact
+currencies, subdivisions, IANA timezones, languages, scripts, and groups (`countries`,
+`currencies`, `subdivisions`, `timezones`, `languages`, `scripts`, and `groups`), combining exact
 identifier, symbol, TLD, flag, and calling-code precedence with multilingual text
-matching across all bundled CLDR locales.
+matching across all bundled CLDR locales and `libaddressinput` subdivision names.
 
 The `geo` module provides land-border adjacency (`neighbors`, `neighbor_countries`,
 `shares_border`, `has_land_borders`), landlocked classification (`is_landlocked`,
@@ -120,6 +120,12 @@ formatting across 243 territories (`by_country`, `validate_national`, `validate_
 `classify`, `format_e164`, `format_national`, `format_international`, `format_dialing`,
 `parse_e164`, `parse_e164_candidates`, `parse`, `parse_with_extension`, `format_rfc3966`).
 
+The `address` module provides Google Address Data Service (`libaddressinput`) postal
+address templates, required/uppercase field rules, postal code and subdivision-prefix
+validation, and line rendering (`all`, `by_country`, `requires_field`, `subdivisions`,
+`by_subdivision`, `validate_postal_code`, `validate_subdivision_postal_code`, `render`,
+`render_latin`, `validate`).
+
 ## Data generation
 
 The files in `data/` come from a [Choros](https://github.com/tabularium-orbis/choros)
@@ -142,8 +148,9 @@ so the `choros` crate has no dependencies and builds without network access.
 ## Licensing
 
 Choros-authored Rust code and data are licensed under Apache-2.0. The
-generated country, currency and subdivision tables and the export files in `data/`
-contain `iso-codes` data under LGPL-2.1-or-later and Unicode CLDR data under
-Unicode-3.0. The package metadata declares all three licenses. See
-`LICENSES/`, `data/data-licenses.md` and `data/manifest.json` for license and
+generated tables and export files in `data/` contain `iso-codes` data under
+LGPL-2.1-or-later, Unicode CLDR data under Unicode-3.0, and Google Address Data
+Service (`libaddressinput`) metadata under CC BY 4.0 (normalized and adapted by
+Choros). The package metadata declares all four licenses. See `LICENSES/`,
+`NOTICE`, `data/data-licenses.md` and `data/manifest.json` for license and
 provenance details.

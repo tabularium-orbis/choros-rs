@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "data_version": "v1.20261230.0",
+ "data_version": "v1.20261230.1",
  "upstream": {
   "source_releases": {
    "cldr-json": "49.0.0",
@@ -22,6 +22,10 @@
    "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff",
    "size": 10280
   },
+  "LICENSES/CC-BY-4.0.txt": {
+   "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+   "size": 18657
+  },
   "LICENSES/LGPL-2.1-or-later.txt": {
    "sha256": "5749785c8bdefafcb5d798270ed0a967036fe2ca63dcedade1627565dfef81d2",
    "size": 26001
@@ -34,9 +38,13 @@
    "sha256": "3331b72b993c5c8aa2c9d3d00c3028c3b582bc25d29830c52dc6e87f03b34a97",
    "size": 30
   },
+  "address.json": {
+   "sha256": "7f30a9ecf0013762d7bebfa56dc362aad7a82409cb7e98f74c5d9b7a22966fdd",
+   "size": 275215
+  },
   "conformance.json": {
-   "sha256": "b5fea0519b429f5684184a8f263234b89293a739d3fcdea21a868360838eb6d4",
-   "size": 557186
+   "sha256": "99b3e8bb3a78217daa4247949e103921c03d400f2c6313be1b1fa0d296ee7d4f",
+   "size": 578136
   },
   "countries.json": {
    "sha256": "2059a235daca21c780d0aa73a9258f353cc2eb62ce4aaf014ed7c47da75648d1",
@@ -47,8 +55,8 @@
    "size": 24864
   },
   "docs/data-licenses.md": {
-   "sha256": "3c56748b9350c3077ed4210aa7efbd668ab6774ac2b3c9d20c8c7b67d4877b51",
-   "size": 10262
+   "sha256": "ac53b60a71014503e9c154609fcae7bce37a56ad732bfa8b7742a72980b82681",
+   "size": 10348
   },
   "geo.json": {
    "sha256": "1906be00b78746c10ecc5164750cce28db1d29271ba5df3326c57c83b8e274b6",

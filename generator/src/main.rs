@@ -28,6 +28,7 @@ const HISTORIC_OUTPUT: &str = "src/generated_historic.rs";
 const PREFERENCES_OUTPUT: &str = "src/generated_preferences.rs";
 const TRAVEL_OUTPUT: &str = "src/generated_travel.rs";
 const PHONE_OUTPUT: &str = "src/generated_phone.rs";
+const ADDRESS_OUTPUT: &str = "src/generated_address.rs";
 const NAMES_OUTPUT: &str = "src/generated_names.rs";
 const SEARCH_OUTPUT: &str = "src/generated_search.rs";
 
@@ -69,6 +70,7 @@ fn run() -> Result<()> {
         (PREFERENCES_OUTPUT, generate_preferences(&export)?),
         (TRAVEL_OUTPUT, generate_travel(&export)?),
         (PHONE_OUTPUT, generate_phone(&export)?),
+        (ADDRESS_OUTPUT, generate_address(&export)?),
         (NAMES_OUTPUT, generate_names(&export.names)?),
         (SEARCH_OUTPUT, generate_search(&export)?),
     ];
@@ -105,6 +107,7 @@ struct Export {
     preferences: Vec<Value>,
     travel: Value,
     phone: Vec<Value>,
+    address: Value,
     names: Value,
 }
 
@@ -132,6 +135,7 @@ impl Export {
             preferences: records(&dir, &manifest, "preferences.json")?,
             travel: json_file(&dir, &manifest, "travel.json")?,
             phone: records(&dir, &manifest, "phone.json")?,
+            address: json_file(&dir, &manifest, "address.json")?,
             names: json_file(&dir, &manifest, "names.json")?,
         })
     }
@@ -1211,6 +1215,71 @@ fn generate_search(export: &Export) -> Result<String> {
         &group_labels,
     )?;
 
+    // Subdivisions (ISO 3166-2 + libaddressinput native/Latin names)
+    let mut addr_sub_extras: BTreeMap<String, Vec<String>> = BTreeMap::new();
+    if let Some(subs_map) = export.address["subdivisions"].as_object() {
+        for list_val in subs_map.values() {
+            if let Some(list) = list_val.as_array() {
+                for item in list {
+                    if let Some(code) = optional(item, "code")? {
+                        if !code.is_empty() {
+                            let entry = addr_sub_extras.entry(code.to_owned()).or_default();
+                            if let Some(name) = optional(item, "name")? {
+                                if !name.is_empty() {
+                                    entry.push(name.to_owned());
+                                }
+                            }
+                            if let Some(latin) = optional(item, "latin_name")? {
+                                if !latin.is_empty() {
+                                    entry.push(latin.to_owned());
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    let mut sub_labels: Vec<BTreeSet<String>> = vec![BTreeSet::new(); export.subdivisions.len()];
+    let mut sub_country_ranges: BTreeMap<String, (usize, usize)> = BTreeMap::new();
+    for (idx, sub) in export.subdivisions.iter().enumerate() {
+        let code = required(sub, "code")?;
+        let country = required(sub, "country")?;
+        let name = required(sub, "name")?;
+        sub_country_ranges
+            .entry(country.to_owned())
+            .and_modify(|r| r.1 = idx + 1)
+            .or_insert((idx, idx + 1));
+        add_word(&mut sub_labels[idx], name);
+        if let Some((before, rest)) = name.split_once('[') {
+            add_word(&mut sub_labels[idx], before);
+            if let Some((alt, _)) = rest.split_once(']') {
+                add_word(&mut sub_labels[idx], alt);
+            }
+        }
+        if let Some((before, _)) = name.split_once(',') {
+            add_word(&mut sub_labels[idx], before);
+        }
+        if let Some(extras) = addr_sub_extras.get(code) {
+            for extra in extras {
+                add_word(&mut sub_labels[idx], extra);
+            }
+        }
+    }
+    write_label_slab(
+        &mut out,
+        "SUBDIVISION_LABELS",
+        "SUBDIVISION_LABEL_RANGES",
+        &sub_labels,
+    )?;
+    out.push_str(
+        "\npub(crate) static SUBDIVISION_COUNTRY_RANGES: &[(&str, (usize, usize))] = &[\n",
+    );
+    for (cc, (start, end)) in sub_country_ranges {
+        writeln!(out, "    ({}, ({start}, {end})),", literal(&cc))?;
+    }
+    out.push_str("];\n");
+
     Ok(out)
 }
 
@@ -2237,6 +2306,236 @@ fn generate_phone(export: &Export) -> Result<String> {
     Ok(out)
 }
 
+fn rust_address_field(token: &str) -> Result<&'static str> {
+    match token {
+        "N" => Ok("Field::Name"),
+        "O" => Ok("Field::Organization"),
+        "A" => Ok("Field::Street"),
+        "D" => Ok("Field::DependentLocality"),
+        "C" => Ok("Field::City"),
+        "S" => Ok("Field::State"),
+        "Z" => Ok("Field::PostalCode"),
+        "X" => Ok("Field::SortingCode"),
+        _ => Err(format!("unknown address field token {token:?}").into()),
+    }
+}
+
+fn validate_postal_pattern(pattern: &str) -> Result<()> {
+    let bytes = pattern.as_bytes();
+    let mut i = 0usize;
+    let mut depth = 0usize;
+    while i < bytes.len() {
+        match bytes[i] {
+            b'0'..=b'9' | b'A'..=b'Z' | b' ' | b'-' | b'|' | b'?' | b'^' | b'$' => i += 1,
+            b'\\' => {
+                if i + 1 >= bytes.len() || !matches!(bytes[i + 1], b'd' | b'b' | b'-') {
+                    return Err(format!("unsupported escape in postal pattern {pattern:?}").into());
+                }
+                i += 2;
+            }
+            b'(' => {
+                if i + 2 < bytes.len() && bytes[i + 1] == b'?' && bytes[i + 2] == b':' {
+                    depth += 1;
+                    i += 3;
+                } else {
+                    depth += 1;
+                    i += 1;
+                }
+            }
+            b')' => {
+                if depth == 0 {
+                    return Err(format!("unbalanced ')' in postal pattern {pattern:?}").into());
+                }
+                depth -= 1;
+                i += 1;
+            }
+            b'[' => {
+                i += 1;
+                let start = i;
+                while i < bytes.len() && bytes[i] != b']' {
+                    if bytes[i] == b'\\' {
+                        if i + 1 >= bytes.len() || !matches!(bytes[i + 1], b'd' | b'-') {
+                            return Err(format!(
+                                "unsupported escape in postal char class {pattern:?}"
+                            )
+                            .into());
+                        }
+                        i += 2;
+                    } else if matches!(bytes[i], b'0'..=b'9' | b'A'..=b'Z' | b' ' | b'-' | b'|') {
+                        i += 1;
+                    } else {
+                        return Err(
+                            format!("unsupported char in postal char class {pattern:?}").into()
+                        );
+                    }
+                }
+                if i >= bytes.len() || i == start {
+                    return Err(
+                        format!("unterminated char class in postal pattern {pattern:?}").into(),
+                    );
+                }
+                i += 1;
+            }
+            b'{' => {
+                i += 1;
+                let start = i;
+                while i < bytes.len() && bytes[i].is_ascii_digit() {
+                    i += 1;
+                }
+                if i == start {
+                    return Err(format!("bad quantifier in postal pattern {pattern:?}").into());
+                }
+                if i < bytes.len() && bytes[i] == b',' {
+                    i += 1;
+                    let mstart = i;
+                    while i < bytes.len() && bytes[i].is_ascii_digit() {
+                        i += 1;
+                    }
+                    if i == mstart {
+                        return Err(
+                            format!("unbounded quantifier in postal pattern {pattern:?}").into(),
+                        );
+                    }
+                }
+                if i >= bytes.len() || bytes[i] != b'}' {
+                    return Err(
+                        format!("unterminated quantifier in postal pattern {pattern:?}").into(),
+                    );
+                }
+                i += 1;
+            }
+            _ => return Err(format!("unsupported syntax in postal pattern {pattern:?}").into()),
+        }
+    }
+    if depth != 0 {
+        return Err(format!("unbalanced '(' in postal pattern {pattern:?}").into());
+    }
+    Ok(())
+}
+
+fn generate_address(export: &Export) -> Result<String> {
+    let mut out = String::new();
+    writeln!(out, "// @generated by choros-gen; do not edit.")?;
+    writeln!(
+        out,
+        "// Source data: Choros data export {}.",
+        export.data_version
+    )?;
+    writeln!(
+        out,
+        "// Address metadata from Google Address Data Service (libaddressinput), licensed under CC BY 4.0; normalized and adapted by Choros.\n"
+    )?;
+    writeln!(
+        out,
+        "use crate::address::{{Field, Format, SubdivisionFormat}};\n"
+    )?;
+
+    let formats = export.address["formats"]
+        .as_array()
+        .ok_or("address.json: missing formats array")?;
+    out.push_str("pub(crate) static FORMATS: &[Format] = &[\n");
+    for f in formats {
+        let country = required(f, "country")?;
+        let tmpl = required(f, "template")?;
+        let opt_str = |key: &str| -> Result<String> {
+            Ok(match optional(f, key)? {
+                Some(s) if !s.is_empty() => format!("Some({})", literal(s)),
+                _ => "None".to_owned(),
+            })
+        };
+        let field_slice = |key: &str| -> Result<String> {
+            let mut items = Vec::new();
+            if let Some(arr) = f.get(key).and_then(Value::as_array) {
+                for item in arr {
+                    items
+                        .push(rust_address_field(item.as_str().ok_or_else(|| {
+                            format!("address.json: bad {key} in {country}")
+                        })?)?);
+                }
+            }
+            Ok(format!("&[{}]", items.join(", ")))
+        };
+        if let Some(pat) = optional(f, "postal_code_pattern")? {
+            if !pat.is_empty() {
+                validate_postal_pattern(pat)?;
+            }
+        }
+        writeln!(
+            out,
+            "    Format {{ country: {}, template: {}, latin_template: {}, required: {}, uppercase: {}, postal_code_pattern: {}, postal_code_example: {}, postal_code_type: {}, state_type: {}, locality_type: {}, sublocality_type: {} }},",
+            literal(country),
+            literal(tmpl),
+            opt_str("latin_template")?,
+            field_slice("required")?,
+            field_slice("uppercase")?,
+            opt_str("postal_code_pattern")?,
+            opt_str("postal_code_example")?,
+            opt_str("postal_code_type")?,
+            opt_str("state_type")?,
+            opt_str("locality_type")?,
+            opt_str("sublocality_type")?,
+        )?;
+    }
+    out.push_str("];\n\n");
+
+    let subs_obj = export.address["subdivisions"]
+        .as_object()
+        .ok_or("address.json: missing subdivisions object")?;
+    let sorted_subs: BTreeMap<&str, &Value> =
+        subs_obj.iter().map(|(k, v)| (k.as_str(), v)).collect();
+    let mut by_code: BTreeMap<String, (usize, usize)> = BTreeMap::new();
+
+    out.push_str(
+        "pub(crate) static SUBDIVISIONS_BY_COUNTRY: &[(&str, &[SubdivisionFormat])] = &[\n",
+    );
+    for (c_idx, (cc, val)) in sorted_subs.iter().enumerate() {
+        let arr = val
+            .as_array()
+            .ok_or_else(|| format!("address.json: subdivisions[{cc}] not an array"))?;
+        writeln!(out, "    ({}, &[", literal(cc))?;
+        for (s_idx, s) in arr.iter().enumerate() {
+            let country = required(s, "country")?;
+            let key = required(s, "key")?;
+            let opt_s = |k: &str| -> Result<String> {
+                Ok(match optional(s, k)? {
+                    Some(v) if !v.is_empty() => format!("Some({})", literal(v)),
+                    _ => "None".to_owned(),
+                })
+            };
+            if let Some(code) = optional(s, "code")? {
+                if !code.is_empty() {
+                    by_code.entry(code.to_owned()).or_insert((c_idx, s_idx));
+                }
+            }
+            if let Some(pat) = optional(s, "postal_code_pattern")? {
+                if !pat.is_empty() {
+                    validate_postal_pattern(pat)?;
+                }
+            }
+            writeln!(
+                out,
+                "        SubdivisionFormat {{ country: {}, key: {}, code: {}, name: {}, latin_name: {}, postal_code_pattern: {}, postal_code_example: {} }},",
+                literal(country),
+                literal(key),
+                opt_s("code")?,
+                opt_s("name")?,
+                opt_s("latin_name")?,
+                opt_s("postal_code_pattern")?,
+                opt_s("postal_code_example")?,
+            )?;
+        }
+        out.push_str("    ]),\n");
+    }
+    out.push_str("];\n\n");
+
+    out.push_str("pub(crate) static SUBDIVISION_BY_CODE: &[(&str, usize, usize)] = &[\n");
+    for (code, (c_idx, s_idx)) in by_code {
+        writeln!(out, "    ({}, {c_idx}, {s_idx}),", literal(&code))?;
+    }
+    out.push_str("];\n");
+    Ok(out)
+}
+
 /// Renders an array of strings. A missing field is an empty array.
 fn list(record: &Value, name: &str) -> Result<String> {
     let items = match record.get(name) {
@@ -2317,6 +2616,7 @@ mod tests {
             preferences: vec![],
             travel: json!({"countries": [], "plugs": [], "sockets": []}),
             phone: vec![],
+            address: json!({"formats": [], "subdivisions": {}}),
             names: json!({"locales": [], "countries": [], "regions": [], "groups": [], "currencies": [], "symbols": [], "languages": [], "scripts": [], "timezone_cities": [], "aliases": [], "parents": [], "native_countries": [], "native_languages": []}),
         }
     }

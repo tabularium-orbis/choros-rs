@@ -1,14 +1,17 @@
 //! Offline country, currency, subdivision, holiday, timezone, locale, geographic,
-//! historic, regional preferences, travel, phone, and name lookups from a pinned Choros data export.
+//! historic, regional preferences, travel, phone, address, and name lookups from a pinned Choros data export.
 #![doc = ""]
 #![doc = include_str!("../README.md")]
 
+pub mod address;
 pub mod country;
 pub mod currency;
 mod fold;
 pub mod geo;
 #[rustfmt::skip]
 mod generated;
+#[rustfmt::skip]
+mod generated_address;
 #[rustfmt::skip]
 mod generated_geo;
 #[rustfmt::skip]
@@ -44,6 +47,10 @@ pub mod subdivision;
 pub mod timezone;
 pub mod travel;
 
+pub use address::{
+    Field as AddressField, Format as AddressFormat, Input as AddressInput, Issue as AddressIssue,
+    IssueCode as AddressIssueCode, SubdivisionFormat as AddressSubdivisionFormat,
+};
 pub use country::{Coordinates, Country};
 pub use currency::Currency;
 pub use group::{Category as GroupCategory, Group};

@@ -1,14 +1,14 @@
 //! Zero-dependency, zero-allocation regular-expression matcher for bounded
-//! ASCII digit/character-class patterns used by `travel` and `phone`.
+//! ASCII digit/character-class patterns used by `travel`, `phone`, and `address`.
 //!
 //! Supported grammar (validated at generation time by `choros-gen`):
-//! - Literals (ASCII bytes)
-//! - `\d` (ASCII digit `0..=9`)
-//! - Character classes `[...]` with literal bytes and `a-b` ranges
+//! - Literals (ASCII bytes) and escaped literals (e.g. `\-`)
+//! - `\d` (ASCII digit `0..=9`), both standalone and inside `[...]`
+//! - Character classes `[...]` with literal bytes, `\d`, `\-`, and `a-b` ranges
 //! - Non-capturing groups `(?:...)` and capturing groups `(...)` (up to 9)
 //! - Alternation `|`
 //! - Quantifiers `?`, `{m}`, `{m,n}` (greedy, leftmost-first)
-//! - End anchor `$`
+//! - Anchors `^`, `$`, and ASCII word boundary `\b`
 
 /// Captured submatch byte offsets from a pattern match.
 #[derive(Clone, Copy, Debug, Default, Eq, PartialEq)]
@@ -232,20 +232,66 @@ fn parse_quantifier(pat: &[u8], pos: usize, end: usize) -> (usize, usize, usize)
     }
 }
 
+fn is_word_byte(b: u8) -> bool {
+    b.is_ascii_alphanumeric() || b == b'_'
+}
+
 fn byte_matches_atom(pat: &[u8], atom_start: usize, atom_end: usize, ch: u8) -> bool {
-    if pat[atom_start] == b'\\' && atom_start + 1 < atom_end && pat[atom_start + 1] == b'd' {
-        return ch.is_ascii_digit();
+    if pat[atom_start] == b'\\' && atom_start + 1 < atom_end {
+        return match pat[atom_start + 1] {
+            b'd' => ch.is_ascii_digit(),
+            other => ch == other,
+        };
     }
     if pat[atom_start] == b'[' {
         let mut j = atom_start + 1;
         while j < atom_end && pat[j] != b']' {
+            if pat[j] == b'\\' && j + 1 < atom_end && pat[j + 1] != b']' {
+                if pat[j + 1] == b'd' {
+                    if ch.is_ascii_digit() {
+                        return true;
+                    }
+                    j += 2;
+                    continue;
+                }
+                let item = pat[j + 1];
+                if j + 3 < atom_end && pat[j + 2] == b'-' && pat[j + 3] != b']' {
+                    let hi = if pat[j + 3] == b'\\' && j + 4 < atom_end && pat[j + 4] != b']' {
+                        let v = pat[j + 4];
+                        j += 5;
+                        v
+                    } else {
+                        let v = pat[j + 3];
+                        j += 4;
+                        v
+                    };
+                    if ch >= item && ch <= hi {
+                        return true;
+                    }
+                } else {
+                    if ch == item {
+                        return true;
+                    }
+                    j += 2;
+                }
+                continue;
+            }
+            let item = pat[j];
             if j + 2 < atom_end && pat[j + 1] == b'-' && pat[j + 2] != b']' {
-                if ch >= pat[j] && ch <= pat[j + 2] {
+                let hi = if pat[j + 2] == b'\\' && j + 3 < atom_end && pat[j + 3] != b']' {
+                    let v = pat[j + 3];
+                    j += 4;
+                    v
+                } else {
+                    let v = pat[j + 2];
+                    j += 3;
+                    v
+                };
+                if ch >= item && ch <= hi {
                     return true;
                 }
-                j += 3;
             } else {
-                if ch == pat[j] {
+                if ch == item {
                     return true;
                 }
                 j += 1;
@@ -422,11 +468,27 @@ fn match_chain(
         return run_cont(pat, cont, input, pos, full, caps);
     }
 
+    if pat[start] == b'^' {
+        if pos != 0 {
+            return false;
+        }
+        return match_chain(pat, start + 1, end, cont, input, pos, full, caps);
+    }
+
     if pat[start] == b'$' {
         if pos != input.len() {
             return false;
         }
         return match_chain(pat, start + 1, end, cont, input, pos, full, caps);
+    }
+
+    if pat[start] == b'\\' && start + 1 < end && pat[start + 1] == b'b' {
+        let left = pos > 0 && is_word_byte(input[pos - 1]);
+        let right = pos < input.len() && is_word_byte(input[pos]);
+        if left == right {
+            return false;
+        }
+        return match_chain(pat, start + 2, end, cont, input, pos, full, caps);
     }
 
     if pat[start] == b'(' {
@@ -471,7 +533,11 @@ fn match_chain(
     } else if pat[start] == b'[' {
         let mut j = start + 1;
         while j < end && pat[j] != b']' {
-            j += 1;
+            if pat[j] == b'\\' && j + 1 < end {
+                j += 2;
+            } else {
+                j += 1;
+            }
         }
         (j + 1).min(end)
     } else {
@@ -529,5 +595,19 @@ mod tests {
         let ag2 = find_prefix(r"([457]\d{6})$|1", "12684641234").unwrap();
         assert_eq!(ag2.end, 1);
         assert!(!ag2.has_any_group());
+
+        // Postal constructs: \d inside [...], word boundaries \b, and escaped dash \-.
+        assert!(match_full(r"SW\d[\dA-Z]? ?\d[A-Z]{2}", "SW1A 1AA"));
+        assert!(match_full(r"SW\d[\dA-Z]? ?\d[A-Z]{2}", "SW19 5AE"));
+        assert!(match_prefix(
+            r"(?:^|\b)(?:1[0-2]|[1-9])\d{2}(?:$|\b)",
+            "1000"
+        ));
+        assert!(!match_prefix(
+            r"(?:^|\b)(?:1[0-2]|[1-9])\d{2}(?:$|\b)",
+            "10000"
+        ));
+        assert!(match_full(r"(96799)(?:[ \-](\d{4}))?", "96799-1234"));
+        assert!(match_full(r"(96799)(?:[ \-](\d{4}))?", "96799 1234"));
     }
 }
