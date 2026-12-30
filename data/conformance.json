@@ -35267,6 +35267,2802 @@
   ]
  },
  {
+  "function": "phone.by_country",
+  "args": [
+   ""
+  ],
+  "want": null
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   " "
+  ],
+  "want": null
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   "ß"
+  ],
+  "want": null
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   "ıN"
+  ],
+  "want": null
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   "ıNR"
+  ],
+  "want": null
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   "ſE"
+  ],
+  "want": null
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   "Z"
+  ],
+  "want": null
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   "ZZ"
+  ],
+  "want": null
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   "ZZZ"
+  ],
+  "want": null
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   "ZZ-ZZ"
+  ],
+  "want": null
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   "BR"
+  ],
+  "want": "BR"
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   "br"
+  ],
+  "want": "BR"
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   " BR\t"
+  ],
+  "want": "BR"
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   "BRX"
+  ],
+  "want": null
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   "US"
+  ],
+  "want": "US"
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   "us"
+  ],
+  "want": "US"
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   " US\t"
+  ],
+  "want": "US"
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   "USX"
+  ],
+  "want": null
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   "GB"
+  ],
+  "want": "GB"
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   "gb"
+  ],
+  "want": "GB"
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   " GB\t"
+  ],
+  "want": "GB"
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   "GBX"
+  ],
+  "want": null
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   "AR"
+  ],
+  "want": "AR"
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   "ar"
+  ],
+  "want": "AR"
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   " AR\t"
+  ],
+  "want": "AR"
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   "ARX"
+  ],
+  "want": null
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   "BY"
+  ],
+  "want": "BY"
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   "by"
+  ],
+  "want": "BY"
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   " BY\t"
+  ],
+  "want": "BY"
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   "BYX"
+  ],
+  "want": null
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   "JP"
+  ],
+  "want": "JP"
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   "jp"
+  ],
+  "want": "JP"
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   " JP\t"
+  ],
+  "want": "JP"
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   "JPX"
+  ],
+  "want": null
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   "DE"
+  ],
+  "want": "DE"
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   "de"
+  ],
+  "want": "DE"
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   " DE\t"
+  ],
+  "want": "DE"
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   "DEX"
+  ],
+  "want": null
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   "CA"
+  ],
+  "want": "CA"
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   "ca"
+  ],
+  "want": "CA"
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   " CA\t"
+  ],
+  "want": "CA"
+ },
+ {
+  "function": "phone.by_country",
+  "args": [
+   "CAX"
+  ],
+  "want": null
+ },
+ {
+  "function": "phone.validate_national",
+  "args": [
+   "BR",
+   "11961234567"
+  ],
+  "want": true
+ },
+ {
+  "function": "phone.classify",
+  "args": [
+   "BR",
+   "11961234567"
+  ],
+  "want": "mobile"
+ },
+ {
+  "function": "phone.format_e164",
+  "args": [
+   "BR",
+   "11961234567"
+  ],
+  "want": "+5511961234567"
+ },
+ {
+  "function": "phone.format_national",
+  "args": [
+   "BR",
+   "11961234567"
+  ],
+  "want": "(11) 96123-4567"
+ },
+ {
+  "function": "phone.format_international",
+  "args": [
+   "BR",
+   "11961234567"
+  ],
+  "want": "+55 11 96123-4567"
+ },
+ {
+  "function": "phone.validate_national",
+  "args": [
+   "br",
+   "011 96123-4567"
+  ],
+  "want": true
+ },
+ {
+  "function": "phone.classify",
+  "args": [
+   "br",
+   "011 96123-4567"
+  ],
+  "want": "mobile"
+ },
+ {
+  "function": "phone.format_e164",
+  "args": [
+   "br",
+   "011 96123-4567"
+  ],
+  "want": "+5511961234567"
+ },
+ {
+  "function": "phone.format_national",
+  "args": [
+   "br",
+   "011 96123-4567"
+  ],
+  "want": "(11) 96123-4567"
+ },
+ {
+  "function": "phone.format_international",
+  "args": [
+   "br",
+   "011 96123-4567"
+  ],
+  "want": "+55 11 96123-4567"
+ },
+ {
+  "function": "phone.validate_national",
+  "args": [
+   "BR",
+   "1134567890"
+  ],
+  "want": true
+ },
+ {
+  "function": "phone.classify",
+  "args": [
+   "BR",
+   "1134567890"
+  ],
+  "want": "fixed_line"
+ },
+ {
+  "function": "phone.format_e164",
+  "args": [
+   "BR",
+   "1134567890"
+  ],
+  "want": "+551134567890"
+ },
+ {
+  "function": "phone.format_national",
+  "args": [
+   "BR",
+   "1134567890"
+  ],
+  "want": "(11) 3456-7890"
+ },
+ {
+  "function": "phone.format_international",
+  "args": [
+   "BR",
+   "1134567890"
+  ],
+  "want": "+55 11 3456-7890"
+ },
+ {
+  "function": "phone.validate_national",
+  "args": [
+   "BR",
+   "8001234567"
+  ],
+  "want": true
+ },
+ {
+  "function": "phone.classify",
+  "args": [
+   "BR",
+   "8001234567"
+  ],
+  "want": "toll_free"
+ },
+ {
+  "function": "phone.format_e164",
+  "args": [
+   "BR",
+   "8001234567"
+  ],
+  "want": "+558001234567"
+ },
+ {
+  "function": "phone.format_national",
+  "args": [
+   "BR",
+   "8001234567"
+  ],
+  "want": "0800 123 4567"
+ },
+ {
+  "function": "phone.format_international",
+  "args": [
+   "BR",
+   "8001234567"
+  ],
+  "want": "+55 800 123 4567"
+ },
+ {
+  "function": "phone.validate_national",
+  "args": [
+   "BR",
+   "01511961234567"
+  ],
+  "want": true
+ },
+ {
+  "function": "phone.classify",
+  "args": [
+   "BR",
+   "01511961234567"
+  ],
+  "want": "mobile"
+ },
+ {
+  "function": "phone.format_e164",
+  "args": [
+   "BR",
+   "01511961234567"
+  ],
+  "want": "+5511961234567"
+ },
+ {
+  "function": "phone.format_national",
+  "args": [
+   "BR",
+   "01511961234567"
+  ],
+  "want": "(11) 96123-4567"
+ },
+ {
+  "function": "phone.format_international",
+  "args": [
+   "BR",
+   "01511961234567"
+  ],
+  "want": "+55 11 96123-4567"
+ },
+ {
+  "function": "phone.validate_national",
+  "args": [
+   "BR",
+   "123"
+  ],
+  "want": false
+ },
+ {
+  "function": "phone.classify",
+  "args": [
+   "BR",
+   "123"
+  ],
+  "want": ""
+ },
+ {
+  "function": "phone.format_e164",
+  "args": [
+   "BR",
+   "123"
+  ],
+  "want": null
+ },
+ {
+  "function": "phone.format_national",
+  "args": [
+   "BR",
+   "123"
+  ],
+  "want": null
+ },
+ {
+  "function": "phone.format_international",
+  "args": [
+   "BR",
+   "123"
+  ],
+  "want": null
+ },
+ {
+  "function": "phone.validate_national",
+  "args": [
+   "US",
+   "6502530000"
+  ],
+  "want": true
+ },
+ {
+  "function": "phone.classify",
+  "args": [
+   "US",
+   "6502530000"
+  ],
+  "want": "fixed_or_mobile"
+ },
+ {
+  "function": "phone.format_e164",
+  "args": [
+   "US",
+   "6502530000"
+  ],
+  "want": "+16502530000"
+ },
+ {
+  "function": "phone.format_national",
+  "args": [
+   "US",
+   "6502530000"
+  ],
+  "want": "(650) 253-0000"
+ },
+ {
+  "function": "phone.format_international",
+  "args": [
+   "US",
+   "6502530000"
+  ],
+  "want": "+1 650-253-0000"
+ },
+ {
+  "function": "phone.validate_national",
+  "args": [
+   "US",
+   "1-650-253-0000"
+  ],
+  "want": true
+ },
+ {
+  "function": "phone.classify",
+  "args": [
+   "US",
+   "1-650-253-0000"
+  ],
+  "want": "fixed_or_mobile"
+ },
+ {
+  "function": "phone.format_e164",
+  "args": [
+   "US",
+   "1-650-253-0000"
+  ],
+  "want": "+16502530000"
+ },
+ {
+  "function": "phone.format_national",
+  "args": [
+   "US",
+   "1-650-253-0000"
+  ],
+  "want": "(650) 253-0000"
+ },
+ {
+  "function": "phone.format_international",
+  "args": [
+   "US",
+   "1-650-253-0000"
+  ],
+  "want": "+1 650-253-0000"
+ },
+ {
+  "function": "phone.validate_national",
+  "args": [
+   "US",
+   "8005551234"
+  ],
+  "want": true
+ },
+ {
+  "function": "phone.classify",
+  "args": [
+   "US",
+   "8005551234"
+  ],
+  "want": "toll_free"
+ },
+ {
+  "function": "phone.format_e164",
+  "args": [
+   "US",
+   "8005551234"
+  ],
+  "want": "+18005551234"
+ },
+ {
+  "function": "phone.format_national",
+  "args": [
+   "US",
+   "8005551234"
+  ],
+  "want": "(800) 555-1234"
+ },
+ {
+  "function": "phone.format_international",
+  "args": [
+   "US",
+   "8005551234"
+  ],
+  "want": "+1 800-555-1234"
+ },
+ {
+  "function": "phone.validate_national",
+  "args": [
+   "CA",
+   "5062345678"
+  ],
+  "want": true
+ },
+ {
+  "function": "phone.classify",
+  "args": [
+   "CA",
+   "5062345678"
+  ],
+  "want": "fixed_or_mobile"
+ },
+ {
+  "function": "phone.format_e164",
+  "args": [
+   "CA",
+   "5062345678"
+  ],
+  "want": "+15062345678"
+ },
+ {
+  "function": "phone.format_national",
+  "args": [
+   "CA",
+   "5062345678"
+  ],
+  "want": "(506) 234-5678"
+ },
+ {
+  "function": "phone.format_international",
+  "args": [
+   "CA",
+   "5062345678"
+  ],
+  "want": "+1 506-234-5678"
+ },
+ {
+  "function": "phone.validate_national",
+  "args": [
+   "GB",
+   "2079460958"
+  ],
+  "want": true
+ },
+ {
+  "function": "phone.classify",
+  "args": [
+   "GB",
+   "2079460958"
+  ],
+  "want": "fixed_line"
+ },
+ {
+  "function": "phone.format_e164",
+  "args": [
+   "GB",
+   "2079460958"
+  ],
+  "want": "+442079460958"
+ },
+ {
+  "function": "phone.format_national",
+  "args": [
+   "GB",
+   "2079460958"
+  ],
+  "want": "020 7946 0958"
+ },
+ {
+  "function": "phone.format_international",
+  "args": [
+   "GB",
+   "2079460958"
+  ],
+  "want": "+44 20 7946 0958"
+ },
+ {
+  "function": "phone.validate_national",
+  "args": [
+   " gb ",
+   "020 7946 0958"
+  ],
+  "want": true
+ },
+ {
+  "function": "phone.classify",
+  "args": [
+   " gb ",
+   "020 7946 0958"
+  ],
+  "want": "fixed_line"
+ },
+ {
+  "function": "phone.format_e164",
+  "args": [
+   " gb ",
+   "020 7946 0958"
+  ],
+  "want": "+442079460958"
+ },
+ {
+  "function": "phone.format_national",
+  "args": [
+   " gb ",
+   "020 7946 0958"
+  ],
+  "want": "020 7946 0958"
+ },
+ {
+  "function": "phone.format_international",
+  "args": [
+   " gb ",
+   "020 7946 0958"
+  ],
+  "want": "+44 20 7946 0958"
+ },
+ {
+  "function": "phone.validate_national",
+  "args": [
+   "GB",
+   "7400123456"
+  ],
+  "want": true
+ },
+ {
+  "function": "phone.classify",
+  "args": [
+   "GB",
+   "7400123456"
+  ],
+  "want": "mobile"
+ },
+ {
+  "function": "phone.format_e164",
+  "args": [
+   "GB",
+   "7400123456"
+  ],
+  "want": "+447400123456"
+ },
+ {
+  "function": "phone.format_national",
+  "args": [
+   "GB",
+   "7400123456"
+  ],
+  "want": "07400 123456"
+ },
+ {
+  "function": "phone.format_international",
+  "args": [
+   "GB",
+   "7400123456"
+  ],
+  "want": "+44 7400 123456"
+ },
+ {
+  "function": "phone.validate_national",
+  "args": [
+   "JP",
+   "312345678"
+  ],
+  "want": true
+ },
+ {
+  "function": "phone.classify",
+  "args": [
+   "JP",
+   "312345678"
+  ],
+  "want": "fixed_line"
+ },
+ {
+  "function": "phone.format_e164",
+  "args": [
+   "JP",
+   "312345678"
+  ],
+  "want": "+81312345678"
+ },
+ {
+  "function": "phone.format_national",
+  "args": [
+   "JP",
+   "312345678"
+  ],
+  "want": "03-1234-5678"
+ },
+ {
+  "function": "phone.format_international",
+  "args": [
+   "JP",
+   "312345678"
+  ],
+  "want": "+81 3-1234-5678"
+ },
+ {
+  "function": "phone.validate_national",
+  "args": [
+   "JP",
+   "9012345678"
+  ],
+  "want": true
+ },
+ {
+  "function": "phone.classify",
+  "args": [
+   "JP",
+   "9012345678"
+  ],
+  "want": "mobile"
+ },
+ {
+  "function": "phone.format_e164",
+  "args": [
+   "JP",
+   "9012345678"
+  ],
+  "want": "+819012345678"
+ },
+ {
+  "function": "phone.format_national",
+  "args": [
+   "JP",
+   "9012345678"
+  ],
+  "want": "090-1234-5678"
+ },
+ {
+  "function": "phone.format_international",
+  "args": [
+   "JP",
+   "9012345678"
+  ],
+  "want": "+81 90-1234-5678"
+ },
+ {
+  "function": "phone.validate_national",
+  "args": [
+   "FR",
+   "142685300"
+  ],
+  "want": true
+ },
+ {
+  "function": "phone.classify",
+  "args": [
+   "FR",
+   "142685300"
+  ],
+  "want": "fixed_line"
+ },
+ {
+  "function": "phone.format_e164",
+  "args": [
+   "FR",
+   "142685300"
+  ],
+  "want": "+33142685300"
+ },
+ {
+  "function": "phone.format_national",
+  "args": [
+   "FR",
+   "142685300"
+  ],
+  "want": "01 42 68 53 00"
+ },
+ {
+  "function": "phone.format_international",
+  "args": [
+   "FR",
+   "142685300"
+  ],
+  "want": "+33 1 42 68 53 00"
+ },
+ {
+  "function": "phone.validate_national",
+  "args": [
+   "PT",
+   "213456789"
+  ],
+  "want": true
+ },
+ {
+  "function": "phone.classify",
+  "args": [
+   "PT",
+   "213456789"
+  ],
+  "want": "fixed_line"
+ },
+ {
+  "function": "phone.format_e164",
+  "args": [
+   "PT",
+   "213456789"
+  ],
+  "want": "+351213456789"
+ },
+ {
+  "function": "phone.format_national",
+  "args": [
+   "PT",
+   "213456789"
+  ],
+  "want": "21 345 6789"
+ },
+ {
+  "function": "phone.format_international",
+  "args": [
+   "PT",
+   "213456789"
+  ],
+  "want": "+351 21 345 6789"
+ },
+ {
+  "function": "phone.validate_national",
+  "args": [
+   "AR",
+   "91123456789"
+  ],
+  "want": true
+ },
+ {
+  "function": "phone.classify",
+  "args": [
+   "AR",
+   "91123456789"
+  ],
+  "want": "mobile"
+ },
+ {
+  "function": "phone.format_e164",
+  "args": [
+   "AR",
+   "91123456789"
+  ],
+  "want": "+5491123456789"
+ },
+ {
+  "function": "phone.format_national",
+  "args": [
+   "AR",
+   "91123456789"
+  ],
+  "want": "011 15-2345-6789"
+ },
+ {
+  "function": "phone.format_international",
+  "args": [
+   "AR",
+   "91123456789"
+  ],
+  "want": "+54 9 11 2345-6789"
+ },
+ {
+  "function": "phone.validate_national",
+  "args": [
+   "AR",
+   "011 15-2345-6789"
+  ],
+  "want": true
+ },
+ {
+  "function": "phone.classify",
+  "args": [
+   "AR",
+   "011 15-2345-6789"
+  ],
+  "want": "mobile"
+ },
+ {
+  "function": "phone.format_e164",
+  "args": [
+   "AR",
+   "011 15-2345-6789"
+  ],
+  "want": "+5491123456789"
+ },
+ {
+  "function": "phone.format_national",
+  "args": [
+   "AR",
+   "011 15-2345-6789"
+  ],
+  "want": "011 15-2345-6789"
+ },
+ {
+  "function": "phone.format_international",
+  "args": [
+   "AR",
+   "011 15-2345-6789"
+  ],
+  "want": "+54 9 11 2345-6789"
+ },
+ {
+  "function": "phone.validate_national",
+  "args": [
+   "AR",
+   "1123456789"
+  ],
+  "want": true
+ },
+ {
+  "function": "phone.classify",
+  "args": [
+   "AR",
+   "1123456789"
+  ],
+  "want": "fixed_line"
+ },
+ {
+  "function": "phone.format_e164",
+  "args": [
+   "AR",
+   "1123456789"
+  ],
+  "want": "+541123456789"
+ },
+ {
+  "function": "phone.format_national",
+  "args": [
+   "AR",
+   "1123456789"
+  ],
+  "want": "011 2345-6789"
+ },
+ {
+  "function": "phone.format_international",
+  "args": [
+   "AR",
+   "1123456789"
+  ],
+  "want": "+54 11 2345-6789"
+ },
+ {
+  "function": "phone.validate_national",
+  "args": [
+   "BY",
+   "294911911"
+  ],
+  "want": true
+ },
+ {
+  "function": "phone.classify",
+  "args": [
+   "BY",
+   "294911911"
+  ],
+  "want": "mobile"
+ },
+ {
+  "function": "phone.format_e164",
+  "args": [
+   "BY",
+   "294911911"
+  ],
+  "want": "+375294911911"
+ },
+ {
+  "function": "phone.format_national",
+  "args": [
+   "BY",
+   "294911911"
+  ],
+  "want": "8 029 491-19-11"
+ },
+ {
+  "function": "phone.format_international",
+  "args": [
+   "BY",
+   "294911911"
+  ],
+  "want": "+375 29 491-19-11"
+ },
+ {
+  "function": "phone.validate_national",
+  "args": [
+   "BY",
+   "8 029 491-19-11"
+  ],
+  "want": true
+ },
+ {
+  "function": "phone.classify",
+  "args": [
+   "BY",
+   "8 029 491-19-11"
+  ],
+  "want": "mobile"
+ },
+ {
+  "function": "phone.format_e164",
+  "args": [
+   "BY",
+   "8 029 491-19-11"
+  ],
+  "want": "+375294911911"
+ },
+ {
+  "function": "phone.format_national",
+  "args": [
+   "BY",
+   "8 029 491-19-11"
+  ],
+  "want": "8 029 491-19-11"
+ },
+ {
+  "function": "phone.format_international",
+  "args": [
+   "BY",
+   "8 029 491-19-11"
+  ],
+  "want": "+375 29 491-19-11"
+ },
+ {
+  "function": "phone.validate_national",
+  "args": [
+   "BY",
+   "029 491 19 11"
+  ],
+  "want": true
+ },
+ {
+  "function": "phone.classify",
+  "args": [
+   "BY",
+   "029 491 19 11"
+  ],
+  "want": "mobile"
+ },
+ {
+  "function": "phone.format_e164",
+  "args": [
+   "BY",
+   "029 491 19 11"
+  ],
+  "want": "+375294911911"
+ },
+ {
+  "function": "phone.format_national",
+  "args": [
+   "BY",
+   "029 491 19 11"
+  ],
+  "want": "8 029 491-19-11"
+ },
+ {
+  "function": "phone.format_international",
+  "args": [
+   "BY",
+   "029 491 19 11"
+  ],
+  "want": "+375 29 491-19-11"
+ },
+ {
+  "function": "phone.validate_national",
+  "args": [
+   "DE",
+   "2123456789012"
+  ],
+  "want": true
+ },
+ {
+  "function": "phone.classify",
+  "args": [
+   "DE",
+   "2123456789012"
+  ],
+  "want": "fixed_line"
+ },
+ {
+  "function": "phone.format_e164",
+  "args": [
+   "DE",
+   "2123456789012"
+  ],
+  "want": "+492123456789012"
+ },
+ {
+  "function": "phone.format_national",
+  "args": [
+   "DE",
+   "2123456789012"
+  ],
+  "want": "0212 3456789012"
+ },
+ {
+  "function": "phone.format_international",
+  "args": [
+   "DE",
+   "2123456789012"
+  ],
+  "want": "+49 212 3456789012"
+ },
+ {
+  "function": "phone.validate_national",
+  "args": [
+   "DE",
+   "21234567890123"
+  ],
+  "want": true
+ },
+ {
+  "function": "phone.classify",
+  "args": [
+   "DE",
+   "21234567890123"
+  ],
+  "want": "fixed_line"
+ },
+ {
+  "function": "phone.format_e164",
+  "args": [
+   "DE",
+   "21234567890123"
+  ],
+  "want": null
+ },
+ {
+  "function": "phone.format_national",
+  "args": [
+   "DE",
+   "21234567890123"
+  ],
+  "want": "0212 34567890123"
+ },
+ {
+  "function": "phone.format_international",
+  "args": [
+   "DE",
+   "21234567890123"
+  ],
+  "want": null
+ },
+ {
+  "function": "phone.validate_national",
+  "args": [
+   "AG",
+   "4641234"
+  ],
+  "want": true
+ },
+ {
+  "function": "phone.classify",
+  "args": [
+   "AG",
+   "4641234"
+  ],
+  "want": "mobile"
+ },
+ {
+  "function": "phone.format_e164",
+  "args": [
+   "AG",
+   "4641234"
+  ],
+  "want": "+12684641234"
+ },
+ {
+  "function": "phone.format_national",
+  "args": [
+   "AG",
+   "4641234"
+  ],
+  "want": "(268) 464-1234"
+ },
+ {
+  "function": "phone.format_international",
+  "args": [
+   "AG",
+   "4641234"
+  ],
+  "want": "+1 268-464-1234"
+ },
+ {
+  "function": "phone.validate_national",
+  "args": [
+   "GG",
+   "7781123456"
+  ],
+  "want": true
+ },
+ {
+  "function": "phone.classify",
+  "args": [
+   "GG",
+   "7781123456"
+  ],
+  "want": "mobile"
+ },
+ {
+  "function": "phone.format_e164",
+  "args": [
+   "GG",
+   "7781123456"
+  ],
+  "want": "+447781123456"
+ },
+ {
+  "function": "phone.format_national",
+  "args": [
+   "GG",
+   "7781123456"
+  ],
+  "want": "07781 123456"
+ },
+ {
+  "function": "phone.format_international",
+  "args": [
+   "GG",
+   "7781123456"
+  ],
+  "want": "+44 7781 123456"
+ },
+ {
+  "function": "phone.validate_national",
+  "args": [
+   "SM",
+   "812345"
+  ],
+  "want": true
+ },
+ {
+  "function": "phone.classify",
+  "args": [
+   "SM",
+   "812345"
+  ],
+  "want": "fixed_line"
+ },
+ {
+  "function": "phone.format_e164",
+  "args": [
+   "SM",
+   "812345"
+  ],
+  "want": "+3780549812345"
+ },
+ {
+  "function": "phone.format_national",
+  "args": [
+   "SM",
+   "812345"
+  ],
+  "want": "0549 812345"
+ },
+ {
+  "function": "phone.format_international",
+  "args": [
+   "SM",
+   "812345"
+  ],
+  "want": "+378 0549 812345"
+ },
+ {
+  "function": "phone.validate_national",
+  "args": [
+   "ZZ",
+   "11961234567"
+  ],
+  "want": false
+ },
+ {
+  "function": "phone.classify",
+  "args": [
+   "ZZ",
+   "11961234567"
+  ],
+  "want": ""
+ },
+ {
+  "function": "phone.format_e164",
+  "args": [
+   "ZZ",
+   "11961234567"
+  ],
+  "want": null
+ },
+ {
+  "function": "phone.format_national",
+  "args": [
+   "ZZ",
+   "11961234567"
+  ],
+  "want": null
+ },
+ {
+  "function": "phone.format_international",
+  "args": [
+   "ZZ",
+   "11961234567"
+  ],
+  "want": null
+ },
+ {
+  "function": "phone.validate_national",
+  "args": [
+   "",
+   "11961234567"
+  ],
+  "want": false
+ },
+ {
+  "function": "phone.classify",
+  "args": [
+   "",
+   "11961234567"
+  ],
+  "want": ""
+ },
+ {
+  "function": "phone.format_e164",
+  "args": [
+   "",
+   "11961234567"
+  ],
+  "want": null
+ },
+ {
+  "function": "phone.format_national",
+  "args": [
+   "",
+   "11961234567"
+  ],
+  "want": null
+ },
+ {
+  "function": "phone.format_international",
+  "args": [
+   "",
+   "11961234567"
+  ],
+  "want": null
+ },
+ {
+  "function": "phone.format_dialing",
+  "args": [
+   "US",
+   "BR",
+   "11 96123-4567"
+  ],
+  "want": "0115511961234567"
+ },
+ {
+  "function": "phone.format_dialing",
+  "args": [
+   "DE",
+   "US",
+   "650-253-0000"
+  ],
+  "want": "0016502530000"
+ },
+ {
+  "function": "phone.format_dialing",
+  "args": [
+   "AU",
+   "GB",
+   "020 7946 0958"
+  ],
+  "want": "0011442079460958"
+ },
+ {
+  "function": "phone.format_dialing",
+  "args": [
+   "GB",
+   "GB",
+   "20 7946 0958"
+  ],
+  "want": "02079460958"
+ },
+ {
+  "function": "phone.format_dialing",
+  "args": [
+   "GB",
+   "GB",
+   "020 7946 0958"
+  ],
+  "want": "02079460958"
+ },
+ {
+  "function": "phone.format_dialing",
+  "args": [
+   "US",
+   "CA",
+   "506-234-5678"
+  ],
+  "want": "15062345678"
+ },
+ {
+  "function": "phone.format_dialing",
+  "args": [
+   "GB",
+   "JE",
+   "7797 712345"
+  ],
+  "want": "07797712345"
+ },
+ {
+  "function": "phone.format_dialing",
+  "args": [
+   "AU",
+   "CX",
+   "412 345 678"
+  ],
+  "want": "0412345678"
+ },
+ {
+  "function": "phone.format_dialing",
+  "args": [
+   "SG",
+   "US",
+   "650-253-0000"
+  ],
+  "want": "00116502530000"
+ },
+ {
+  "function": "phone.format_dialing",
+  "args": [
+   "TW",
+   "JP",
+   "3-1234-5678"
+  ],
+  "want": "00281312345678"
+ },
+ {
+  "function": "phone.format_dialing",
+  "args": [
+   "US",
+   "DE",
+   "2123456789012"
+  ],
+  "want": "011492123456789012"
+ },
+ {
+  "function": "phone.format_dialing",
+  "args": [
+   "US",
+   "DE",
+   "21234567890123"
+  ],
+  "want": null
+ },
+ {
+  "function": "phone.format_dialing",
+  "args": [
+   "US",
+   "BR",
+   "123"
+  ],
+  "want": null
+ },
+ {
+  "function": "phone.format_dialing",
+  "args": [
+   "ZZ",
+   "BR",
+   "11961234567"
+  ],
+  "want": null
+ },
+ {
+  "function": "phone.validate_e164",
+  "args": [
+   "+55 11 96123-4567"
+  ],
+  "want": true
+ },
+ {
+  "function": "phone.parse_e164",
+  "args": [
+   "+55 11 96123-4567"
+  ],
+  "want": {
+   "country": "BR",
+   "e164": "+5511961234567",
+   "type": "mobile"
+  }
+ },
+ {
+  "function": "phone.parse_e164_candidates",
+  "args": [
+   "+55 11 96123-4567"
+  ],
+  "want": [
+   "BR"
+  ]
+ },
+ {
+  "function": "phone.validate_e164",
+  "args": [
+   "+1 506 234 5678"
+  ],
+  "want": true
+ },
+ {
+  "function": "phone.parse_e164",
+  "args": [
+   "+1 506 234 5678"
+  ],
+  "want": {
+   "country": "CA",
+   "e164": "+15062345678",
+   "type": "fixed_or_mobile"
+  }
+ },
+ {
+  "function": "phone.parse_e164_candidates",
+  "args": [
+   "+1 506 234 5678"
+  ],
+  "want": [
+   "CA"
+  ]
+ },
+ {
+  "function": "phone.validate_e164",
+  "args": [
+   "+1 (650) 253-0000"
+  ],
+  "want": true
+ },
+ {
+  "function": "phone.parse_e164",
+  "args": [
+   "+1 (650) 253-0000"
+  ],
+  "want": {
+   "country": "US",
+   "e164": "+16502530000",
+   "type": "fixed_or_mobile"
+  }
+ },
+ {
+  "function": "phone.parse_e164_candidates",
+  "args": [
+   "+1 (650) 253-0000"
+  ],
+  "want": [
+   "US"
+  ]
+ },
+ {
+  "function": "phone.validate_e164",
+  "args": [
+   "+1 (809) 234-5678"
+  ],
+  "want": true
+ },
+ {
+  "function": "phone.parse_e164",
+  "args": [
+   "+1 (809) 234-5678"
+  ],
+  "want": {
+   "country": "DO",
+   "e164": "+18092345678",
+   "type": "fixed_or_mobile"
+  }
+ },
+ {
+  "function": "phone.parse_e164_candidates",
+  "args": [
+   "+1 (809) 234-5678"
+  ],
+  "want": [
+   "DO"
+  ]
+ },
+ {
+  "function": "phone.validate_e164",
+  "args": [
+   "+44 20 7946 0958"
+  ],
+  "want": true
+ },
+ {
+  "function": "phone.parse_e164",
+  "args": [
+   "+44 20 7946 0958"
+  ],
+  "want": {
+   "country": "GB",
+   "e164": "+442079460958",
+   "type": "fixed_line"
+  }
+ },
+ {
+  "function": "phone.parse_e164_candidates",
+  "args": [
+   "+44 20 7946 0958"
+  ],
+  "want": [
+   "GB"
+  ]
+ },
+ {
+  "function": "phone.validate_e164",
+  "args": [
+   "+49 30 123456"
+  ],
+  "want": true
+ },
+ {
+  "function": "phone.parse_e164",
+  "args": [
+   "+49 30 123456"
+  ],
+  "want": {
+   "country": "DE",
+   "e164": "+4930123456",
+   "type": "fixed_line"
+  }
+ },
+ {
+  "function": "phone.parse_e164_candidates",
+  "args": [
+   "+49 30 123456"
+  ],
+  "want": [
+   "DE"
+  ]
+ },
+ {
+  "function": "phone.validate_e164",
+  "args": [
+   "+81 3-1234-5678"
+  ],
+  "want": true
+ },
+ {
+  "function": "phone.parse_e164",
+  "args": [
+   "+81 3-1234-5678"
+  ],
+  "want": {
+   "country": "JP",
+   "e164": "+81312345678",
+   "type": "fixed_line"
+  }
+ },
+ {
+  "function": "phone.parse_e164_candidates",
+  "args": [
+   "+81 3-1234-5678"
+  ],
+  "want": [
+   "JP"
+  ]
+ },
+ {
+  "function": "phone.validate_e164",
+  "args": [
+   "+7 701 234 5678"
+  ],
+  "want": true
+ },
+ {
+  "function": "phone.parse_e164",
+  "args": [
+   "+7 701 234 5678"
+  ],
+  "want": {
+   "country": "KZ",
+   "e164": "+77012345678",
+   "type": "mobile"
+  }
+ },
+ {
+  "function": "phone.parse_e164_candidates",
+  "args": [
+   "+7 701 234 5678"
+  ],
+  "want": [
+   "KZ"
+  ]
+ },
+ {
+  "function": "phone.validate_e164",
+  "args": [
+   "+7 495 123 4567"
+  ],
+  "want": true
+ },
+ {
+  "function": "phone.parse_e164",
+  "args": [
+   "+7 495 123 4567"
+  ],
+  "want": {
+   "country": "RU",
+   "e164": "+74951234567",
+   "type": "fixed_line"
+  }
+ },
+ {
+  "function": "phone.parse_e164_candidates",
+  "args": [
+   "+7 495 123 4567"
+  ],
+  "want": [
+   "RU"
+  ]
+ },
+ {
+  "function": "phone.validate_e164",
+  "args": [
+   "+61412345678"
+  ],
+  "want": true
+ },
+ {
+  "function": "phone.parse_e164",
+  "args": [
+   "+61412345678"
+  ],
+  "want": {
+   "country": "AU",
+   "e164": "+61412345678",
+   "type": "mobile"
+  }
+ },
+ {
+  "function": "phone.parse_e164_candidates",
+  "args": [
+   "+61412345678"
+  ],
+  "want": [
+   "AU",
+   "CC",
+   "CX"
+  ]
+ },
+ {
+  "function": "phone.validate_e164",
+  "args": [
+   "+54 9 11 2345-6789"
+  ],
+  "want": true
+ },
+ {
+  "function": "phone.parse_e164",
+  "args": [
+   "+54 9 11 2345-6789"
+  ],
+  "want": {
+   "country": "AR",
+   "e164": "+5491123456789",
+   "type": "mobile"
+  }
+ },
+ {
+  "function": "phone.parse_e164_candidates",
+  "args": [
+   "+54 9 11 2345-6789"
+  ],
+  "want": [
+   "AR"
+  ]
+ },
+ {
+  "function": "phone.validate_e164",
+  "args": [
+   "+375 29 491 19 11"
+  ],
+  "want": true
+ },
+ {
+  "function": "phone.parse_e164",
+  "args": [
+   "+375 29 491 19 11"
+  ],
+  "want": {
+   "country": "BY",
+   "e164": "+375294911911",
+   "type": "mobile"
+  }
+ },
+ {
+  "function": "phone.parse_e164_candidates",
+  "args": [
+   "+375 29 491 19 11"
+  ],
+  "want": [
+   "BY"
+  ]
+ },
+ {
+  "function": "phone.validate_e164",
+  "args": [
+   ""
+  ],
+  "want": false
+ },
+ {
+  "function": "phone.parse_e164",
+  "args": [
+   ""
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.parse_e164_candidates",
+  "args": [
+   ""
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.validate_e164",
+  "args": [
+   "5511961234567"
+  ],
+  "want": false
+ },
+ {
+  "function": "phone.parse_e164",
+  "args": [
+   "5511961234567"
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.parse_e164_candidates",
+  "args": [
+   "5511961234567"
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.validate_e164",
+  "args": [
+   "+55 123"
+  ],
+  "want": false
+ },
+ {
+  "function": "phone.parse_e164",
+  "args": [
+   "+55 123"
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.parse_e164_candidates",
+  "args": [
+   "+55 123"
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.validate_e164",
+  "args": [
+   "+1 650 253 000099"
+  ],
+  "want": false
+ },
+ {
+  "function": "phone.parse_e164",
+  "args": [
+   "+1 650 253 000099"
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.parse_e164_candidates",
+  "args": [
+   "+1 650 253 000099"
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.validate_e164",
+  "args": [
+   "+999 1234567"
+  ],
+  "want": false
+ },
+ {
+  "function": "phone.parse_e164",
+  "args": [
+   "+999 1234567"
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.parse_e164_candidates",
+  "args": [
+   "+999 1234567"
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.validate_e164",
+  "args": [
+   "+55 11 abcdefg"
+  ],
+  "want": false
+ },
+ {
+  "function": "phone.parse_e164",
+  "args": [
+   "+55 11 abcdefg"
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.parse_e164_candidates",
+  "args": [
+   "+55 11 abcdefg"
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.parse",
+  "args": [
+   "+55 11 96123-4567",
+   "US"
+  ],
+  "want": {
+   "country": "BR",
+   "e164": "+5511961234567",
+   "type": "mobile"
+  }
+ },
+ {
+  "function": "phone.parse",
+  "args": [
+   "(11) 96123-4567",
+   "BR"
+  ],
+  "want": {
+   "country": "BR",
+   "e164": "+5511961234567",
+   "type": "mobile"
+  }
+ },
+ {
+  "function": "phone.parse",
+  "args": [
+   "011 96123-4567",
+   "BR"
+  ],
+  "want": {
+   "country": "BR",
+   "e164": "+5511961234567",
+   "type": "mobile"
+  }
+ },
+ {
+  "function": "phone.parse",
+  "args": [
+   "020 7946 0958",
+   "GB"
+  ],
+  "want": {
+   "country": "GB",
+   "e164": "+442079460958",
+   "type": "fixed_line"
+  }
+ },
+ {
+  "function": "phone.parse",
+  "args": [
+   "(650) 253-0000",
+   "US"
+  ],
+  "want": {
+   "country": "US",
+   "e164": "+16502530000",
+   "type": "fixed_or_mobile"
+  }
+ },
+ {
+  "function": "phone.parse",
+  "args": [
+   "1-650-253-0000",
+   "US"
+  ],
+  "want": {
+   "country": "US",
+   "e164": "+16502530000",
+   "type": "fixed_or_mobile"
+  }
+ },
+ {
+  "function": "phone.parse",
+  "args": [
+   "416-555-0100",
+   "CA"
+  ],
+  "want": {
+   "country": "CA",
+   "e164": "+14165550100",
+   "type": "fixed_or_mobile"
+  }
+ },
+ {
+  "function": "phone.parse",
+  "args": [
+   "416-555-0100",
+   "US"
+  ],
+  "want": {
+   "country": "CA",
+   "e164": "+14165550100",
+   "type": "fixed_or_mobile"
+  }
+ },
+ {
+  "function": "phone.parse",
+  "args": [
+   "809-234-5678",
+   "US"
+  ],
+  "want": {
+   "country": "DO",
+   "e164": "+18092345678",
+   "type": "fixed_or_mobile"
+  }
+ },
+ {
+  "function": "phone.parse",
+  "args": [
+   "412 345 678",
+   "CX"
+  ],
+  "want": {
+   "country": "CX",
+   "e164": "+61412345678",
+   "type": "mobile"
+  }
+ },
+ {
+  "function": "phone.parse",
+  "args": [
+   "011 55 11 96123-4567",
+   "US"
+  ],
+  "want": {
+   "country": "BR",
+   "e164": "+5511961234567",
+   "type": "mobile"
+  }
+ },
+ {
+  "function": "phone.parse",
+  "args": [
+   "00 55 11 96123-4567",
+   "DE"
+  ],
+  "want": {
+   "country": "BR",
+   "e164": "+5511961234567",
+   "type": "mobile"
+  }
+ },
+ {
+  "function": "phone.parse",
+  "args": [
+   "0011 44 20 7946 0958",
+   "AU"
+  ],
+  "want": {
+   "country": "GB",
+   "e164": "+442079460958",
+   "type": "fixed_line"
+  }
+ },
+ {
+  "function": "phone.parse",
+  "args": [
+   "0 55 11 96123-4567",
+   "CV"
+  ],
+  "want": {
+   "country": "BR",
+   "e164": "+5511961234567",
+   "type": "mobile"
+  }
+ },
+ {
+  "function": "phone.parse",
+  "args": [
+   "011 15-2345-6789",
+   "AR"
+  ],
+  "want": {
+   "country": "AR",
+   "e164": "+5491123456789",
+   "type": "mobile"
+  }
+ },
+ {
+  "function": "phone.parse",
+  "args": [
+   "8 029 491-19-11",
+   "BY"
+  ],
+  "want": {
+   "country": "BY",
+   "e164": "+375294911911",
+   "type": "mobile"
+  }
+ },
+ {
+  "function": "phone.parse",
+  "args": [
+   "029 491 19 11",
+   "BY"
+  ],
+  "want": {
+   "country": "BY",
+   "e164": "+375294911911",
+   "type": "mobile"
+  }
+ },
+ {
+  "function": "phone.parse",
+  "args": [
+   "1 268 464 1234",
+   "AI"
+  ],
+  "want": {
+   "country": "AG",
+   "e164": "+12684641234",
+   "type": "mobile"
+  }
+ },
+ {
+  "function": "phone.parse",
+  "args": [
+   "2684641234",
+   "AI"
+  ],
+  "want": {
+   "country": "AG",
+   "e164": "+12684641234",
+   "type": "mobile"
+  }
+ },
+ {
+  "function": "phone.parse",
+  "args": [
+   "1 200 000 0000",
+   "AI"
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.parse",
+  "args": [
+   "",
+   "US"
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.parse",
+  "args": [
+   "   ",
+   "BR"
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.parse",
+  "args": [
+   "123",
+   "BR"
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.parse",
+  "args": [
+   "21234567890123",
+   "DE"
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.parse",
+  "args": [
+   "000-000-0000",
+   "US"
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.parse",
+  "args": [
+   "1234567890",
+   "ZZ"
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.parse",
+  "args": [
+   "abc",
+   "US"
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.parse",
+  "args": [
+   "55 11 96123-4567",
+   "BR"
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.parse",
+  "args": [
+   "(650) 253-0000 ext. 123",
+   "US"
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.parse_with_extension",
+  "args": [
+   "(650) 253-0000",
+   "US"
+  ],
+  "want": {
+   "country": "US",
+   "e164": "+16502530000",
+   "extension": "",
+   "type": "fixed_or_mobile"
+  }
+ },
+ {
+  "function": "phone.parse_with_extension",
+  "args": [
+   "(650) 253-0000 ext. 123",
+   "US"
+  ],
+  "want": {
+   "country": "US",
+   "e164": "+16502530000",
+   "extension": "123",
+   "type": "fixed_or_mobile"
+  }
+ },
+ {
+  "function": "phone.parse_with_extension",
+  "args": [
+   "(650) 253-0000, EXT 123",
+   "US"
+  ],
+  "want": {
+   "country": "US",
+   "e164": "+16502530000",
+   "extension": "123",
+   "type": "fixed_or_mobile"
+  }
+ },
+ {
+  "function": "phone.parse_with_extension",
+  "args": [
+   "650-253-0000x007",
+   "US"
+  ],
+  "want": {
+   "country": "US",
+   "e164": "+16502530000",
+   "extension": "007",
+   "type": "fixed_or_mobile"
+  }
+ },
+ {
+  "function": "phone.parse_with_extension",
+  "args": [
+   "+1 650 253 0000 Extension 5",
+   "US"
+  ],
+  "want": {
+   "country": "US",
+   "e164": "+16502530000",
+   "extension": "5",
+   "type": "fixed_or_mobile"
+  }
+ },
+ {
+  "function": "phone.parse_with_extension",
+  "args": [
+   "+16502530000;ext=123",
+   "US"
+  ],
+  "want": {
+   "country": "US",
+   "e164": "+16502530000",
+   "extension": "123",
+   "type": "fixed_or_mobile"
+  }
+ },
+ {
+  "function": "phone.parse_with_extension",
+  "args": [
+   "011 55 11 96123-4567 x12",
+   "US"
+  ],
+  "want": {
+   "country": "BR",
+   "e164": "+5511961234567",
+   "extension": "12",
+   "type": "mobile"
+  }
+ },
+ {
+  "function": "phone.parse_with_extension",
+  "args": [
+   "6502530000 x11111111111111111111",
+   "US"
+  ],
+  "want": {
+   "country": "US",
+   "e164": "+16502530000",
+   "extension": "11111111111111111111",
+   "type": "fixed_or_mobile"
+  }
+ },
+ {
+  "function": "phone.parse_with_extension",
+  "args": [
+   "tel:+1-650-253-0000",
+   "US"
+  ],
+  "want": {
+   "country": "US",
+   "e164": "+16502530000",
+   "extension": "",
+   "type": "fixed_or_mobile"
+  }
+ },
+ {
+  "function": "phone.parse_with_extension",
+  "args": [
+   "TEL:+1(650)253.0000;EXT=1-2-3",
+   "US"
+  ],
+  "want": {
+   "country": "US",
+   "e164": "+16502530000",
+   "extension": "123",
+   "type": "fixed_or_mobile"
+  }
+ },
+ {
+  "function": "phone.parse_with_extension",
+  "args": [
+   "tel:+16502530000;foo=bar;isub=9",
+   "US"
+  ],
+  "want": {
+   "country": "US",
+   "e164": "+16502530000",
+   "extension": "",
+   "type": "fixed_or_mobile"
+  }
+ },
+ {
+  "function": "phone.parse_with_extension",
+  "args": [
+   "",
+   "US"
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.parse_with_extension",
+  "args": [
+   "x123",
+   "US"
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.parse_with_extension",
+  "args": [
+   "650-253-0000 ext",
+   "US"
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.parse_with_extension",
+  "args": [
+   "650-253-0000 x1 x2",
+   "US"
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.parse_with_extension",
+  "args": [
+   "650-253-0000 x12a",
+   "US"
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.parse_with_extension",
+  "args": [
+   "6502530000 x111111111111111111111",
+   "US"
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.parse_with_extension",
+  "args": [
+   "650-253-0000 extenſion 5",
+   "US"
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.parse_with_extension",
+  "args": [
+   "tel:",
+   "US"
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.parse_with_extension",
+  "args": [
+   "tel:6502530000",
+   "US"
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.parse_with_extension",
+  "args": [
+   "tel:+1 650 253 0000",
+   "US"
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.parse_with_extension",
+  "args": [
+   "tel:+16502530000;ext=",
+   "US"
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.parse_with_extension",
+  "args": [
+   "tel:+16502530000;ext=1 2",
+   "US"
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.parse_with_extension",
+  "args": [
+   "tel:+16502530000;ext=a",
+   "US"
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.parse_with_extension",
+  "args": [
+   "tel:+16502530000;",
+   "US"
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.parse_with_extension",
+  "args": [
+   "tel:+16502530000;ext=1;ext=2",
+   "US"
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.parse_with_extension",
+  "args": [
+   "tel:+16502530000;ext=1;isub=2",
+   "US"
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.parse_with_extension",
+  "args": [
+   "tel:+16502530000;m-x=1",
+   "US"
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.parse_with_extension",
+  "args": [
+   "tel:+16502530000;phone-context=+1",
+   "US"
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.parse_with_extension",
+  "args": [
+   "tel:%2B16502530000",
+   "US"
+  ],
+  "want": null,
+  "error": "invalid_number"
+ },
+ {
+  "function": "phone.rfc3966",
+  "args": [
+   "+16502530000",
+   ""
+  ],
+  "want": "tel:+16502530000"
+ },
+ {
+  "function": "phone.rfc3966",
+  "args": [
+   "+16502530000",
+   "007"
+  ],
+  "want": "tel:+16502530000;ext=007"
+ },
+ {
+  "function": "phone.rfc3966",
+  "args": [
+   "+16502530000",
+   "1-2"
+  ],
+  "want": null
+ },
+ {
+  "function": "phone.rfc3966",
+  "args": [
+   "+16502530000",
+   "a"
+  ],
+  "want": null
+ },
+ {
+  "function": "phone.rfc3966",
+  "args": [
+   "+16502530000",
+   "١"
+  ],
+  "want": null
+ },
+ {
+  "function": "phone.rfc3966",
+  "args": [
+   "+16502530000",
+   "111111111111111111111"
+  ],
+  "want": null
+ },
+ {
+  "function": "phone.rfc3966",
+  "args": [
+   "",
+   ""
+  ],
+  "want": null
+ },
+ {
+  "function": "phone.rfc3966",
+  "args": [
+   "+123",
+   ""
+  ],
+  "want": null
+ },
+ {
+  "function": "phone.rfc3966",
+  "args": [
+   "16502530000",
+   ""
+  ],
+  "want": null
+ },
+ {
+  "function": "phone.rfc3966",
+  "args": [
+   "+1234567890123456",
+   ""
+  ],
+  "want": null
+ },
+ {
   "function": "names.country_short",
   "args": [
    "US",

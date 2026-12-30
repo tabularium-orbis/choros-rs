@@ -1,5 +1,5 @@
 //! Offline country, currency, subdivision, holiday, timezone, locale, geographic,
-//! historic, regional preferences, travel, and name lookups from a pinned Choros data export.
+//! historic, regional preferences, travel, phone, and name lookups from a pinned Choros data export.
 #![doc = ""]
 #![doc = include_str!("../README.md")]
 
@@ -22,6 +22,8 @@ mod generated_locales;
 #[rustfmt::skip]
 mod generated_names;
 #[rustfmt::skip]
+mod generated_phone;
+#[rustfmt::skip]
 mod generated_preferences;
 #[rustfmt::skip]
 mod generated_search;
@@ -34,6 +36,8 @@ pub mod historic;
 pub mod holidays;
 pub mod locale;
 pub mod names;
+mod pattern;
+pub mod phone;
 pub mod preferences;
 pub mod search;
 pub mod subdivision;
@@ -48,6 +52,9 @@ pub use holidays::{Calendar, Date, Holiday, HolidayStatus, HolidayType, NoCovera
 pub use locale::{
     CountryLanguage, Direction, InvalidTag, Language, LanguageScope, LanguageStatus, LanguageType,
     Script, Tag, WeightedTag,
+};
+pub use phone::{
+    InvalidNumber, Metadata as PhoneMetadata, Number as PhoneNumber, Type as PhoneType,
 };
 pub use preferences::{
     CalendarSystem, DateOrder, HourCycle, MeasurementSystem, NumberingSystem, PaperSize,

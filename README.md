@@ -114,6 +114,12 @@ Spanish descriptions), and verified plug usage citations (`by_country`, `by_driv
 `by_plug_type`, `is_emergency_number`, `electrical_supplies`, `plug_details`,
 `plug_description`, `socket_details`, `plug_usages`).
 
+The `phone` module provides zero-dependency ITU-T E.164 phone parsing, validation,
+number-type classification, RFC 3966 `tel:` URI handling, and domestic/international
+formatting across 243 territories (`by_country`, `validate_national`, `validate_e164`,
+`classify`, `format_e164`, `format_national`, `format_international`, `format_dialing`,
+`parse_e164`, `parse_e164_candidates`, `parse`, `parse_with_extension`, `format_rfc3966`).
+
 ## Data generation
 
 The files in `data/` come from a [Choros](https://github.com/tabularium-orbis/choros)
