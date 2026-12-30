@@ -5,6 +5,15 @@ All notable changes to this crate are documented in this file. Versions follow
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-30
+
+### Changed
+
+- First stable `1.0.0` release with full 15-catalog parity against Choros `v1.20261230.1` (4,823 conformance vectors across 112 functions), zero runtime dependencies, Rust 1.85 MSRV, and static `.rodata` tables.
+- Enabled `#![warn(missing_docs)]` and documented all public types, fields, and enum variants across every module.
+- Marked catalog-backed structs and enums `#[non_exhaustive]` (`group::Category`, `locale::{LanguageStatus, LanguageScope, LanguageType}`, `names::Entry`, `travel::PlugType`) and re-exported `HolidaySource`, `ParseDateError`, and `NameEntry` at the crate root.
+- Updated `Cargo.toml` description and `README.md` for full 15-catalog parity.
+
 ## [0.9.0] - 2026-12-30
 
 ### Added
