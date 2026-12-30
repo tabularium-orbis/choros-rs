@@ -54,8 +54,10 @@ jobs:
         run: |
           scripts/update-data.sh "$TAG"
           cargo run --locked -p choros-gen
+          cargo fmt --all
           cargo run --locked -p choros-gen -- --check
           cargo fmt --all --check
+          RUSTDOCFLAGS="-D warnings" cargo doc --no-deps --locked
           cargo clippy --locked --workspace --all-targets -- -D warnings
           cargo test --locked --workspace
       - name: Open or update pull request
@@ -73,7 +75,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -B "$branch"
-          git add data/ LICENSES/ src/generated.rs src/generated_holidays.rs
+          git add data/ LICENSES/ src/generated*.rs
           git commit -m "chore(data): update choros-data to $TAG"
           git push --force-with-lease -u origin "$branch"
           if gh pr list --head "$branch" --state open --json number --jq '.[0].number' | grep -q .; then
