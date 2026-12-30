@@ -5,6 +5,15 @@ All notable changes to this crate are documented in this file. Versions follow
 
 ## [Unreleased]
 
+## [0.9.0] - 2026-12-30
+
+### Added
+
+- The `address` module (`all`, `by_country`, `requires_field`, `subdivisions`, `by_subdivision`, `validate_postal_code`, `validate_subdivision_postal_code`, `render`, `render_latin`, and `validate`) backed by static `.rodata` tables from Google Address Data Service (`libaddressinput`, CC BY 4.0) and the shared zero-dependency pattern matcher.
+- `search::subdivisions(query, countries)` for ranked, typo-tolerant ISO 3166-2 and `libaddressinput` subdivision lookup with optional country filtering and local-suffix matching.
+- Updated bundled data export to `v1.20261230.1`, completing 15/15 catalog parity with the Go library (4,823 conformance cases across 112 functions).
+- Declared `CC-BY-4.0` in SPDX package license metadata alongside `LICENSES/CC-BY-4.0.txt` and `NOTICE` attribution.
+
 ## [0.8.0] - 2026-12-30
 
 ### Added
