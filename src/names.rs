@@ -9,9 +9,13 @@ use crate::generated_names::{
 use crate::locale;
 use crate::timezone;
 
+/// Localized country display name and optional CLDR short form.
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
+#[non_exhaustive]
 pub struct Entry {
+    /// Full localized CLDR display name.
     pub name: &'static str,
+    /// Optional CLDR short display form (such as `"US"` or `"UK"`).
     pub short: Option<&'static str>,
 }
 

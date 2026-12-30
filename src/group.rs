@@ -8,11 +8,17 @@ use crate::generated_groups::{GROUPS, GROUPS_BY_COUNTRY};
 
 /// Broad purpose category for a geopolitical or economic grouping.
 #[derive(Clone, Copy, Debug, Eq, PartialEq, Hash)]
+#[non_exhaustive]
 pub enum Category {
+    /// Customs union or free-movement border area (e.g. Schengen, SACU).
     Customs,
+    /// Economic, monetary, or trade bloc (e.g. Eurozone, OECD, SEPA, MERCOSUR).
     Economic,
+    /// Mutual-defense or military alliance (e.g. NATO).
     Military,
+    /// Political intergovernmental organization (e.g. UN, EU, Commonwealth).
     Political,
+    /// Regional geographic or cooperation grouping (e.g. Nordic, LATAM, Benelux).
     Regional,
 }
 
