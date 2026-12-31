@@ -22,8 +22,9 @@ fn date_validation_and_arithmetic() {
 
 #[test]
 fn supported_calendars_and_metadata() {
-    assert_eq!(holidays::supported_countries().len(), 47);
-    assert_eq!(holidays::supported_subdivisions().len(), 113);
+    // Minimums, so that data releases can add calendars but not drop them.
+    assert!(holidays::supported_countries().len() >= 47);
+    assert!(holidays::supported_subdivisions().len() >= 113);
 
     let br = holidays::for_country(" br ");
     assert_eq!(
