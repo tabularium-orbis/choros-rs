@@ -5,6 +5,12 @@ All notable changes to this crate are documented in this file. Versions follow
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-31
+
+### Changed
+
+- Updated bundled data export to `v1.20261231.0`, confirming Brazil's 2027 national holiday calendar from Portaria MGI nº 10.334/2026 (all 20 Art. 1º entries, including `Dia do Servidor Público federal` observed on `2027-11-01` and the two Brasília-scoped Presidential Inauguration optional days on `2027-01-04` and `2027-01-05`).
+
 ## [1.0.0] - 2026-12-30
 
 ### Changed
