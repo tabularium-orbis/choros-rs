@@ -7579,6 +7579,4036 @@
  {
   "function": "holidays.coverage",
   "args": [
+   "CN"
+  ],
+  "want": [
+   2026,
+   2027
+  ]
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2026-01-01",
+   "2027-01-01"
+  ],
+  "want": 248
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2026-01-02"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2026-01-02"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-01-02",
+   -5
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-01-02",
+   -1
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-01-02",
+   0
+  ],
+  "want": "2026-01-02"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-01-02",
+   1
+  ],
+  "want": "2026-01-04"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-01-02",
+   5
+  ],
+  "want": "2026-01-08"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2026-01-04",
+   "2026-01-02"
+  ],
+  "want": 0
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2026-01-03"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2026-01-03"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-01-03",
+   -5
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-01-03",
+   -1
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-01-03",
+   0
+  ],
+  "want": "2026-01-03"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-01-03",
+   1
+  ],
+  "want": "2026-01-04"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-01-03",
+   5
+  ],
+  "want": "2026-01-08"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2026-01-04",
+   "2026-01-03"
+  ],
+  "want": 0
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2026-01-04"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2026-01-04"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-01-04",
+   -5
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-01-04",
+   -1
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-01-04",
+   0
+  ],
+  "want": "2026-01-04"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-01-04",
+   1
+  ],
+  "want": "2026-01-05"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-01-04",
+   5
+  ],
+  "want": "2026-01-09"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2026-01-04",
+   "2026-01-04"
+  ],
+  "want": 0
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2026-01-05"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2026-01-05"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-01-05",
+   -5
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-01-05",
+   -1
+  ],
+  "want": "2026-01-04"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-01-05",
+   0
+  ],
+  "want": "2026-01-05"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-01-05",
+   1
+  ],
+  "want": "2026-01-06"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-01-05",
+   5
+  ],
+  "want": "2026-01-12"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2026-01-04",
+   "2026-01-05"
+  ],
+  "want": 1
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2026-01-06"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2026-01-06"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-01-06",
+   -5
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-01-06",
+   -1
+  ],
+  "want": "2026-01-05"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-01-06",
+   0
+  ],
+  "want": "2026-01-06"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-01-06",
+   1
+  ],
+  "want": "2026-01-07"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-01-06",
+   5
+  ],
+  "want": "2026-01-13"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2026-01-04",
+   "2026-01-06"
+  ],
+  "want": 2
+ },
+ {
+  "function": "holidays.is_holiday",
+  "args": [
+   "CN",
+   "2026-01-04"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2026-02-12"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2026-02-12"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-12",
+   -5
+  ],
+  "want": "2026-02-05"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-12",
+   -1
+  ],
+  "want": "2026-02-11"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-12",
+   0
+  ],
+  "want": "2026-02-12"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-12",
+   1
+  ],
+  "want": "2026-02-13"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-12",
+   5
+  ],
+  "want": "2026-02-26"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2026-02-14",
+   "2026-02-12"
+  ],
+  "want": -2
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2026-02-13"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2026-02-13"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-13",
+   -5
+  ],
+  "want": "2026-02-06"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-13",
+   -1
+  ],
+  "want": "2026-02-12"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-13",
+   0
+  ],
+  "want": "2026-02-13"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-13",
+   1
+  ],
+  "want": "2026-02-14"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-13",
+   5
+  ],
+  "want": "2026-02-27"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2026-02-14",
+   "2026-02-13"
+  ],
+  "want": -1
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2026-02-14"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2026-02-14"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-14",
+   -5
+  ],
+  "want": "2026-02-09"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-14",
+   -1
+  ],
+  "want": "2026-02-13"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-14",
+   0
+  ],
+  "want": "2026-02-14"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-14",
+   1
+  ],
+  "want": "2026-02-24"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-14",
+   5
+  ],
+  "want": "2026-02-28"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2026-02-14",
+   "2026-02-14"
+  ],
+  "want": 0
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2026-02-15"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2026-02-15"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-15",
+   -5
+  ],
+  "want": "2026-02-10"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-15",
+   -1
+  ],
+  "want": "2026-02-14"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-15",
+   0
+  ],
+  "want": "2026-02-15"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-15",
+   1
+  ],
+  "want": "2026-02-24"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-15",
+   5
+  ],
+  "want": "2026-02-28"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2026-02-14",
+   "2026-02-15"
+  ],
+  "want": 1
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2026-02-16"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2026-02-16"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-16",
+   -5
+  ],
+  "want": "2026-02-10"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-16",
+   -1
+  ],
+  "want": "2026-02-14"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-16",
+   0
+  ],
+  "want": "2026-02-16"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-16",
+   1
+  ],
+  "want": "2026-02-24"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-16",
+   5
+  ],
+  "want": "2026-02-28"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2026-02-14",
+   "2026-02-16"
+  ],
+  "want": 1
+ },
+ {
+  "function": "holidays.is_holiday",
+  "args": [
+   "CN",
+   "2026-02-14"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2026-02-26"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2026-02-26"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-26",
+   -5
+  ],
+  "want": "2026-02-12"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-26",
+   -1
+  ],
+  "want": "2026-02-25"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-26",
+   0
+  ],
+  "want": "2026-02-26"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-26",
+   1
+  ],
+  "want": "2026-02-27"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-26",
+   5
+  ],
+  "want": "2026-03-04"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2026-02-28",
+   "2026-02-26"
+  ],
+  "want": -2
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2026-02-27"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2026-02-27"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-27",
+   -5
+  ],
+  "want": "2026-02-13"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-27",
+   -1
+  ],
+  "want": "2026-02-26"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-27",
+   0
+  ],
+  "want": "2026-02-27"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-27",
+   1
+  ],
+  "want": "2026-02-28"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-27",
+   5
+  ],
+  "want": "2026-03-05"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2026-02-28",
+   "2026-02-27"
+  ],
+  "want": -1
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2026-02-28"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2026-02-28"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-28",
+   -5
+  ],
+  "want": "2026-02-14"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-28",
+   -1
+  ],
+  "want": "2026-02-27"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-28",
+   0
+  ],
+  "want": "2026-02-28"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-28",
+   1
+  ],
+  "want": "2026-03-02"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-02-28",
+   5
+  ],
+  "want": "2026-03-06"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2026-02-28",
+   "2026-02-28"
+  ],
+  "want": 0
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2026-03-01"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2026-03-01"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-03-01",
+   -5
+  ],
+  "want": "2026-02-24"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-03-01",
+   -1
+  ],
+  "want": "2026-02-28"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-03-01",
+   0
+  ],
+  "want": "2026-03-01"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-03-01",
+   1
+  ],
+  "want": "2026-03-02"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-03-01",
+   5
+  ],
+  "want": "2026-03-06"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2026-02-28",
+   "2026-03-01"
+  ],
+  "want": 1
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2026-03-02"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2026-03-02"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-03-02",
+   -5
+  ],
+  "want": "2026-02-24"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-03-02",
+   -1
+  ],
+  "want": "2026-02-28"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-03-02",
+   0
+  ],
+  "want": "2026-03-02"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-03-02",
+   1
+  ],
+  "want": "2026-03-03"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-03-02",
+   5
+  ],
+  "want": "2026-03-09"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2026-02-28",
+   "2026-03-02"
+  ],
+  "want": 1
+ },
+ {
+  "function": "holidays.is_holiday",
+  "args": [
+   "CN",
+   "2026-02-28"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2026-05-07"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2026-05-07"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-05-07",
+   -5
+  ],
+  "want": "2026-04-27"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-05-07",
+   -1
+  ],
+  "want": "2026-05-06"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-05-07",
+   0
+  ],
+  "want": "2026-05-07"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-05-07",
+   1
+  ],
+  "want": "2026-05-08"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-05-07",
+   5
+  ],
+  "want": "2026-05-13"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2026-05-09",
+   "2026-05-07"
+  ],
+  "want": -2
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2026-05-08"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2026-05-08"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-05-08",
+   -5
+  ],
+  "want": "2026-04-28"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-05-08",
+   -1
+  ],
+  "want": "2026-05-07"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-05-08",
+   0
+  ],
+  "want": "2026-05-08"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-05-08",
+   1
+  ],
+  "want": "2026-05-09"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-05-08",
+   5
+  ],
+  "want": "2026-05-14"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2026-05-09",
+   "2026-05-08"
+  ],
+  "want": -1
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2026-05-09"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2026-05-09"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-05-09",
+   -5
+  ],
+  "want": "2026-04-29"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-05-09",
+   -1
+  ],
+  "want": "2026-05-08"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-05-09",
+   0
+  ],
+  "want": "2026-05-09"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-05-09",
+   1
+  ],
+  "want": "2026-05-11"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-05-09",
+   5
+  ],
+  "want": "2026-05-15"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2026-05-09",
+   "2026-05-09"
+  ],
+  "want": 0
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2026-05-10"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2026-05-10"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-05-10",
+   -5
+  ],
+  "want": "2026-04-30"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-05-10",
+   -1
+  ],
+  "want": "2026-05-09"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-05-10",
+   0
+  ],
+  "want": "2026-05-10"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-05-10",
+   1
+  ],
+  "want": "2026-05-11"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-05-10",
+   5
+  ],
+  "want": "2026-05-15"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2026-05-09",
+   "2026-05-10"
+  ],
+  "want": 1
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2026-05-11"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2026-05-11"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-05-11",
+   -5
+  ],
+  "want": "2026-04-30"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-05-11",
+   -1
+  ],
+  "want": "2026-05-09"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-05-11",
+   0
+  ],
+  "want": "2026-05-11"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-05-11",
+   1
+  ],
+  "want": "2026-05-12"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-05-11",
+   5
+  ],
+  "want": "2026-05-18"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2026-05-09",
+   "2026-05-11"
+  ],
+  "want": 1
+ },
+ {
+  "function": "holidays.is_holiday",
+  "args": [
+   "CN",
+   "2026-05-09"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2026-09-18"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2026-09-18"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-09-18",
+   -5
+  ],
+  "want": "2026-09-11"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-09-18",
+   -1
+  ],
+  "want": "2026-09-17"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-09-18",
+   0
+  ],
+  "want": "2026-09-18"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-09-18",
+   1
+  ],
+  "want": "2026-09-20"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-09-18",
+   5
+  ],
+  "want": "2026-09-24"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2026-09-20",
+   "2026-09-18"
+  ],
+  "want": -1
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2026-09-19"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2026-09-19"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-09-19",
+   -5
+  ],
+  "want": "2026-09-14"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-09-19",
+   -1
+  ],
+  "want": "2026-09-18"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-09-19",
+   0
+  ],
+  "want": "2026-09-19"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-09-19",
+   1
+  ],
+  "want": "2026-09-20"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-09-19",
+   5
+  ],
+  "want": "2026-09-24"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2026-09-20",
+   "2026-09-19"
+  ],
+  "want": 0
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2026-09-20"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2026-09-20"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-09-20",
+   -5
+  ],
+  "want": "2026-09-14"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-09-20",
+   -1
+  ],
+  "want": "2026-09-18"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-09-20",
+   0
+  ],
+  "want": "2026-09-20"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-09-20",
+   1
+  ],
+  "want": "2026-09-21"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-09-20",
+   5
+  ],
+  "want": "2026-09-28"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2026-09-20",
+   "2026-09-20"
+  ],
+  "want": 0
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2026-09-21"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2026-09-21"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-09-21",
+   -5
+  ],
+  "want": "2026-09-15"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-09-21",
+   -1
+  ],
+  "want": "2026-09-20"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-09-21",
+   0
+  ],
+  "want": "2026-09-21"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-09-21",
+   1
+  ],
+  "want": "2026-09-22"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-09-21",
+   5
+  ],
+  "want": "2026-09-29"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2026-09-20",
+   "2026-09-21"
+  ],
+  "want": 1
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2026-09-22"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2026-09-22"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-09-22",
+   -5
+  ],
+  "want": "2026-09-16"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-09-22",
+   -1
+  ],
+  "want": "2026-09-21"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-09-22",
+   0
+  ],
+  "want": "2026-09-22"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-09-22",
+   1
+  ],
+  "want": "2026-09-23"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-09-22",
+   5
+  ],
+  "want": "2026-09-30"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2026-09-20",
+   "2026-09-22"
+  ],
+  "want": 2
+ },
+ {
+  "function": "holidays.is_holiday",
+  "args": [
+   "CN",
+   "2026-09-20"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2026-10-08"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2026-10-08"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-10-08",
+   -5
+  ],
+  "want": "2026-09-23"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-10-08",
+   -1
+  ],
+  "want": "2026-09-30"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-10-08",
+   0
+  ],
+  "want": "2026-10-08"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-10-08",
+   1
+  ],
+  "want": "2026-10-09"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-10-08",
+   5
+  ],
+  "want": "2026-10-14"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2026-10-10",
+   "2026-10-08"
+  ],
+  "want": -2
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2026-10-09"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2026-10-09"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-10-09",
+   -5
+  ],
+  "want": "2026-09-24"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-10-09",
+   -1
+  ],
+  "want": "2026-10-08"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-10-09",
+   0
+  ],
+  "want": "2026-10-09"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-10-09",
+   1
+  ],
+  "want": "2026-10-10"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-10-09",
+   5
+  ],
+  "want": "2026-10-15"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2026-10-10",
+   "2026-10-09"
+  ],
+  "want": -1
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2026-10-10"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2026-10-10"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-10-10",
+   -5
+  ],
+  "want": "2026-09-28"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-10-10",
+   -1
+  ],
+  "want": "2026-10-09"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-10-10",
+   0
+  ],
+  "want": "2026-10-10"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-10-10",
+   1
+  ],
+  "want": "2026-10-12"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-10-10",
+   5
+  ],
+  "want": "2026-10-16"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2026-10-10",
+   "2026-10-10"
+  ],
+  "want": 0
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2026-10-11"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2026-10-11"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-10-11",
+   -5
+  ],
+  "want": "2026-09-29"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-10-11",
+   -1
+  ],
+  "want": "2026-10-10"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-10-11",
+   0
+  ],
+  "want": "2026-10-11"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-10-11",
+   1
+  ],
+  "want": "2026-10-12"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-10-11",
+   5
+  ],
+  "want": "2026-10-16"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2026-10-10",
+   "2026-10-11"
+  ],
+  "want": 1
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2026-10-12"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2026-10-12"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-10-12",
+   -5
+  ],
+  "want": "2026-09-29"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-10-12",
+   -1
+  ],
+  "want": "2026-10-10"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-10-12",
+   0
+  ],
+  "want": "2026-10-12"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-10-12",
+   1
+  ],
+  "want": "2026-10-13"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2026-10-12",
+   5
+  ],
+  "want": "2026-10-19"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2026-10-10",
+   "2026-10-12"
+  ],
+  "want": 1
+ },
+ {
+  "function": "holidays.is_holiday",
+  "args": [
+   "CN",
+   "2026-10-10"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2027-01-01",
+   "2028-01-01"
+  ],
+  "want": 248
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2027-01-29"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2027-01-29"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-01-29",
+   -5
+  ],
+  "want": "2027-01-22"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-01-29",
+   -1
+  ],
+  "want": "2027-01-28"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-01-29",
+   0
+  ],
+  "want": "2027-01-29"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-01-29",
+   1
+  ],
+  "want": "2027-01-31"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-01-29",
+   5
+  ],
+  "want": "2027-02-04"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2027-01-31",
+   "2027-01-29"
+  ],
+  "want": -1
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2027-01-30"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2027-01-30"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-01-30",
+   -5
+  ],
+  "want": "2027-01-25"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-01-30",
+   -1
+  ],
+  "want": "2027-01-29"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-01-30",
+   0
+  ],
+  "want": "2027-01-30"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-01-30",
+   1
+  ],
+  "want": "2027-01-31"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-01-30",
+   5
+  ],
+  "want": "2027-02-04"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2027-01-31",
+   "2027-01-30"
+  ],
+  "want": 0
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2027-01-31"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2027-01-31"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-01-31",
+   -5
+  ],
+  "want": "2027-01-25"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-01-31",
+   -1
+  ],
+  "want": "2027-01-29"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-01-31",
+   0
+  ],
+  "want": "2027-01-31"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-01-31",
+   1
+  ],
+  "want": "2027-02-01"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-01-31",
+   5
+  ],
+  "want": "2027-02-14"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2027-01-31",
+   "2027-01-31"
+  ],
+  "want": 0
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2027-02-01"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2027-02-01"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-02-01",
+   -5
+  ],
+  "want": "2027-01-26"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-02-01",
+   -1
+  ],
+  "want": "2027-01-31"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-02-01",
+   0
+  ],
+  "want": "2027-02-01"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-02-01",
+   1
+  ],
+  "want": "2027-02-02"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-02-01",
+   5
+  ],
+  "want": "2027-02-15"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2027-01-31",
+   "2027-02-01"
+  ],
+  "want": 1
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2027-02-02"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2027-02-02"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-02-02",
+   -5
+  ],
+  "want": "2027-01-27"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-02-02",
+   -1
+  ],
+  "want": "2027-02-01"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-02-02",
+   0
+  ],
+  "want": "2027-02-02"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-02-02",
+   1
+  ],
+  "want": "2027-02-03"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-02-02",
+   5
+  ],
+  "want": "2027-02-16"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2027-01-31",
+   "2027-02-02"
+  ],
+  "want": 2
+ },
+ {
+  "function": "holidays.is_holiday",
+  "args": [
+   "CN",
+   "2027-01-31"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2027-02-12"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2027-02-12"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-02-12",
+   -5
+  ],
+  "want": "2027-01-31"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-02-12",
+   -1
+  ],
+  "want": "2027-02-04"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-02-12",
+   0
+  ],
+  "want": "2027-02-12"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-02-12",
+   1
+  ],
+  "want": "2027-02-14"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-02-12",
+   5
+  ],
+  "want": "2027-02-18"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2027-02-14",
+   "2027-02-12"
+  ],
+  "want": 0
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2027-02-13"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2027-02-13"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-02-13",
+   -5
+  ],
+  "want": "2027-01-31"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-02-13",
+   -1
+  ],
+  "want": "2027-02-04"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-02-13",
+   0
+  ],
+  "want": "2027-02-13"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-02-13",
+   1
+  ],
+  "want": "2027-02-14"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-02-13",
+   5
+  ],
+  "want": "2027-02-18"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2027-02-14",
+   "2027-02-13"
+  ],
+  "want": 0
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2027-02-14"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2027-02-14"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-02-14",
+   -5
+  ],
+  "want": "2027-01-31"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-02-14",
+   -1
+  ],
+  "want": "2027-02-04"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-02-14",
+   0
+  ],
+  "want": "2027-02-14"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-02-14",
+   1
+  ],
+  "want": "2027-02-15"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-02-14",
+   5
+  ],
+  "want": "2027-02-19"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2027-02-14",
+   "2027-02-14"
+  ],
+  "want": 0
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2027-02-15"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2027-02-15"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-02-15",
+   -5
+  ],
+  "want": "2027-02-01"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-02-15",
+   -1
+  ],
+  "want": "2027-02-14"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-02-15",
+   0
+  ],
+  "want": "2027-02-15"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-02-15",
+   1
+  ],
+  "want": "2027-02-16"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-02-15",
+   5
+  ],
+  "want": "2027-02-22"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2027-02-14",
+   "2027-02-15"
+  ],
+  "want": 1
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2027-02-16"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2027-02-16"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-02-16",
+   -5
+  ],
+  "want": "2027-02-02"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-02-16",
+   -1
+  ],
+  "want": "2027-02-15"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-02-16",
+   0
+  ],
+  "want": "2027-02-16"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-02-16",
+   1
+  ],
+  "want": "2027-02-17"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-02-16",
+   5
+  ],
+  "want": "2027-02-23"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2027-02-14",
+   "2027-02-16"
+  ],
+  "want": 2
+ },
+ {
+  "function": "holidays.is_holiday",
+  "args": [
+   "CN",
+   "2027-02-14"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2027-05-06"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2027-05-06"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-05-06",
+   -5
+  ],
+  "want": "2027-04-26"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-05-06",
+   -1
+  ],
+  "want": "2027-04-30"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-05-06",
+   0
+  ],
+  "want": "2027-05-06"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-05-06",
+   1
+  ],
+  "want": "2027-05-07"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-05-06",
+   5
+  ],
+  "want": "2027-05-12"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2027-05-08",
+   "2027-05-06"
+  ],
+  "want": -2
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2027-05-07"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2027-05-07"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-05-07",
+   -5
+  ],
+  "want": "2027-04-27"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-05-07",
+   -1
+  ],
+  "want": "2027-05-06"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-05-07",
+   0
+  ],
+  "want": "2027-05-07"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-05-07",
+   1
+  ],
+  "want": "2027-05-08"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-05-07",
+   5
+  ],
+  "want": "2027-05-13"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2027-05-08",
+   "2027-05-07"
+  ],
+  "want": -1
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2027-05-08"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2027-05-08"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-05-08",
+   -5
+  ],
+  "want": "2027-04-28"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-05-08",
+   -1
+  ],
+  "want": "2027-05-07"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-05-08",
+   0
+  ],
+  "want": "2027-05-08"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-05-08",
+   1
+  ],
+  "want": "2027-05-10"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-05-08",
+   5
+  ],
+  "want": "2027-05-14"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2027-05-08",
+   "2027-05-08"
+  ],
+  "want": 0
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2027-05-09"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2027-05-09"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-05-09",
+   -5
+  ],
+  "want": "2027-04-29"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-05-09",
+   -1
+  ],
+  "want": "2027-05-08"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-05-09",
+   0
+  ],
+  "want": "2027-05-09"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-05-09",
+   1
+  ],
+  "want": "2027-05-10"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-05-09",
+   5
+  ],
+  "want": "2027-05-14"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2027-05-08",
+   "2027-05-09"
+  ],
+  "want": 1
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2027-05-10"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2027-05-10"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-05-10",
+   -5
+  ],
+  "want": "2027-04-29"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-05-10",
+   -1
+  ],
+  "want": "2027-05-08"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-05-10",
+   0
+  ],
+  "want": "2027-05-10"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-05-10",
+   1
+  ],
+  "want": "2027-05-11"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-05-10",
+   5
+  ],
+  "want": "2027-05-17"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2027-05-08",
+   "2027-05-10"
+  ],
+  "want": 1
+ },
+ {
+  "function": "holidays.is_holiday",
+  "args": [
+   "CN",
+   "2027-05-08"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2027-09-24"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2027-09-24"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-09-24",
+   -5
+  ],
+  "want": "2027-09-17"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-09-24",
+   -1
+  ],
+  "want": "2027-09-23"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-09-24",
+   0
+  ],
+  "want": "2027-09-24"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-09-24",
+   1
+  ],
+  "want": "2027-09-26"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-09-24",
+   5
+  ],
+  "want": "2027-09-30"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2027-09-26",
+   "2027-09-24"
+  ],
+  "want": -1
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2027-09-25"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2027-09-25"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-09-25",
+   -5
+  ],
+  "want": "2027-09-20"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-09-25",
+   -1
+  ],
+  "want": "2027-09-24"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-09-25",
+   0
+  ],
+  "want": "2027-09-25"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-09-25",
+   1
+  ],
+  "want": "2027-09-26"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-09-25",
+   5
+  ],
+  "want": "2027-09-30"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2027-09-26",
+   "2027-09-25"
+  ],
+  "want": 0
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2027-09-26"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2027-09-26"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-09-26",
+   -5
+  ],
+  "want": "2027-09-20"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-09-26",
+   -1
+  ],
+  "want": "2027-09-24"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-09-26",
+   0
+  ],
+  "want": "2027-09-26"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-09-26",
+   1
+  ],
+  "want": "2027-09-27"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-09-26",
+   5
+  ],
+  "want": "2027-10-08"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2027-09-26",
+   "2027-09-26"
+  ],
+  "want": 0
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2027-09-27"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2027-09-27"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-09-27",
+   -5
+  ],
+  "want": "2027-09-21"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-09-27",
+   -1
+  ],
+  "want": "2027-09-26"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-09-27",
+   0
+  ],
+  "want": "2027-09-27"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-09-27",
+   1
+  ],
+  "want": "2027-09-28"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-09-27",
+   5
+  ],
+  "want": "2027-10-09"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2027-09-26",
+   "2027-09-27"
+  ],
+  "want": 1
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2027-09-28"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2027-09-28"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-09-28",
+   -5
+  ],
+  "want": "2027-09-22"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-09-28",
+   -1
+  ],
+  "want": "2027-09-27"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-09-28",
+   0
+  ],
+  "want": "2027-09-28"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-09-28",
+   1
+  ],
+  "want": "2027-09-29"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-09-28",
+   5
+  ],
+  "want": "2027-10-11"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2027-09-26",
+   "2027-09-28"
+  ],
+  "want": 2
+ },
+ {
+  "function": "holidays.is_holiday",
+  "args": [
+   "CN",
+   "2027-09-26"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2027-10-07"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2027-10-07"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-10-07",
+   -5
+  ],
+  "want": "2027-09-26"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-10-07",
+   -1
+  ],
+  "want": "2027-09-30"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-10-07",
+   0
+  ],
+  "want": "2027-10-07"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-10-07",
+   1
+  ],
+  "want": "2027-10-08"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-10-07",
+   5
+  ],
+  "want": "2027-10-13"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2027-10-09",
+   "2027-10-07"
+  ],
+  "want": -1
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2027-10-08"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2027-10-08"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-10-08",
+   -5
+  ],
+  "want": "2027-09-26"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-10-08",
+   -1
+  ],
+  "want": "2027-09-30"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-10-08",
+   0
+  ],
+  "want": "2027-10-08"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-10-08",
+   1
+  ],
+  "want": "2027-10-09"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-10-08",
+   5
+  ],
+  "want": "2027-10-14"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2027-10-09",
+   "2027-10-08"
+  ],
+  "want": -1
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2027-10-09"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2027-10-09"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-10-09",
+   -5
+  ],
+  "want": "2027-09-27"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-10-09",
+   -1
+  ],
+  "want": "2027-10-08"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-10-09",
+   0
+  ],
+  "want": "2027-10-09"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-10-09",
+   1
+  ],
+  "want": "2027-10-11"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-10-09",
+   5
+  ],
+  "want": "2027-10-15"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2027-10-09",
+   "2027-10-09"
+  ],
+  "want": 0
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2027-10-10"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2027-10-10"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-10-10",
+   -5
+  ],
+  "want": "2027-09-28"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-10-10",
+   -1
+  ],
+  "want": "2027-10-09"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-10-10",
+   0
+  ],
+  "want": "2027-10-10"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-10-10",
+   1
+  ],
+  "want": "2027-10-11"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-10-10",
+   5
+  ],
+  "want": "2027-10-15"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2027-10-09",
+   "2027-10-10"
+  ],
+  "want": 1
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "CN",
+   "2027-10-11"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2027-10-11"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-10-11",
+   -5
+  ],
+  "want": "2027-09-28"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-10-11",
+   -1
+  ],
+  "want": "2027-10-09"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-10-11",
+   0
+  ],
+  "want": "2027-10-11"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-10-11",
+   1
+  ],
+  "want": "2027-10-12"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-10-11",
+   5
+  ],
+  "want": "2027-10-18"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2027-10-09",
+   "2027-10-11"
+  ],
+  "want": 1
+ },
+ {
+  "function": "holidays.is_holiday",
+  "args": [
+   "CN",
+   "2027-10-09"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2025-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "CN",
+   "2028-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "CN",
+   "2027-12-31",
+   "2028-01-02"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "CN",
+   "2027-12-31",
+   1
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "CN",
+   "2027-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "CN",
+   "2028-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.coverage",
+  "args": [
    "CO"
   ],
   "want": [
@@ -10375,6 +14405,90 @@
  {
   "function": "holidays.coverage",
   "args": [
+   "IR"
+  ],
+  "want": [
+   2026,
+   2027
+  ]
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "IR",
+   "2026-01-01",
+   "2027-01-01"
+  ],
+  "want": 292
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "IR",
+   "2027-01-01",
+   "2028-01-01"
+  ],
+  "want": 287
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "IR",
+   "2025-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "IR",
+   "2028-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "IR",
+   "2027-12-31",
+   "2028-01-02"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "IR",
+   "2027-12-31",
+   1
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "IR",
+   "2027-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "IR",
+   "2028-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.coverage",
+  "args": [
    "IT"
   ],
   "want": [
@@ -12098,6 +16212,448 @@
   "args": [
    "RO",
    "2031-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.coverage",
+  "args": [
+   "RU"
+  ],
+  "want": [
+   2026,
+   2027
+  ]
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "RU",
+   "2026-01-01",
+   "2027-01-01"
+  ],
+  "want": 247
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "RU",
+   "2027-01-01",
+   "2028-01-01"
+  ],
+  "want": 247
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "RU",
+   "2027-02-18"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "RU",
+   "2027-02-18"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "RU",
+   "2027-02-18",
+   -5
+  ],
+  "want": "2027-02-11"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "RU",
+   "2027-02-18",
+   -1
+  ],
+  "want": "2027-02-17"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "RU",
+   "2027-02-18",
+   0
+  ],
+  "want": "2027-02-18"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "RU",
+   "2027-02-18",
+   1
+  ],
+  "want": "2027-02-19"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "RU",
+   "2027-02-18",
+   5
+  ],
+  "want": "2027-02-26"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "RU",
+   "2027-02-20",
+   "2027-02-18"
+  ],
+  "want": -2
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "RU",
+   "2027-02-19"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "RU",
+   "2027-02-19"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "RU",
+   "2027-02-19",
+   -5
+  ],
+  "want": "2027-02-12"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "RU",
+   "2027-02-19",
+   -1
+  ],
+  "want": "2027-02-18"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "RU",
+   "2027-02-19",
+   0
+  ],
+  "want": "2027-02-19"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "RU",
+   "2027-02-19",
+   1
+  ],
+  "want": "2027-02-20"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "RU",
+   "2027-02-19",
+   5
+  ],
+  "want": "2027-03-01"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "RU",
+   "2027-02-20",
+   "2027-02-19"
+  ],
+  "want": -1
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "RU",
+   "2027-02-20"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "RU",
+   "2027-02-20"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "RU",
+   "2027-02-20",
+   -5
+  ],
+  "want": "2027-02-15"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "RU",
+   "2027-02-20",
+   -1
+  ],
+  "want": "2027-02-19"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "RU",
+   "2027-02-20",
+   0
+  ],
+  "want": "2027-02-20"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "RU",
+   "2027-02-20",
+   1
+  ],
+  "want": "2027-02-24"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "RU",
+   "2027-02-20",
+   5
+  ],
+  "want": "2027-03-02"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "RU",
+   "2027-02-20",
+   "2027-02-20"
+  ],
+  "want": 0
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "RU",
+   "2027-02-21"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "RU",
+   "2027-02-21"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "RU",
+   "2027-02-21",
+   -5
+  ],
+  "want": "2027-02-16"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "RU",
+   "2027-02-21",
+   -1
+  ],
+  "want": "2027-02-20"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "RU",
+   "2027-02-21",
+   0
+  ],
+  "want": "2027-02-21"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "RU",
+   "2027-02-21",
+   1
+  ],
+  "want": "2027-02-24"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "RU",
+   "2027-02-21",
+   5
+  ],
+  "want": "2027-03-02"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "RU",
+   "2027-02-20",
+   "2027-02-21"
+  ],
+  "want": 1
+ },
+ {
+  "function": "holidays.is_makeup_workday",
+  "args": [
+   "RU",
+   "2027-02-22"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "RU",
+   "2027-02-22"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "RU",
+   "2027-02-22",
+   -5
+  ],
+  "want": "2027-02-16"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "RU",
+   "2027-02-22",
+   -1
+  ],
+  "want": "2027-02-20"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "RU",
+   "2027-02-22",
+   0
+  ],
+  "want": "2027-02-22"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "RU",
+   "2027-02-22",
+   1
+  ],
+  "want": "2027-02-24"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "RU",
+   "2027-02-22",
+   5
+  ],
+  "want": "2027-03-02"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "RU",
+   "2027-02-20",
+   "2027-02-22"
+  ],
+  "want": 1
+ },
+ {
+  "function": "holidays.is_holiday",
+  "args": [
+   "RU",
+   "2027-02-20"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "RU",
+   "2025-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "RU",
+   "2028-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "RU",
+   "2027-12-31",
+   "2028-01-02"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "RU",
+   "2027-12-31",
+   1
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "RU",
+   "2027-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "RU",
+   "2028-01-01"
   ],
   "want": null,
   "error": "no_coverage"
