@@ -7039,6 +7039,120 @@
  {
   "function": "holidays.coverage",
   "args": [
+   "BO"
+  ],
+  "want": [
+   2026,
+   2027,
+   2028,
+   2029,
+   2030
+  ]
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "BO",
+   "2026-01-01",
+   "2027-01-01"
+  ],
+  "want": 247
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "BO",
+   "2027-01-01",
+   "2028-01-01"
+  ],
+  "want": 252
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "BO",
+   "2028-01-01",
+   "2029-01-01"
+  ],
+  "want": 251
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "BO",
+   "2029-01-01",
+   "2030-01-01"
+  ],
+  "want": 250
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "BO",
+   "2030-01-01",
+   "2031-01-01"
+  ],
+  "want": 251
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "BO",
+   "2025-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "BO",
+   "2031-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "BO",
+   "2030-12-31",
+   "2031-01-02"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "BO",
+   "2030-12-31",
+   1
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "BO",
+   "2030-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "BO",
+   "2031-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.coverage",
+  "args": [
    "BR"
   ],
   "want": [
@@ -11037,6 +11151,120 @@
   "function": "holidays.next_holiday",
   "args": [
    "PT",
+   "2031-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.coverage",
+  "args": [
+   "PY"
+  ],
+  "want": [
+   2026,
+   2027,
+   2028,
+   2029,
+   2030
+  ]
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "PY",
+   "2026-01-01",
+   "2027-01-01"
+  ],
+  "want": 247
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "PY",
+   "2027-01-01",
+   "2028-01-01"
+  ],
+  "want": 254
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "PY",
+   "2028-01-01",
+   "2029-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "PY",
+   "2029-01-01",
+   "2030-01-01"
+  ],
+  "want": 250
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "PY",
+   "2030-01-01",
+   "2031-01-01"
+  ],
+  "want": 250
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "PY",
+   "2025-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "PY",
+   "2031-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "PY",
+   "2030-12-31",
+   "2031-01-02"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "PY",
+   "2030-12-31",
+   1
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "PY",
+   "2030-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "PY",
    "2031-01-01"
   ],
   "want": null,
