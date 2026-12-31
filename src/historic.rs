@@ -9,6 +9,7 @@ use crate::generated_historic::{BY_FORMER_ALPHA2, BY_SUCCESSOR, HISTORIC_COUNTRI
 /// `alpha2`, `alpha3`, and `numeric` store the withdrawn ISO 3166-1 codes.
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
 #[non_exhaustive]
+#[cfg_attr(feature = "serde", derive(serde::Serialize))]
 pub struct Country {
     /// Four-letter ISO 3166-3 code, such as `"SUHH"`.
     pub code: &'static str,
@@ -17,12 +18,15 @@ pub struct Country {
     /// Withdrawn ISO 3166-1 alpha-3 code.
     pub alpha3: &'static str,
     /// Withdrawn ISO 3166-1 numeric code, or empty when none was assigned.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "str::is_empty"))]
     pub numeric: &'static str,
     /// Former country name.
     pub name: &'static str,
     /// Withdrawal date (`YYYY` or `YYYY-MM-DD`) when recorded.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub withdrawn: Option<&'static str>,
     /// Successor ISO 3166-1 alpha-2 codes.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "<[_]>::is_empty"))]
     pub successors: &'static [&'static str],
 }
 

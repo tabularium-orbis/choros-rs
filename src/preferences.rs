@@ -13,12 +13,16 @@ use crate::holidays::{Date, Weekday};
 /// Default measurement system for a country.
 #[derive(Clone, Copy, Debug, Eq, Hash, PartialEq)]
 #[non_exhaustive]
+#[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]
 pub enum MeasurementSystem {
     /// Metric (SI).
+    #[cfg_attr(feature = "serde", serde(rename = "metric"))]
     Metric,
     /// US customary units.
+    #[cfg_attr(feature = "serde", serde(rename = "US"))]
     Us,
     /// UK imperial/mixed units.
+    #[cfg_attr(feature = "serde", serde(rename = "UK"))]
     Uk,
 }
 
@@ -36,6 +40,8 @@ impl MeasurementSystem {
 /// Default temperature scale for a country.
 #[derive(Clone, Copy, Debug, Eq, Hash, PartialEq)]
 #[non_exhaustive]
+#[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]
+#[cfg_attr(feature = "serde", serde(rename_all = "snake_case"))]
 pub enum TemperatureUnit {
     /// Degrees Celsius.
     Celsius,
@@ -56,10 +62,12 @@ impl TemperatureUnit {
 /// Default paper size for a country.
 #[derive(Clone, Copy, Debug, Eq, Hash, PartialEq)]
 #[non_exhaustive]
+#[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]
 pub enum PaperSize {
     /// ISO 216 A4.
     A4,
     /// North American US Letter.
+    #[cfg_attr(feature = "serde", serde(rename = "US-Letter"))]
     UsLetter,
 }
 
@@ -76,10 +84,13 @@ impl PaperSize {
 /// Preferred clock format (12-hour vs 24-hour).
 #[derive(Clone, Copy, Debug, Eq, Hash, PartialEq)]
 #[non_exhaustive]
+#[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]
 pub enum HourCycle {
     /// 12-hour clock.
+    #[cfg_attr(feature = "serde", serde(rename = "12h"))]
     H12,
     /// 24-hour clock.
+    #[cfg_attr(feature = "serde", serde(rename = "24h"))]
     H24,
 }
 
@@ -96,6 +107,8 @@ impl HourCycle {
 /// Component ordering in short numeric dates.
 #[derive(Clone, Copy, Debug, Eq, Hash, PartialEq)]
 #[non_exhaustive]
+#[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]
+#[cfg_attr(feature = "serde", serde(rename_all = "UPPERCASE"))]
 pub enum DateOrder {
     /// Day-Month-Year.
     Dmy,
@@ -119,6 +132,8 @@ impl DateOrder {
 /// CLDR default calendar system for a country.
 #[derive(Clone, Copy, Debug, Eq, Hash, PartialEq)]
 #[non_exhaustive]
+#[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]
+#[cfg_attr(feature = "serde", serde(rename_all = "snake_case"))]
 pub enum CalendarSystem {
     /// Gregorian calendar.
     Gregorian,
@@ -142,18 +157,25 @@ impl CalendarSystem {
 /// CLDR default decimal numbering system for a country.
 #[derive(Clone, Copy, Debug, Eq, Hash, PartialEq)]
 #[non_exhaustive]
+#[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]
 pub enum NumberingSystem {
     /// Western Arabic / Latin digits (`latn`).
+    #[cfg_attr(feature = "serde", serde(rename = "latn"))]
     Latin,
     /// Eastern Arabic-Indic digits (`arab`).
+    #[cfg_attr(feature = "serde", serde(rename = "arab"))]
     Arabic,
     /// Extended Arabic-Indic digits (`arabext`).
+    #[cfg_attr(feature = "serde", serde(rename = "arabext"))]
     ArabicExt,
     /// Bengali digits (`beng`).
+    #[cfg_attr(feature = "serde", serde(rename = "beng"))]
     Bengali,
     /// Devanagari digits (`deva`).
+    #[cfg_attr(feature = "serde", serde(rename = "deva"))]
     Devanagari,
     /// Myanmar digits (`mymr`).
+    #[cfg_attr(feature = "serde", serde(rename = "mymr"))]
     Myanmar,
 }
 
@@ -174,10 +196,12 @@ impl NumberingSystem {
 /// CLDR regional defaults for a country or territory.
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
 #[non_exhaustive]
+#[cfg_attr(feature = "serde", derive(serde::Serialize))]
 pub struct Preferences {
     /// ISO 3166-1 alpha-2 country code.
     pub country: &'static str,
     /// CLDR preferred primary language code, when present.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub preferred_language: Option<&'static str>,
     /// Default measurement system.
     pub measurement_system: MeasurementSystem,

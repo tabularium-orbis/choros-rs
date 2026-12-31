@@ -8,22 +8,31 @@ use crate::subdivision;
 
 /// Structured address component token from `libaddressinput`.
 #[derive(Clone, Copy, Debug, Eq, Hash, PartialEq)]
+#[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]
 pub enum Field {
     /// Recipient name (`%N`).
+    #[cfg_attr(feature = "serde", serde(rename = "N"))]
     Name,
     /// Organization (`%O`).
+    #[cfg_attr(feature = "serde", serde(rename = "O"))]
     Organization,
     /// Street address lines (`%A`).
+    #[cfg_attr(feature = "serde", serde(rename = "A"))]
     Street,
     /// Dependent locality / neighborhood (`%D`).
+    #[cfg_attr(feature = "serde", serde(rename = "D"))]
     DependentLocality,
     /// City / locality / post town (`%C`).
+    #[cfg_attr(feature = "serde", serde(rename = "C"))]
     City,
     /// Administrative area / state / province / prefecture (`%S`).
+    #[cfg_attr(feature = "serde", serde(rename = "S"))]
     State,
     /// Postal code / ZIP / CEP / postcode (`%Z`).
+    #[cfg_attr(feature = "serde", serde(rename = "Z"))]
     PostalCode,
     /// Sorting code / CEDEX (`%X`).
+    #[cfg_attr(feature = "serde", serde(rename = "X"))]
     SortingCode,
 }
 
@@ -61,69 +70,94 @@ impl Field {
 /// Country-level postal address rules and field metadata from `libaddressinput`.
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
 #[non_exhaustive]
+#[cfg_attr(feature = "serde", derive(serde::Serialize))]
 pub struct Format {
     /// ISO 3166-1 alpha-2 country code.
     pub country: &'static str,
     /// Primary address format template (e.g. `"%N%n%O%n%A%n%C, %S %Z"`).
     pub template: &'static str,
     /// Latin/romanized template (`lfmt`), when defined.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub latin_template: Option<&'static str>,
     /// Required address fields in template order.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "<[_]>::is_empty"))]
     pub required: &'static [Field],
     /// Fields formatted in uppercase when rendering.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "<[_]>::is_empty"))]
     pub uppercase: &'static [Field],
     /// Postal code full-match regular expression, when present.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub postal_code_pattern: Option<&'static str>,
     /// Representative postal code example, when present.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub postal_code_example: Option<&'static str>,
     /// Local label for postal code (e.g. `"zip"`, `"postal"`, `"eircode"`).
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub postal_code_type: Option<&'static str>,
     /// Local label for administrative area (e.g. `"state"`, `"province"`, `"prefecture"`).
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub state_type: Option<&'static str>,
     /// Local label for locality (e.g. `"city"`, `"post_town"`).
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub locality_type: Option<&'static str>,
     /// Local label for dependent locality (e.g. `"neighborhood"`, `"suburb"`).
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub sublocality_type: Option<&'static str>,
 }
 
 /// Subdivision-level postal metadata from `libaddressinput`.
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
 #[non_exhaustive]
+#[cfg_attr(feature = "serde", derive(serde::Serialize))]
 pub struct SubdivisionFormat {
     /// ISO 3166-1 alpha-2 country code.
     pub country: &'static str,
     /// Administrative key in `libaddressinput`.
     pub key: &'static str,
     /// Matching ISO 3166-2 subdivision code, when available.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub code: Option<&'static str>,
     /// Localized/native subdivision name, when distinct from `key`.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub name: Option<&'static str>,
     /// Latin/romanized subdivision name, when available.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub latin_name: Option<&'static str>,
     /// Postal-code prefix pattern for this subdivision, when defined.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub postal_code_pattern: Option<&'static str>,
     /// Representative postal code example, when defined.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub postal_code_example: Option<&'static str>,
 }
 
 /// Structured address fields for [`render`], [`render_latin`], and [`validate`].
 #[derive(Clone, Debug, Default, Eq, PartialEq)]
+#[cfg_attr(feature = "serde", derive(serde::Serialize))]
 pub struct Input<'a> {
     /// Recipient name (`%N`).
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "str::is_empty"))]
     pub name: &'a str,
     /// Organization (`%O`).
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "str::is_empty"))]
     pub organization: &'a str,
     /// Street address lines (`%A`).
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "<[_]>::is_empty"))]
     pub street_lines: &'a [&'a str],
     /// Dependent locality / neighborhood (`%D`).
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "str::is_empty"))]
     pub dependent_locality: &'a str,
     /// City / locality (`%C`).
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "str::is_empty"))]
     pub city: &'a str,
     /// Administrative area / state / province (`%S`).
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "str::is_empty"))]
     pub state: &'a str,
     /// Postal code (`%Z`).
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "str::is_empty"))]
     pub postal_code: &'a str,
     /// Sorting code (`%X`).
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "str::is_empty"))]
     pub sorting_code: &'a str,
 }
 
@@ -145,6 +179,8 @@ impl<'a> Input<'a> {
 /// Validation issue classification returned by [`validate`].
 #[derive(Clone, Copy, Debug, Eq, Hash, PartialEq)]
 #[non_exhaustive]
+#[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]
+#[cfg_attr(feature = "serde", serde(rename_all = "snake_case"))]
 pub enum IssueCode {
     /// Country code is not recognized.
     UnknownCountry,
@@ -170,8 +206,10 @@ impl IssueCode {
 
 /// A validation problem reported by [`validate`].
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
+#[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]
 pub struct Issue {
     /// Affected field, or `None` for [`IssueCode::UnknownCountry`].
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub field: Option<Field>,
     /// Issue classification.
     pub code: IssueCode,

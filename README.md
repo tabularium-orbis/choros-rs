@@ -29,6 +29,23 @@ Requires Rust 1.85 or later.
 cargo add choros
 ```
 
+### Serde
+
+The optional `serde` feature serializes catalog records with the field names and
+values of the Choros data export. Absent values are omitted, except a missing
+currency symbol, which is `""`. Countries also carry their `flag`, and holidays
+their `country` and `subdivision`.
+
+```sh
+cargo add choros --features serde
+```
+
+Enums and value types such as `Date`, `Tag` and `Coordinates` also implement
+`Deserialize`. Catalog records borrow static data, so they only implement
+`Serialize`: store a code and look the record up again. Dates are `YYYY-MM-DD`
+strings and weekdays are lowercase names, unlike the Go library's JSON encoding,
+which uses timestamps and numbers.
+
 ## Example
 
 ```rust
@@ -150,7 +167,7 @@ Without a version, `scripts/update-data.sh` downloads the pinned release again
 and checks it. The generator itself works offline.
 
 The generator in `generator/` is not published. Generated tables are checked in,
-so the `choros` crate has no dependencies and builds without network access.
+so the `choros` crate has no dependencies by default and builds without network access.
 `cargo run -p choros-gen -- --check` fails if the tables are out of date.
 
 ## Licensing

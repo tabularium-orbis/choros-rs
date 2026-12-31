@@ -13,6 +13,7 @@ use crate::generated_timezones::{
 /// A canonical IANA Time Zone Database entry from `zone1970.tab`.
 #[derive(Clone, Copy, Debug, PartialEq)]
 #[non_exhaustive]
+#[cfg_attr(feature = "serde", derive(serde::Serialize))]
 pub struct Zone {
     /// Canonical IANA timezone identifier, such as `America/Sao_Paulo`.
     pub id: &'static str,
@@ -21,10 +22,13 @@ pub struct Zone {
     /// Reference coordinates of the zone's principal city.
     pub coordinates: Coordinates,
     /// Optional zone description from `zone1970.tab`.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub comment: Option<&'static str>,
     /// Legacy IANA `backward` aliases that map to this canonical zone.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "<[_]>::is_empty"))]
     pub aliases: &'static [&'static str],
     /// Primary Windows timezone name from CLDR `windowsZones.json`, if mapped.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub windows: Option<&'static str>,
 }
 
