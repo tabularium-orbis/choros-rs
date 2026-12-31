@@ -8,30 +8,39 @@ on:
       tag:
         description: Optional Choros release tag (defaults to latest release)
         required: false
+  repository_dispatch:
+    types: [choros-data-released]
 
 permissions:
   contents: read
+
+concurrency: update-choros-data
 
 jobs:
   update:
     runs-on: ubuntu-latest
     permissions:
+      actions: write # Dispatch CI on the bot branch.
       contents: write
       pull-requests: write
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
-          persist-credentials: true
+          persist-credentials: false
       - name: Resolve latest Choros data release
         id: resolve
         env:
           GH_TOKEN: ${{ github.token }}
-          INPUT_TAG: ${{ inputs.tag }}
+          INPUT_TAG: ${{ inputs.tag || github.event.client_payload.tag }}
         run: |
           if [ -n "$INPUT_TAG" ]; then
             tag="$INPUT_TAG"
           else
             tag="$(gh release list -R tabularium-orbis/choros --exclude-drafts --exclude-pre-releases --limit 1 --json tagName --jq '.[0].tagName')"
+          fi
+          if [[ ! $tag =~ ^v1\.[0-9]{8}\.[0-9]+$ ]]; then
+            echo "::error::Invalid Choros release tag: $tag"
+            exit 1
           fi
           pinned="$(sed -n 's/^[0-9a-f]\{64\}  choros-data-\(v[0-9.]*\)\.tar\.gz$/\1/p' data/choros-data.sha256)"
           echo "tag=$tag" >> "$GITHUB_OUTPUT"
@@ -60,30 +69,26 @@ jobs:
           RUSTDOCFLAGS="-D warnings" cargo doc --no-deps --locked
           cargo clippy --locked --workspace --all-targets -- -D warnings
           cargo test --locked --workspace
-      - name: Open or update pull request
+          cargo package --locked --allow-dirty
+      - name: Create Pull Request
         if: steps.resolve.outputs.changed == 'true'
+        id: pr
+        uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8
+        with:
+          branch: chore/update-data
+          commit-message: "chore(data): update choros-data to ${{ steps.resolve.outputs.tag }}"
+          title: "chore(data): update choros-data to ${{ steps.resolve.outputs.tag }}"
+          body: |
+            Updates pinned Choros data export from `${{ steps.resolve.outputs.pinned }}` to `${{ steps.resolve.outputs.tag }}` via `scripts/update-data.sh` and regenerates the Rust catalog tables.
+          add-paths: |
+            data/
+            LICENSES/
+            src/generated*.rs
+          sign-commits: true
+          delete-branch: true
+      - name: Run required checks on the bot branch
+        if: steps.pr.outputs.pull-request-operation == 'created' || steps.pr.outputs.pull-request-operation == 'updated'
         env:
           GH_TOKEN: ${{ github.token }}
-          TAG: ${{ steps.resolve.outputs.tag }}
-          PINNED: ${{ steps.resolve.outputs.pinned }}
-        run: |
-          if [ -z "$(git status --porcelain)" ]; then
-            echo "No changes after regeneration."
-            exit 0
-          fi
-          branch="chore/update-data-$TAG"
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout -B "$branch"
-          git add data/ LICENSES/ src/generated*.rs
-          git commit -m "chore(data): update choros-data to $TAG"
-          git push --force-with-lease -u origin "$branch"
-          if gh pr list --head "$branch" --state open --json number --jq '.[0].number' | grep -q .; then
-            echo "Updated existing PR for $branch."
-          else
-            gh pr create \
-              --base main \
-              --head "$branch" \
-              --title "chore(data): update choros-data to $TAG" \
-              --body "Updates pinned Choros data export from \`$PINNED\` to \`$TAG\` via \`scripts/update-data.sh\` and regenerates the Rust catalog tables."
-          fi
+          PR_BRANCH: ${{ steps.pr.outputs.pull-request-branch }}
+        run: gh workflow run ci.yml --ref "$PR_BRANCH"
