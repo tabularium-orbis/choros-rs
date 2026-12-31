@@ -36,6 +36,7 @@ jobs:
           git diff --exit-code
           cargo run --locked -p choros-gen -- --check
           cargo test --locked --workspace
+          cargo test --locked --features serde
           cargo package --locked
       - name: Check whether version is already published
         id: check_published
