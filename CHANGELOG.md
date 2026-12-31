@@ -5,6 +5,19 @@ All notable changes to this crate are documented in this file. Versions follow
 
 ## [Unreleased]
 
+## [1.4.0] - 2026-12-31
+
+### Added
+
+- China (`CN`) national holidays for 2026–2027 from State Council General Office notices (`国办发明电〔2025〕7号` and `国办发明电〔2026〕10号`), including 6 make-up workdays in 2026 and 5 in 2027.
+- Russia (`RU`) statutory non-working holidays under Labor Code Art. 112 with transferred rest days for 2026 (Decree No. 1466) and 2027 (Decree No. 1187), including the Saturday `2027-02-20` make-up workday.
+- Iran (`IR`) public holidays for 2026–2027 from the University of Tehran Institute of Geophysics official calendar (1405/1406 SH), with fixed solar dates and 2026 lunar dates marked `Confirmed` and 2027 lunar dates marked `Calculated` pending official moon sighting.
+- The holiday catalog now covers 54 countries.
+
+### Changed
+
+- Updated bundled data export to `v1.20261231.4`.
+
 ## [1.3.1] - 2026-12-31
 
 ### Changed
