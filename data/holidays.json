@@ -3187,23 +3187,8 @@
    },
    {
     "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm",
-    "published": "2023-12-22"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
-    "published": "1949-04-13"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm",
-    "published": "1980-07-01"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm",
-    "published": "1995-09-13"
+    "url": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987",
+    "published": "2026-12-29"
    }
   ],
   "years": [
@@ -3394,90 +3379,185 @@
       "name": "Confraternização Universal",
       "english_name": "New Year's Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
+     },
+     {
+      "date": "2027-01-04",
+      "name": "Preparação para Posse Presidencial",
+      "english_name": "Presidential Inauguration Preparation",
+      "type": "optional",
+      "status": "confirmed",
+      "observed": false,
+      "note": "Esplanada dos Ministérios, Brasília, DF",
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
+     },
+     {
+      "date": "2027-01-05",
+      "name": "Posse Presidencial",
+      "english_name": "Presidential Inauguration",
+      "type": "optional",
+      "status": "confirmed",
+      "observed": false,
+      "note": "Brasília, DF",
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
+     },
+     {
+      "date": "2027-02-08",
+      "name": "Carnaval",
+      "english_name": "Carnival",
+      "type": "optional",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
+     },
+     {
+      "date": "2027-02-09",
+      "name": "Carnaval",
+      "english_name": "Carnival",
+      "type": "optional",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
+     },
+     {
+      "date": "2027-02-10",
+      "name": "Quarta-feira de Cinzas",
+      "english_name": "Ash Wednesday",
+      "type": "optional",
+      "status": "confirmed",
+      "observed": false,
+      "note": "até as 14 horas",
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-03-26",
       "name": "Paixão de Cristo",
       "english_name": "Good Friday",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-04-21",
       "name": "Tiradentes",
       "english_name": "Tiradentes Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-05-01",
       "name": "Dia Mundial do Trabalho",
       "english_name": "Labour Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
+     },
+     {
+      "date": "2027-05-27",
+      "name": "Corpus Christi",
+      "english_name": "Corpus Christi",
+      "type": "optional",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
+     },
+     {
+      "date": "2027-05-28",
+      "name": "ponto facultativo",
+      "english_name": "Optional day off",
+      "type": "optional",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-09-07",
       "name": "Independência do Brasil",
       "english_name": "Independence Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-10-12",
       "name": "Nossa Senhora Aparecida",
       "english_name": "Our Lady of Aparecida",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
+     },
+     {
+      "date": "2027-11-01",
+      "name": "Dia do Servidor Público federal",
+      "english_name": "Federal Civil Servants' Day",
+      "type": "optional",
+      "status": "confirmed",
+      "observed": true,
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-02",
       "name": "Finados",
       "english_name": "All Souls' Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-15",
       "name": "Proclamação da República",
       "english_name": "Proclamation of the Republic",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-20",
       "name": "Dia Nacional de Zumbi e da Consciência Negra",
       "english_name": "National Zumbi and Black Consciousness Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
+     },
+     {
+      "date": "2027-12-24",
+      "name": "Véspera do Natal",
+      "english_name": "Christmas Eve",
+      "type": "optional",
+      "status": "confirmed",
+      "observed": false,
+      "note": "após às 13 horas",
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-12-25",
       "name": "Natal",
       "english_name": "Christmas Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
+     },
+     {
+      "date": "2027-12-31",
+      "name": "Véspera do Ano Novo",
+      "english_name": "New Year's Eve",
+      "type": "optional",
+      "status": "confirmed",
+      "observed": false,
+      "note": "após às 13 horas",
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      }
     ]
    }
@@ -35141,23 +35221,8 @@
    },
    {
     "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm",
-    "published": "2023-12-22"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
-    "published": "1949-04-13"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm",
-    "published": "1980-07-01"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm",
-    "published": "1995-09-13"
+    "url": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987",
+    "published": "2026-12-29"
    }
   ],
   "years": [
@@ -35318,9 +35383,9 @@
       "name": "Confraternização Universal",
       "english_name": "New Year's Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-01-20",
@@ -35354,27 +35419,27 @@
       "name": "Paixão de Cristo",
       "english_name": "Good Friday",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-04-21",
       "name": "Tiradentes",
       "english_name": "Tiradentes Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-05-01",
       "name": "Dia Mundial do Trabalho",
       "english_name": "Labour Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-06-15",
@@ -35399,36 +35464,36 @@
       "name": "Independência do Brasil",
       "english_name": "Independence Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-10-12",
       "name": "Nossa Senhora Aparecida",
       "english_name": "Our Lady of Aparecida",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-02",
       "name": "Finados",
       "english_name": "All Souls' Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-15",
       "name": "Proclamação da República",
       "english_name": "Proclamation of the Republic",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-17",
@@ -35444,18 +35509,18 @@
       "name": "Dia Nacional de Zumbi e da Consciência Negra",
       "english_name": "National Zumbi and Black Consciousness Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-12-25",
       "name": "Natal",
       "english_name": "Christmas Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      }
     ]
    }
@@ -35481,23 +35546,8 @@
    },
    {
     "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm",
-    "published": "2023-12-22"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
-    "published": "1949-04-13"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm",
-    "published": "1980-07-01"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm",
-    "published": "1995-09-13"
+    "url": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987",
+    "published": "2026-12-29"
    }
   ],
   "years": [
@@ -35631,36 +35681,36 @@
       "name": "Confraternização Universal",
       "english_name": "New Year's Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-03-26",
       "name": "Paixão de Cristo",
       "english_name": "Good Friday",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-04-21",
       "name": "Tiradentes",
       "english_name": "Tiradentes Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-05-01",
       "name": "Dia Mundial do Trabalho",
       "english_name": "Labour Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-06-24",
@@ -35685,9 +35735,9 @@
       "name": "Independência do Brasil",
       "english_name": "Independence Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-09-16",
@@ -35703,45 +35753,45 @@
       "name": "Nossa Senhora Aparecida",
       "english_name": "Our Lady of Aparecida",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-02",
       "name": "Finados",
       "english_name": "All Souls' Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-15",
       "name": "Proclamação da República",
       "english_name": "Proclamation of the Republic",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-20",
       "name": "Dia Nacional de Zumbi e da Consciência Negra",
       "english_name": "National Zumbi and Black Consciousness Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-12-25",
       "name": "Natal",
       "english_name": "Christmas Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      }
     ]
    }
@@ -35767,23 +35817,8 @@
    },
    {
     "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm",
-    "published": "2023-12-22"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
-    "published": "1949-04-13"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm",
-    "published": "1980-07-01"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm",
-    "published": "1995-09-13"
+    "url": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987",
+    "published": "2026-12-29"
    }
   ],
   "years": [
@@ -35908,36 +35943,36 @@
       "name": "Confraternização Universal",
       "english_name": "New Year's Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-03-26",
       "name": "Paixão de Cristo",
       "english_name": "Good Friday",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-04-21",
       "name": "Tiradentes",
       "english_name": "Tiradentes Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-05-01",
       "name": "Dia Mundial do Trabalho",
       "english_name": "Labour Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-09-05",
@@ -35953,45 +35988,45 @@
       "name": "Independência do Brasil",
       "english_name": "Independence Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-10-12",
       "name": "Nossa Senhora Aparecida",
       "english_name": "Our Lady of Aparecida",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-02",
       "name": "Finados",
       "english_name": "All Souls' Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-15",
       "name": "Proclamação da República",
       "english_name": "Proclamation of the Republic",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-20",
       "name": "Dia Nacional de Zumbi e da Consciência Negra",
       "english_name": "National Zumbi and Black Consciousness Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-12-08",
@@ -36007,9 +36042,9 @@
       "name": "Natal",
       "english_name": "Christmas Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      }
     ]
    }
@@ -36035,23 +36070,8 @@
    },
    {
     "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm",
-    "published": "2023-12-22"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
-    "published": "1949-04-13"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm",
-    "published": "1980-07-01"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm",
-    "published": "1995-09-13"
+    "url": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987",
+    "published": "2026-12-29"
    }
   ],
   "years": [
@@ -36194,9 +36214,9 @@
       "name": "Confraternização Universal",
       "english_name": "New Year's Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-03-19",
@@ -36212,27 +36232,27 @@
       "name": "Paixão de Cristo",
       "english_name": "Good Friday",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-04-21",
       "name": "Tiradentes",
       "english_name": "Tiradentes Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-05-01",
       "name": "Dia Mundial do Trabalho",
       "english_name": "Labour Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-05-15",
@@ -36257,9 +36277,9 @@
       "name": "Independência do Brasil",
       "english_name": "Independence Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-09-13",
@@ -36275,45 +36295,45 @@
       "name": "Nossa Senhora Aparecida",
       "english_name": "Our Lady of Aparecida",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-02",
       "name": "Finados",
       "english_name": "All Souls' Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-15",
       "name": "Proclamação da República",
       "english_name": "Proclamation of the Republic",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-20",
       "name": "Dia Nacional de Zumbi e da Consciência Negra",
       "english_name": "National Zumbi and Black Consciousness Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-12-25",
       "name": "Natal",
       "english_name": "Christmas Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      }
     ]
    }
@@ -36339,23 +36359,8 @@
    },
    {
     "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm",
-    "published": "2023-12-22"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
-    "published": "1949-04-13"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm",
-    "published": "1980-07-01"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm",
-    "published": "1995-09-13"
+    "url": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987",
+    "published": "2026-12-29"
    }
   ],
   "years": [
@@ -36471,36 +36476,36 @@
       "name": "Confraternização Universal",
       "english_name": "New Year's Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-03-26",
       "name": "Paixão de Cristo",
       "english_name": "Good Friday",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-04-21",
       "name": "Tiradentes",
       "english_name": "Tiradentes Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-05-01",
       "name": "Dia Mundial do Trabalho",
       "english_name": "Labour Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-07-02",
@@ -36516,54 +36521,54 @@
       "name": "Independência do Brasil",
       "english_name": "Independence Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-10-12",
       "name": "Nossa Senhora Aparecida",
       "english_name": "Our Lady of Aparecida",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-02",
       "name": "Finados",
       "english_name": "All Souls' Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-15",
       "name": "Proclamação da República",
       "english_name": "Proclamation of the Republic",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-20",
       "name": "Dia Nacional de Zumbi e da Consciência Negra",
       "english_name": "National Zumbi and Black Consciousness Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-12-25",
       "name": "Natal",
       "english_name": "Christmas Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      }
     ]
    }
@@ -36589,23 +36594,8 @@
    },
    {
     "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm",
-    "published": "2023-12-22"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
-    "published": "1949-04-13"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm",
-    "published": "1980-07-01"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm",
-    "published": "1995-09-13"
+    "url": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987",
+    "published": "2026-12-29"
    }
   ],
   "years": [
@@ -36730,9 +36720,9 @@
       "name": "Confraternização Universal",
       "english_name": "New Year's Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-03-19",
@@ -36757,81 +36747,81 @@
       "name": "Paixão de Cristo",
       "english_name": "Good Friday",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-04-21",
       "name": "Tiradentes",
       "english_name": "Tiradentes Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-05-01",
       "name": "Dia Mundial do Trabalho",
       "english_name": "Labour Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-09-07",
       "name": "Independência do Brasil",
       "english_name": "Independence Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-10-12",
       "name": "Nossa Senhora Aparecida",
       "english_name": "Our Lady of Aparecida",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-02",
       "name": "Finados",
       "english_name": "All Souls' Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-15",
       "name": "Proclamação da República",
       "english_name": "Proclamation of the Republic",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-20",
       "name": "Dia Nacional de Zumbi e da Consciência Negra",
       "english_name": "National Zumbi and Black Consciousness Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-12-25",
       "name": "Natal",
       "english_name": "Christmas Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      }
     ]
    }
@@ -36853,23 +36843,8 @@
    },
    {
     "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm",
-    "published": "2023-12-22"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
-    "published": "1949-04-13"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm",
-    "published": "1980-07-01"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm",
-    "published": "1995-09-13"
+    "url": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987",
+    "published": "2026-12-29"
    },
    {
     "country": "BR",
@@ -36990,81 +36965,81 @@
       "name": "Confraternização Universal",
       "english_name": "New Year's Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-03-26",
       "name": "Paixão de Cristo",
       "english_name": "Good Friday",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-04-21",
       "name": "Tiradentes",
       "english_name": "Tiradentes Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-05-01",
       "name": "Dia Mundial do Trabalho",
       "english_name": "Labour Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-09-07",
       "name": "Independência do Brasil",
       "english_name": "Independence Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-10-12",
       "name": "Nossa Senhora Aparecida",
       "english_name": "Our Lady of Aparecida",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-02",
       "name": "Finados",
       "english_name": "All Souls' Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-15",
       "name": "Proclamação da República",
       "english_name": "Proclamation of the Republic",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-20",
       "name": "Dia Nacional de Zumbi e da Consciência Negra",
       "english_name": "National Zumbi and Black Consciousness Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-30",
@@ -37080,9 +37055,9 @@
       "name": "Natal",
       "english_name": "Christmas Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      }
     ]
    }
@@ -37104,23 +37079,8 @@
    },
    {
     "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm",
-    "published": "2023-12-22"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
-    "published": "1949-04-13"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm",
-    "published": "1980-07-01"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm",
-    "published": "1995-09-13"
+    "url": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987",
+    "published": "2026-12-29"
    },
    {
     "country": "BR",
@@ -37241,18 +37201,18 @@
       "name": "Confraternização Universal",
       "english_name": "New Year's Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-03-26",
       "name": "Paixão de Cristo",
       "english_name": "Good Friday",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-04-05",
@@ -37268,72 +37228,72 @@
       "name": "Tiradentes",
       "english_name": "Tiradentes Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-05-01",
       "name": "Dia Mundial do Trabalho",
       "english_name": "Labour Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-09-07",
       "name": "Independência do Brasil",
       "english_name": "Independence Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-10-12",
       "name": "Nossa Senhora Aparecida",
       "english_name": "Our Lady of Aparecida",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-02",
       "name": "Finados",
       "english_name": "All Souls' Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-15",
       "name": "Proclamação da República",
       "english_name": "Proclamation of the Republic",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-20",
       "name": "Dia Nacional de Zumbi e da Consciência Negra",
       "english_name": "National Zumbi and Black Consciousness Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-12-25",
       "name": "Natal",
       "english_name": "Christmas Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      }
     ]
    }
@@ -37355,23 +37315,8 @@
    },
    {
     "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm",
-    "published": "2023-12-22"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
-    "published": "1949-04-13"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm",
-    "published": "1980-07-01"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm",
-    "published": "1995-09-13"
+    "url": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987",
+    "published": "2026-12-29"
    }
   ],
   "years": [
@@ -37478,90 +37423,90 @@
       "name": "Confraternização Universal",
       "english_name": "New Year's Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-03-26",
       "name": "Paixão de Cristo",
       "english_name": "Good Friday",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-04-21",
       "name": "Tiradentes",
       "english_name": "Tiradentes Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-05-01",
       "name": "Dia Mundial do Trabalho",
       "english_name": "Labour Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-09-07",
       "name": "Independência do Brasil",
       "english_name": "Independence Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-10-12",
       "name": "Nossa Senhora Aparecida",
       "english_name": "Our Lady of Aparecida",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-02",
       "name": "Finados",
       "english_name": "All Souls' Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-15",
       "name": "Proclamação da República",
       "english_name": "Proclamation of the Republic",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-20",
       "name": "Dia Nacional de Zumbi e da Consciência Negra",
       "english_name": "National Zumbi and Black Consciousness Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-12-25",
       "name": "Natal",
       "english_name": "Christmas Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      }
     ]
    }
@@ -37587,23 +37532,8 @@
    },
    {
     "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm",
-    "published": "2023-12-22"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
-    "published": "1949-04-13"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm",
-    "published": "1980-07-01"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm",
-    "published": "1995-09-13"
+    "url": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987",
+    "published": "2026-12-29"
    }
   ],
   "years": [
@@ -37719,36 +37649,36 @@
       "name": "Confraternização Universal",
       "english_name": "New Year's Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-03-26",
       "name": "Paixão de Cristo",
       "english_name": "Good Friday",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-04-21",
       "name": "Tiradentes",
       "english_name": "Tiradentes Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-05-01",
       "name": "Dia Mundial do Trabalho",
       "english_name": "Labour Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-07-28",
@@ -37764,54 +37694,54 @@
       "name": "Independência do Brasil",
       "english_name": "Independence Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-10-12",
       "name": "Nossa Senhora Aparecida",
       "english_name": "Our Lady of Aparecida",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-02",
       "name": "Finados",
       "english_name": "All Souls' Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-15",
       "name": "Proclamação da República",
       "english_name": "Proclamation of the Republic",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-20",
       "name": "Dia Nacional de Zumbi e da Consciência Negra",
       "english_name": "National Zumbi and Black Consciousness Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-12-25",
       "name": "Natal",
       "english_name": "Christmas Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      }
     ]
    }
@@ -37833,23 +37763,8 @@
    },
    {
     "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm",
-    "published": "2023-12-22"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
-    "published": "1949-04-13"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm",
-    "published": "1980-07-01"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm",
-    "published": "1995-09-13"
+    "url": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987",
+    "published": "2026-12-29"
    }
   ],
   "years": [
@@ -37956,90 +37871,90 @@
       "name": "Confraternização Universal",
       "english_name": "New Year's Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-03-26",
       "name": "Paixão de Cristo",
       "english_name": "Good Friday",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-04-21",
       "name": "Tiradentes",
       "english_name": "Tiradentes Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-05-01",
       "name": "Dia Mundial do Trabalho",
       "english_name": "Labour Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-09-07",
       "name": "Independência do Brasil",
       "english_name": "Independence Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-10-12",
       "name": "Nossa Senhora Aparecida",
       "english_name": "Our Lady of Aparecida",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-02",
       "name": "Finados",
       "english_name": "All Souls' Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-15",
       "name": "Proclamação da República",
       "english_name": "Proclamation of the Republic",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-20",
       "name": "Dia Nacional de Zumbi e da Consciência Negra",
       "english_name": "National Zumbi and Black Consciousness Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-12-25",
       "name": "Natal",
       "english_name": "Christmas Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      }
     ]
    }
@@ -38065,23 +37980,8 @@
    },
    {
     "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm",
-    "published": "2023-12-22"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
-    "published": "1949-04-13"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm",
-    "published": "1980-07-01"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm",
-    "published": "1995-09-13"
+    "url": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987",
+    "published": "2026-12-29"
    }
   ],
   "years": [
@@ -38197,45 +38097,45 @@
       "name": "Confraternização Universal",
       "english_name": "New Year's Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-03-26",
       "name": "Paixão de Cristo",
       "english_name": "Good Friday",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-04-21",
       "name": "Tiradentes",
       "english_name": "Tiradentes Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-05-01",
       "name": "Dia Mundial do Trabalho",
       "english_name": "Labour Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-09-07",
       "name": "Independência do Brasil",
       "english_name": "Independence Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-10-11",
@@ -38251,45 +38151,45 @@
       "name": "Nossa Senhora Aparecida",
       "english_name": "Our Lady of Aparecida",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-02",
       "name": "Finados",
       "english_name": "All Souls' Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-15",
       "name": "Proclamação da República",
       "english_name": "Proclamation of the Republic",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-20",
       "name": "Dia Nacional de Zumbi e da Consciência Negra",
       "english_name": "National Zumbi and Black Consciousness Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-12-25",
       "name": "Natal",
       "english_name": "Christmas Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      }
     ]
    }
@@ -38311,23 +38211,8 @@
    },
    {
     "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm",
-    "published": "2023-12-22"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
-    "published": "1949-04-13"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm",
-    "published": "1980-07-01"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm",
-    "published": "1995-09-13"
+    "url": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987",
+    "published": "2026-12-29"
    }
   ],
   "years": [
@@ -38434,90 +38319,90 @@
       "name": "Confraternização Universal",
       "english_name": "New Year's Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-03-26",
       "name": "Paixão de Cristo",
       "english_name": "Good Friday",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-04-21",
       "name": "Tiradentes",
       "english_name": "Tiradentes Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-05-01",
       "name": "Dia Mundial do Trabalho",
       "english_name": "Labour Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-09-07",
       "name": "Independência do Brasil",
       "english_name": "Independence Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-10-12",
       "name": "Nossa Senhora Aparecida",
       "english_name": "Our Lady of Aparecida",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-02",
       "name": "Finados",
       "english_name": "All Souls' Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-15",
       "name": "Proclamação da República",
       "english_name": "Proclamation of the Republic",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-20",
       "name": "Dia Nacional de Zumbi e da Consciência Negra",
       "english_name": "National Zumbi and Black Consciousness Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-12-25",
       "name": "Natal",
       "english_name": "Christmas Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      }
     ]
    }
@@ -38543,23 +38428,8 @@
    },
    {
     "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm",
-    "published": "2023-12-22"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
-    "published": "1949-04-13"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm",
-    "published": "1980-07-01"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm",
-    "published": "1995-09-13"
+    "url": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987",
+    "published": "2026-12-29"
    }
   ],
   "years": [
@@ -38675,36 +38545,36 @@
       "name": "Confraternização Universal",
       "english_name": "New Year's Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-03-26",
       "name": "Paixão de Cristo",
       "english_name": "Good Friday",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-04-21",
       "name": "Tiradentes",
       "english_name": "Tiradentes Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-05-01",
       "name": "Dia Mundial do Trabalho",
       "english_name": "Labour Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-08-15",
@@ -38720,54 +38590,54 @@
       "name": "Independência do Brasil",
       "english_name": "Independence Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-10-12",
       "name": "Nossa Senhora Aparecida",
       "english_name": "Our Lady of Aparecida",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-02",
       "name": "Finados",
       "english_name": "All Souls' Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-15",
       "name": "Proclamação da República",
       "english_name": "Proclamation of the Republic",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-20",
       "name": "Dia Nacional de Zumbi e da Consciência Negra",
       "english_name": "National Zumbi and Black Consciousness Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-12-25",
       "name": "Natal",
       "english_name": "Christmas Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      }
     ]
    }
@@ -38793,23 +38663,8 @@
    },
    {
     "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm",
-    "published": "2023-12-22"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
-    "published": "1949-04-13"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm",
-    "published": "1980-07-01"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm",
-    "published": "1995-09-13"
+    "url": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987",
+    "published": "2026-12-29"
    }
   ],
   "years": [
@@ -38925,36 +38780,36 @@
       "name": "Confraternização Universal",
       "english_name": "New Year's Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-03-26",
       "name": "Paixão de Cristo",
       "english_name": "Good Friday",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-04-21",
       "name": "Tiradentes",
       "english_name": "Tiradentes Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-05-01",
       "name": "Dia Mundial do Trabalho",
       "english_name": "Labour Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-08-05",
@@ -38970,54 +38825,54 @@
       "name": "Independência do Brasil",
       "english_name": "Independence Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-10-12",
       "name": "Nossa Senhora Aparecida",
       "english_name": "Our Lady of Aparecida",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-02",
       "name": "Finados",
       "english_name": "All Souls' Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-15",
       "name": "Proclamação da República",
       "english_name": "Proclamation of the Republic",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-20",
       "name": "Dia Nacional de Zumbi e da Consciência Negra",
       "english_name": "National Zumbi and Black Consciousness Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-12-25",
       "name": "Natal",
       "english_name": "Christmas Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      }
     ]
    }
@@ -39044,23 +38899,8 @@
    },
    {
     "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm",
-    "published": "2023-12-22"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
-    "published": "1949-04-13"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm",
-    "published": "1980-07-01"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm",
-    "published": "1995-09-13"
+    "url": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987",
+    "published": "2026-12-29"
    }
   ],
   "years": [
@@ -39176,9 +39016,9 @@
       "name": "Confraternização Universal",
       "english_name": "New Year's Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-03-06",
@@ -39194,81 +39034,81 @@
       "name": "Paixão de Cristo",
       "english_name": "Good Friday",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-04-21",
       "name": "Tiradentes",
       "english_name": "Tiradentes Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-05-01",
       "name": "Dia Mundial do Trabalho",
       "english_name": "Labour Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-09-07",
       "name": "Independência do Brasil",
       "english_name": "Independence Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-10-12",
       "name": "Nossa Senhora Aparecida",
       "english_name": "Our Lady of Aparecida",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-02",
       "name": "Finados",
       "english_name": "All Souls' Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-15",
       "name": "Proclamação da República",
       "english_name": "Proclamation of the Republic",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-20",
       "name": "Dia Nacional de Zumbi e da Consciência Negra",
       "english_name": "National Zumbi and Black Consciousness Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-12-25",
       "name": "Natal",
       "english_name": "Christmas Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      }
     ]
    }
@@ -39294,23 +39134,8 @@
    },
    {
     "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm",
-    "published": "2023-12-22"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
-    "published": "1949-04-13"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm",
-    "published": "1980-07-01"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm",
-    "published": "1995-09-13"
+    "url": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987",
+    "published": "2026-12-29"
    }
   ],
   "years": [
@@ -39426,54 +39251,54 @@
       "name": "Confraternização Universal",
       "english_name": "New Year's Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-03-26",
       "name": "Paixão de Cristo",
       "english_name": "Good Friday",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-04-21",
       "name": "Tiradentes",
       "english_name": "Tiradentes Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-05-01",
       "name": "Dia Mundial do Trabalho",
       "english_name": "Labour Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-09-07",
       "name": "Independência do Brasil",
       "english_name": "Independence Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-10-12",
       "name": "Nossa Senhora Aparecida",
       "english_name": "Our Lady of Aparecida",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-10-19",
@@ -39489,36 +39314,36 @@
       "name": "Finados",
       "english_name": "All Souls' Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-15",
       "name": "Proclamação da República",
       "english_name": "Proclamation of the Republic",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-20",
       "name": "Dia Nacional de Zumbi e da Consciência Negra",
       "english_name": "National Zumbi and Black Consciousness Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-12-25",
       "name": "Natal",
       "english_name": "Christmas Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      }
     ]
    }
@@ -39540,23 +39365,8 @@
    },
    {
     "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm",
-    "published": "2023-12-22"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
-    "published": "1949-04-13"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm",
-    "published": "1980-07-01"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm",
-    "published": "1995-09-13"
+    "url": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987",
+    "published": "2026-12-29"
    }
   ],
   "years": [
@@ -39663,90 +39473,90 @@
       "name": "Confraternização Universal",
       "english_name": "New Year's Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-03-26",
       "name": "Paixão de Cristo",
       "english_name": "Good Friday",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-04-21",
       "name": "Tiradentes",
       "english_name": "Tiradentes Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-05-01",
       "name": "Dia Mundial do Trabalho",
       "english_name": "Labour Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-09-07",
       "name": "Independência do Brasil",
       "english_name": "Independence Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-10-12",
       "name": "Nossa Senhora Aparecida",
       "english_name": "Our Lady of Aparecida",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-02",
       "name": "Finados",
       "english_name": "All Souls' Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-15",
       "name": "Proclamação da República",
       "english_name": "Proclamation of the Republic",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-20",
       "name": "Dia Nacional de Zumbi e da Consciência Negra",
       "english_name": "National Zumbi and Black Consciousness Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-12-25",
       "name": "Natal",
       "english_name": "Christmas Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      }
     ]
    }
@@ -39772,23 +39582,8 @@
    },
    {
     "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm",
-    "published": "2023-12-22"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
-    "published": "1949-04-13"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm",
-    "published": "1980-07-01"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm",
-    "published": "1995-09-13"
+    "url": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987",
+    "published": "2026-12-29"
    }
   ],
   "years": [
@@ -39922,9 +39717,9 @@
       "name": "Confraternização Universal",
       "english_name": "New Year's Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-02-09",
@@ -39940,18 +39735,18 @@
       "name": "Paixão de Cristo",
       "english_name": "Good Friday",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-04-21",
       "name": "Tiradentes",
       "english_name": "Tiradentes Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-04-23",
@@ -39967,9 +39762,9 @@
       "name": "Dia Mundial do Trabalho",
       "english_name": "Labour Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-05-27",
@@ -39985,54 +39780,54 @@
       "name": "Independência do Brasil",
       "english_name": "Independence Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-10-12",
       "name": "Nossa Senhora Aparecida",
       "english_name": "Our Lady of Aparecida",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-02",
       "name": "Finados",
       "english_name": "All Souls' Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-15",
       "name": "Proclamação da República",
       "english_name": "Proclamation of the Republic",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-20",
       "name": "Dia Nacional de Zumbi e da Consciência Negra",
       "english_name": "National Zumbi and Black Consciousness Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-12-25",
       "name": "Natal",
       "english_name": "Christmas Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      }
     ]
    }
@@ -40058,23 +39853,8 @@
    },
    {
     "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm",
-    "published": "2023-12-22"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
-    "published": "1949-04-13"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm",
-    "published": "1980-07-01"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm",
-    "published": "1995-09-13"
+    "url": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987",
+    "published": "2026-12-29"
    }
   ],
   "years": [
@@ -40190,45 +39970,45 @@
       "name": "Confraternização Universal",
       "english_name": "New Year's Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-03-26",
       "name": "Paixão de Cristo",
       "english_name": "Good Friday",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-04-21",
       "name": "Tiradentes",
       "english_name": "Tiradentes Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-05-01",
       "name": "Dia Mundial do Trabalho",
       "english_name": "Labour Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-09-07",
       "name": "Independência do Brasil",
       "english_name": "Independence Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-10-03",
@@ -40244,45 +40024,45 @@
       "name": "Nossa Senhora Aparecida",
       "english_name": "Our Lady of Aparecida",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-02",
       "name": "Finados",
       "english_name": "All Souls' Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-15",
       "name": "Proclamação da República",
       "english_name": "Proclamation of the Republic",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-20",
       "name": "Dia Nacional de Zumbi e da Consciência Negra",
       "english_name": "National Zumbi and Black Consciousness Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-12-25",
       "name": "Natal",
       "english_name": "Christmas Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      }
     ]
    }
@@ -40308,23 +40088,8 @@
    },
    {
     "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm",
-    "published": "2023-12-22"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
-    "published": "1949-04-13"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm",
-    "published": "1980-07-01"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm",
-    "published": "1995-09-13"
+    "url": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987",
+    "published": "2026-12-29"
    }
   ],
   "years": [
@@ -40440,9 +40205,9 @@
       "name": "Confraternização Universal",
       "english_name": "New Year's Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-01-04",
@@ -40458,81 +40223,81 @@
       "name": "Paixão de Cristo",
       "english_name": "Good Friday",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-04-21",
       "name": "Tiradentes",
       "english_name": "Tiradentes Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-05-01",
       "name": "Dia Mundial do Trabalho",
       "english_name": "Labour Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-09-07",
       "name": "Independência do Brasil",
       "english_name": "Independence Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-10-12",
       "name": "Nossa Senhora Aparecida",
       "english_name": "Our Lady of Aparecida",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-02",
       "name": "Finados",
       "english_name": "All Souls' Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-15",
       "name": "Proclamação da República",
       "english_name": "Proclamation of the Republic",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-20",
       "name": "Dia Nacional de Zumbi e da Consciência Negra",
       "english_name": "National Zumbi and Black Consciousness Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-12-25",
       "name": "Natal",
       "english_name": "Christmas Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      }
     ]
    }
@@ -40558,23 +40323,8 @@
    },
    {
     "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm",
-    "published": "2023-12-22"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
-    "published": "1949-04-13"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm",
-    "published": "1980-07-01"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm",
-    "published": "1995-09-13"
+    "url": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987",
+    "published": "2026-12-29"
    }
   ],
   "years": [
@@ -40690,45 +40440,45 @@
       "name": "Confraternização Universal",
       "english_name": "New Year's Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-03-26",
       "name": "Paixão de Cristo",
       "english_name": "Good Friday",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-04-21",
       "name": "Tiradentes",
       "english_name": "Tiradentes Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-05-01",
       "name": "Dia Mundial do Trabalho",
       "english_name": "Labour Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-09-07",
       "name": "Independência do Brasil",
       "english_name": "Independence Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-10-05",
@@ -40744,45 +40494,45 @@
       "name": "Nossa Senhora Aparecida",
       "english_name": "Our Lady of Aparecida",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-02",
       "name": "Finados",
       "english_name": "All Souls' Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-15",
       "name": "Proclamação da República",
       "english_name": "Proclamation of the Republic",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-20",
       "name": "Dia Nacional de Zumbi e da Consciência Negra",
       "english_name": "National Zumbi and Black Consciousness Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-12-25",
       "name": "Natal",
       "english_name": "Christmas Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      }
     ]
    }
@@ -40808,23 +40558,8 @@
    },
    {
     "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm",
-    "published": "2023-12-22"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
-    "published": "1949-04-13"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm",
-    "published": "1980-07-01"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm",
-    "published": "1995-09-13"
+    "url": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987",
+    "published": "2026-12-29"
    }
   ],
   "years": [
@@ -40940,45 +40675,45 @@
       "name": "Confraternização Universal",
       "english_name": "New Year's Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-03-26",
       "name": "Paixão de Cristo",
       "english_name": "Good Friday",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-04-21",
       "name": "Tiradentes",
       "english_name": "Tiradentes Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-05-01",
       "name": "Dia Mundial do Trabalho",
       "english_name": "Labour Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-09-07",
       "name": "Independência do Brasil",
       "english_name": "Independence Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-09-20",
@@ -40994,45 +40729,45 @@
       "name": "Nossa Senhora Aparecida",
       "english_name": "Our Lady of Aparecida",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-02",
       "name": "Finados",
       "english_name": "All Souls' Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-15",
       "name": "Proclamação da República",
       "english_name": "Proclamation of the Republic",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-20",
       "name": "Dia Nacional de Zumbi e da Consciência Negra",
       "english_name": "National Zumbi and Black Consciousness Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-12-25",
       "name": "Natal",
       "english_name": "Christmas Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      }
     ]
    }
@@ -41059,23 +40794,8 @@
    },
    {
     "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm",
-    "published": "2023-12-22"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
-    "published": "1949-04-13"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm",
-    "published": "1980-07-01"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm",
-    "published": "1995-09-13"
+    "url": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987",
+    "published": "2026-12-29"
    }
   ],
   "years": [
@@ -41200,36 +40920,36 @@
       "name": "Confraternização Universal",
       "english_name": "New Year's Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-03-26",
       "name": "Paixão de Cristo",
       "english_name": "Good Friday",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-04-21",
       "name": "Tiradentes",
       "english_name": "Tiradentes Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-05-01",
       "name": "Dia Mundial do Trabalho",
       "english_name": "Labour Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-08-15",
@@ -41245,45 +40965,45 @@
       "name": "Independência do Brasil",
       "english_name": "Independence Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-10-12",
       "name": "Nossa Senhora Aparecida",
       "english_name": "Our Lady of Aparecida",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-02",
       "name": "Finados",
       "english_name": "All Souls' Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-15",
       "name": "Proclamação da República",
       "english_name": "Proclamation of the Republic",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-20",
       "name": "Dia Nacional de Zumbi e da Consciência Negra",
       "english_name": "National Zumbi and Black Consciousness Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-28",
@@ -41299,9 +41019,9 @@
       "name": "Natal",
       "english_name": "Christmas Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      }
     ]
    }
@@ -41327,23 +41047,8 @@
    },
    {
     "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm",
-    "published": "2023-12-22"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
-    "published": "1949-04-13"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm",
-    "published": "1980-07-01"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm",
-    "published": "1995-09-13"
+    "url": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987",
+    "published": "2026-12-29"
    }
   ],
   "years": [
@@ -41459,36 +41164,36 @@
       "name": "Confraternização Universal",
       "english_name": "New Year's Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-03-26",
       "name": "Paixão de Cristo",
       "english_name": "Good Friday",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-04-21",
       "name": "Tiradentes",
       "english_name": "Tiradentes Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-05-01",
       "name": "Dia Mundial do Trabalho",
       "english_name": "Labour Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-07-08",
@@ -41504,54 +41209,54 @@
       "name": "Independência do Brasil",
       "english_name": "Independence Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-10-12",
       "name": "Nossa Senhora Aparecida",
       "english_name": "Our Lady of Aparecida",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-02",
       "name": "Finados",
       "english_name": "All Souls' Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-15",
       "name": "Proclamação da República",
       "english_name": "Proclamation of the Republic",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-20",
       "name": "Dia Nacional de Zumbi e da Consciência Negra",
       "english_name": "National Zumbi and Black Consciousness Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-12-25",
       "name": "Natal",
       "english_name": "Christmas Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      }
     ]
    }
@@ -41578,23 +41283,8 @@
    },
    {
     "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm",
-    "published": "2023-12-22"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
-    "published": "1949-04-13"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm",
-    "published": "1980-07-01"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm",
-    "published": "1995-09-13"
+    "url": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987",
+    "published": "2026-12-29"
    }
   ],
   "years": [
@@ -41710,36 +41400,36 @@
       "name": "Confraternização Universal",
       "english_name": "New Year's Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-03-26",
       "name": "Paixão de Cristo",
       "english_name": "Good Friday",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-04-21",
       "name": "Tiradentes",
       "english_name": "Tiradentes Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-05-01",
       "name": "Dia Mundial do Trabalho",
       "english_name": "Labour Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-07-09",
@@ -41755,54 +41445,54 @@
       "name": "Independência do Brasil",
       "english_name": "Independence Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-10-12",
       "name": "Nossa Senhora Aparecida",
       "english_name": "Our Lady of Aparecida",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-02",
       "name": "Finados",
       "english_name": "All Souls' Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-15",
       "name": "Proclamação da República",
       "english_name": "Proclamation of the Republic",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-20",
       "name": "Dia Nacional de Zumbi e da Consciência Negra",
       "english_name": "National Zumbi and Black Consciousness Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-12-25",
       "name": "Natal",
       "english_name": "Christmas Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      }
     ]
    }
@@ -41828,23 +41518,8 @@
    },
    {
     "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm",
-    "published": "2023-12-22"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
-    "published": "1949-04-13"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm",
-    "published": "1980-07-01"
-   },
-   {
-    "country": "BR",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm",
-    "published": "1995-09-13"
+    "url": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987",
+    "published": "2026-12-29"
    }
   ],
   "years": [
@@ -41978,36 +41653,36 @@
       "name": "Confraternização Universal",
       "english_name": "New Year's Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-03-26",
       "name": "Paixão de Cristo",
       "english_name": "Good Friday",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-04-21",
       "name": "Tiradentes",
       "english_name": "Tiradentes Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-05-01",
       "name": "Dia Mundial do Trabalho",
       "english_name": "Labour Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-08-15",
@@ -42023,9 +41698,9 @@
       "name": "Independência do Brasil",
       "english_name": "Independence Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-09-08",
@@ -42050,45 +41725,45 @@
       "name": "Nossa Senhora Aparecida",
       "english_name": "Our Lady of Aparecida",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-02",
       "name": "Finados",
       "english_name": "All Souls' Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-15",
       "name": "Proclamação da República",
       "english_name": "Proclamation of the Republic",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-11-20",
       "name": "Dia Nacional de Zumbi e da Consciência Negra",
       "english_name": "National Zumbi and Black Consciousness Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      },
      {
       "date": "2027-12-25",
       "name": "Natal",
       "english_name": "Christmas Day",
       "type": "national",
-      "status": "calculated",
+      "status": "confirmed",
       "observed": false,
-      "source": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+      "source": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
      }
     ]
    }

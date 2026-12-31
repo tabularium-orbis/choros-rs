@@ -7,10 +7,12 @@ The root `LICENSE` applies to Choros-authored code. Bundled datasets and
 generated tables may carry the terms of their sources. The Apache-2.0 badge does not
 relicense upstream material.
 
-The experimental [Choros Rust crate](https://github.com/tabularium-orbis/choros-rs)
-generates its initial country and currency tables from the iso-codes snapshots
-below and carries the corresponding LGPL-2.1-or-later license text in its own
-repository.
+The standalone [Choros Rust crate](https://github.com/tabularium-orbis/choros-rs)
+and [Choros Python package](https://github.com/tabularium-orbis/choros-py)
+generate their catalog tables from the pinned [data export](data-export.md) and
+carry the corresponding upstream license texts (`Apache-2.0`, `CC-BY-4.0`,
+`LGPL-2.1-or-later`, and `Unicode-3.0`) and `NOTICE` attributions in their own
+repositories.
 
 The [data export](data-export.md) attached to each release contains data under
 the terms below. The archive includes this document and the license texts.
@@ -34,7 +36,7 @@ agency last changed its source.
 
 | Snapshot | Source and terms | Credit and conditions |
 |---|---|---|
-| `holidays_br.csv` (2026-12-17) | [MGI's 2026 calendar notice](https://www.gov.br/gestao/pt-br/assuntos/noticias/2025/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2026/) and [October amendment](https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/outubro/ponto-facultativo-do-dia-do-servidor-publico-sera-transferido-para-30-de-outubro); the pages' footer says site content is under [CC BY-ND 3.0 Unported](https://creativecommons.org/licenses/by-nd/3.0/) | Credit the Ministry of Management and Innovation in Public Services (MGI) and link the sources. This snapshot carries date/name facts, not article prose or images. [Brazilian Copyright Law 9.610/1998, Article 8(IV)-(V)](https://www.planalto.gov.br/ccivil_03/leis/l9610.htm), excludes official acts and common-use information such as calendars from copyright protection. The page's no-derivatives term still applies to its protected prose and other expressive content. |
+| `holidays_br.csv` (2026-12-31) | [MGI's 2026 calendar notice](https://www.gov.br/gestao/pt-br/assuntos/noticias/2025/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2026/), [2026 October amendment](https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/outubro/ponto-facultativo-do-dia-do-servidor-publico-sera-transferido-para-30-de-outubro), and [Portaria MGI nº 10.334/2026 (2027 calendar, DOU)](https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987); gov.br page footers state site content is under [CC BY-ND 3.0 Unported](https://creativecommons.org/licenses/by-nd/3.0/) | Credit the Ministry of Management and Innovation in Public Services (MGI) and link the sources. This snapshot carries date/name facts, not article prose or images. [Brazilian Copyright Law 9.610/1998, Article 8(IV)-(V)](https://www.planalto.gov.br/ccivil_03/leis/l9610.htm), excludes official acts and common-use information such as calendars from copyright protection. The page's no-derivatives term still applies to its protected prose and other expressive content. |
 | `holidays_es.csv` (2026-12-19) | Spain's Official State Gazette notices for [2026](https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-21667) and [2027](https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-21254); [BOE reuse terms](https://www.boe.es/informacion/aviso_legal/index.php) | BOE permits commercial and non-commercial reuse, including adaptation and extraction. Credit BOE as the source, identify the CSV as adapted data, and do not imply official status or endorsement. |
 | `holidays_fr.csv` (2026-12-17) | [French public holiday API](https://calendrier.api.gouv.fr/jours-feries/metropole.json); Etalab [Licence Ouverte 2.0](https://www.data.gouv.fr/pages/legal/licences/etalab-2-0) | Credit the French government/DINUM, link the source, and state the snapshot update date. Do not imply the result is an official publication or endorsement. |
 | `holidays_gb.csv` (2026-12-17) | [GOV.UK bank holidays](https://www.gov.uk/bank-holidays.json); [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) | Preserve this attribution: “Contains public sector information licensed under the Open Government Licence v3.0.” |
