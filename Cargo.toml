@@ -1,6 +1,6 @@
 [package]
 name = "choros"
-version = "1.2.0"
+version = "1.3.0"
 edition = "2024"
 description = "Offline country, currency, subdivision, holiday, timezone, locale, phone, address, and regional catalogs from a pinned Choros data export"
 readme = "README.md"

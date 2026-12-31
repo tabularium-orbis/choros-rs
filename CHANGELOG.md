@@ -5,14 +5,18 @@ All notable changes to this crate are documented in this file. Versions follow
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-12-31
+
 ### Added
 
 - Make-up workdays: weekend dates that a government turns into working days. `Calendar::makeup_workdays` and `Calendar::is_makeup_workday`, with matching functions in `holidays`, list and check them as `MakeupWorkday` records. The bundled data has none yet.
+- Paraguay (`PY`) and Bolivia (`BO`) national holidays for 2026–2030, calculated from statute, with the 2026 transfers and extra holidays set by decree. The holiday catalog now covers 51 countries.
 
 ### Changed
 
 - `is_business_day`, `next_business_day`, `add_business_days` and `business_days_between` count make-up workdays as working days.
 - The generator reads data exports with `schema_version` 1 or 2.
+- Updated bundled data export to `v1.20261231.2`.
 
 ## [1.2.0] - 2026-12-31
 
