@@ -5,6 +5,8 @@ All notable changes to this crate are documented in this file. Versions follow
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-31
+
 ### Added
 
 - Optional `serde` feature. Catalog records, `AddressInput` and `PhoneNumber` implement `Serialize`; enums, `Date`, `Tag`, `WeightedTag`, `Coordinates`, `ElectricalSupply`, `PlugVariant` and `AddressIssue` also implement `Deserialize`. Field names and values follow the Choros data export. Default builds still have no dependencies.
