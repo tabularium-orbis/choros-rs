@@ -8,6 +8,7 @@ use crate::generated::{COUNTRIES, COUNTRY_BY_ALPHA3, COUNTRY_BY_NAME, COUNTRY_BY
 
 /// A position in decimal degrees.
 #[derive(Clone, Copy, Debug, PartialEq)]
+#[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]
 pub struct Coordinates {
     /// Degrees north of the equator; negative values are south.
     pub latitude: f64,
@@ -49,6 +50,7 @@ impl Coordinates {
 /// Country data from ISO 3166-1, plus Kosovo under its user-assigned code `XK`.
 #[derive(Clone, Copy, Debug, PartialEq)]
 #[non_exhaustive]
+#[cfg_attr(feature = "serde", derive(serde::Serialize))]
 pub struct Country {
     /// Two-letter ISO 3166-1 code.
     pub alpha2: &'static str,
@@ -56,48 +58,66 @@ pub struct Country {
     pub alpha3: &'static str,
     /// Three-digit ISO numeric code, preserving leading zeroes. Empty for Kosovo,
     /// which has none.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "str::is_empty"))]
     pub numeric: &'static str,
     /// Short country name.
     pub name: &'static str,
     /// Official country name when present in the source data.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub official_name: Option<&'static str>,
     /// Flag emoji.
     pub flag: &'static str,
     /// Other names in common use, such as `Czech Republic`.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "<[_]>::is_empty"))]
     pub aliases: &'static [&'static str],
     /// English word for the people of the country, such as `Brazilian`.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub demonym: Option<&'static str>,
     /// Capital city.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub capital: Option<&'static str>,
     /// Position of the country's primary time zone city (for Brazil it is São Paulo;
     /// for Australia, Sydney; for Russia, Moscow). `None` for the uninhabited Bouvet
     /// Island and Heard Island and McDonald Islands, which have no time zone.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub coordinates: Option<Coordinates>,
     /// UN M49 region code, such as `019`.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "str::is_empty"))]
     pub region: &'static str,
     /// UN M49 region name, such as `Americas`.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "str::is_empty"))]
     pub region_name: &'static str,
     /// UN M49 subregion code, such as `005`.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "str::is_empty"))]
     pub subregion: &'static str,
     /// UN M49 subregion name, such as `South America`.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "str::is_empty"))]
     pub subregion_name: &'static str,
     /// ISO 4217 codes of the currencies in use.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "<[_]>::is_empty"))]
     pub currencies: &'static [&'static str],
     /// Language codes, such as `pt`.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "<[_]>::is_empty"))]
     pub languages: &'static [&'static str],
     /// International calling codes without the plus sign, such as `55`.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "<[_]>::is_empty"))]
     pub calling_codes: &'static [&'static str],
     /// Country-code top-level domain, such as `.br`.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub tld: Option<&'static str>,
     /// International Olympic Committee code.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub ioc: Option<&'static str>,
     /// FIFA code.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub fifa: Option<&'static str>,
     /// International vehicle registration code.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub vehicle_code: Option<&'static str>,
     /// Whether the country is independent, rather than a dependent territory.
     pub independent: bool,
     /// Whether the code is user-assigned instead of part of ISO 3166-1.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "std::ops::Not::not"))]
     pub user_assigned: bool,
 }
 

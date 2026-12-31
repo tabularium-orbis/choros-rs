@@ -12,10 +12,12 @@ use crate::timezone;
 /// Localized country display name and optional CLDR short form.
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
 #[non_exhaustive]
+#[cfg_attr(feature = "serde", derive(serde::Serialize))]
 pub struct Entry {
     /// Full localized CLDR display name.
     pub name: &'static str,
     /// Optional CLDR short display form (such as `"US"` or `"UK"`).
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub short: Option<&'static str>,
 }
 

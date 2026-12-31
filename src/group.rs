@@ -9,6 +9,8 @@ use crate::generated_groups::{GROUPS, GROUPS_BY_COUNTRY};
 /// Broad purpose category for a geopolitical or economic grouping.
 #[derive(Clone, Copy, Debug, Eq, PartialEq, Hash)]
 #[non_exhaustive]
+#[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]
+#[cfg_attr(feature = "serde", serde(rename_all = "snake_case"))]
 pub enum Category {
     /// Customs union or free-movement border area (e.g. Schengen, SACU).
     Customs,
@@ -58,6 +60,7 @@ impl Category {
 /// A geopolitical, economic, customs, military, or regional country grouping.
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
 #[non_exhaustive]
+#[cfg_attr(feature = "serde", derive(serde::Serialize))]
 pub struct Group {
     /// Canonical uppercase grouping code, such as `"EU"` or `"MERCOSUR"`.
     pub code: &'static str,
