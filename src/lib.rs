@@ -57,7 +57,7 @@ pub use currency::Currency;
 pub use group::{Category as GroupCategory, Group};
 pub use historic::Country as HistoricCountry;
 pub use holidays::{
-    Calendar, Date, Holiday, HolidayStatus, HolidayType, NoCoverage, ParseDateError,
+    Calendar, Date, Holiday, HolidayStatus, HolidayType, MakeupWorkday, NoCoverage, ParseDateError,
     Source as HolidaySource, Weekday,
 };
 pub use locale::{

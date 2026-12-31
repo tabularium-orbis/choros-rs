@@ -5,6 +5,15 @@ All notable changes to this crate are documented in this file. Versions follow
 
 ## [Unreleased]
 
+### Added
+
+- Make-up workdays: weekend dates that a government turns into working days. `Calendar::makeup_workdays` and `Calendar::is_makeup_workday`, with matching functions in `holidays`, list and check them as `MakeupWorkday` records. The bundled data has none yet.
+
+### Changed
+
+- `is_business_day`, `next_business_day`, `add_business_days` and `business_days_between` count make-up workdays as working days.
+- The generator reads data exports with `schema_version` 1 or 2.
+
 ## [1.2.0] - 2026-12-31
 
 ### Added
