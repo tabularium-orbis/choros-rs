@@ -5,6 +5,12 @@ All notable changes to this crate are documented in this file. Versions follow
 
 ## [Unreleased]
 
+## [1.3.1] - 2026-12-31
+
+### Changed
+
+- Updated bundled data export to `v1.20261231.3`, adding Hungary (`HU`) 2026 rest days (January 2 and August 21) and Saturday make-up workdays (January 10 and August 8) from 10/2025. (IV. 30.) NGM rendelet, along with conformance cases for `holidays.makeup_workdays` and `holidays.is_makeup_workday`.
+
 ## [1.3.0] - 2026-12-31
 
 ### Added
