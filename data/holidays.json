@@ -3168,6 +3168,593 @@
   ]
  },
  {
+  "code": "BO",
+  "country": "BO",
+  "weekend": [
+   "saturday",
+   "sunday"
+  ],
+  "sources": [
+   {
+    "country": "BO",
+    "url": "https://intranet.mineria.gob.bo/wp-content/uploads/2026/01/DS-5521.pdf",
+    "published": "2026-01-13"
+   },
+   {
+    "country": "BO",
+    "url": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+   },
+   {
+    "country": "BO",
+    "url": "https://www.lexivox.org/norms/BO-DS-N5483.xhtml",
+    "published": "2025-10-29"
+   },
+   {
+    "country": "BO",
+    "url": "https://www.pixilegal.com/normativa/decreto-5510-2025-12-29",
+    "published": "2025-12-29"
+   }
+  ],
+  "years": [
+   {
+    "year": 2026,
+    "holidays": [
+     {
+      "date": "2026-01-01",
+      "name": "Año Nuevo",
+      "english_name": "New Year's Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2026-01-02",
+      "name": "Feriado nacional extraordinario",
+      "english_name": "Extraordinary National Holiday",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.pixilegal.com/normativa/decreto-5510-2025-12-29"
+     },
+     {
+      "date": "2026-01-23",
+      "name": "Día de la Creación del Estado Plurinacional de Bolivia",
+      "english_name": "Plurinational State Foundation Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": true,
+      "source": "https://intranet.mineria.gob.bo/wp-content/uploads/2026/01/DS-5521.pdf"
+     },
+     {
+      "date": "2026-02-16",
+      "name": "Carnaval",
+      "english_name": "Carnival",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2026-02-17",
+      "name": "Carnaval",
+      "english_name": "Carnival",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2026-04-03",
+      "name": "Viernes Santo",
+      "english_name": "Good Friday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2026-05-01",
+      "name": "Día del Trabajo",
+      "english_name": "Labour Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2026-06-04",
+      "name": "Corpus Christi",
+      "english_name": "Corpus Christi",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2026-06-05",
+      "name": "Feriado nacional extraordinario",
+      "english_name": "Extraordinary National Holiday",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://intranet.mineria.gob.bo/wp-content/uploads/2026/01/DS-5521.pdf"
+     },
+     {
+      "date": "2026-06-22",
+      "name": "Año Nuevo Andino Amazónico Chaqueño",
+      "english_name": "Andean, Amazonian and Chaco New Year",
+      "type": "national",
+      "status": "confirmed",
+      "observed": true,
+      "source": "https://intranet.mineria.gob.bo/wp-content/uploads/2026/01/DS-5521.pdf"
+     },
+     {
+      "date": "2026-08-06",
+      "name": "Día de la Independencia de Bolivia",
+      "english_name": "Independence Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2026-08-07",
+      "name": "Feriado nacional extraordinario",
+      "english_name": "Extraordinary National Holiday",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://intranet.mineria.gob.bo/wp-content/uploads/2026/01/DS-5521.pdf"
+     },
+     {
+      "date": "2026-11-02",
+      "name": "Día de Todos los Difuntos",
+      "english_name": "All Souls' Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2026-12-25",
+      "name": "Navidad",
+      "english_name": "Christmas Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     }
+    ]
+   },
+   {
+    "year": 2027,
+    "holidays": [
+     {
+      "date": "2027-01-01",
+      "name": "Año Nuevo",
+      "english_name": "New Year's Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2027-01-22",
+      "name": "Día de la Creación del Estado Plurinacional de Bolivia",
+      "english_name": "Plurinational State Foundation Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2027-02-08",
+      "name": "Carnaval",
+      "english_name": "Carnival",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2027-02-09",
+      "name": "Carnaval",
+      "english_name": "Carnival",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2027-03-26",
+      "name": "Viernes Santo",
+      "english_name": "Good Friday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2027-05-01",
+      "name": "Día del Trabajo",
+      "english_name": "Labour Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2027-05-27",
+      "name": "Corpus Christi",
+      "english_name": "Corpus Christi",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2027-06-21",
+      "name": "Año Nuevo Andino Amazónico Chaqueño",
+      "english_name": "Andean, Amazonian and Chaco New Year",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2027-08-06",
+      "name": "Día de la Independencia de Bolivia",
+      "english_name": "Independence Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2027-11-02",
+      "name": "Día de Todos los Difuntos",
+      "english_name": "All Souls' Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2027-12-25",
+      "name": "Navidad",
+      "english_name": "Christmas Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     }
+    ]
+   },
+   {
+    "year": 2028,
+    "holidays": [
+     {
+      "date": "2028-01-01",
+      "name": "Año Nuevo",
+      "english_name": "New Year's Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2028-01-22",
+      "name": "Día de la Creación del Estado Plurinacional de Bolivia",
+      "english_name": "Plurinational State Foundation Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2028-02-28",
+      "name": "Carnaval",
+      "english_name": "Carnival",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2028-02-29",
+      "name": "Carnaval",
+      "english_name": "Carnival",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2028-04-14",
+      "name": "Viernes Santo",
+      "english_name": "Good Friday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2028-05-01",
+      "name": "Día del Trabajo",
+      "english_name": "Labour Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2028-06-15",
+      "name": "Corpus Christi",
+      "english_name": "Corpus Christi",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2028-06-21",
+      "name": "Año Nuevo Andino Amazónico Chaqueño",
+      "english_name": "Andean, Amazonian and Chaco New Year",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2028-08-06",
+      "name": "Día de la Independencia de Bolivia",
+      "english_name": "Independence Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2028-08-07",
+      "name": "Día de la Independencia de Bolivia",
+      "english_name": "Independence Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": true,
+      "source": "https://www.lexivox.org/norms/BO-DS-N5483.xhtml"
+     },
+     {
+      "date": "2028-11-02",
+      "name": "Día de Todos los Difuntos",
+      "english_name": "All Souls' Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2028-12-25",
+      "name": "Navidad",
+      "english_name": "Christmas Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     }
+    ]
+   },
+   {
+    "year": 2029,
+    "holidays": [
+     {
+      "date": "2029-01-01",
+      "name": "Año Nuevo",
+      "english_name": "New Year's Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2029-01-22",
+      "name": "Día de la Creación del Estado Plurinacional de Bolivia",
+      "english_name": "Plurinational State Foundation Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2029-02-12",
+      "name": "Carnaval",
+      "english_name": "Carnival",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2029-02-13",
+      "name": "Carnaval",
+      "english_name": "Carnival",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2029-03-30",
+      "name": "Viernes Santo",
+      "english_name": "Good Friday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2029-05-01",
+      "name": "Día del Trabajo",
+      "english_name": "Labour Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2029-05-31",
+      "name": "Corpus Christi",
+      "english_name": "Corpus Christi",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2029-06-21",
+      "name": "Año Nuevo Andino Amazónico Chaqueño",
+      "english_name": "Andean, Amazonian and Chaco New Year",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2029-08-06",
+      "name": "Día de la Independencia de Bolivia",
+      "english_name": "Independence Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2029-11-02",
+      "name": "Día de Todos los Difuntos",
+      "english_name": "All Souls' Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2029-12-25",
+      "name": "Navidad",
+      "english_name": "Christmas Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     }
+    ]
+   },
+   {
+    "year": 2030,
+    "holidays": [
+     {
+      "date": "2030-01-01",
+      "name": "Año Nuevo",
+      "english_name": "New Year's Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2030-01-22",
+      "name": "Día de la Creación del Estado Plurinacional de Bolivia",
+      "english_name": "Plurinational State Foundation Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2030-03-04",
+      "name": "Carnaval",
+      "english_name": "Carnival",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2030-03-05",
+      "name": "Carnaval",
+      "english_name": "Carnival",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2030-04-19",
+      "name": "Viernes Santo",
+      "english_name": "Good Friday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2030-05-01",
+      "name": "Día del Trabajo",
+      "english_name": "Labour Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2030-06-20",
+      "name": "Corpus Christi",
+      "english_name": "Corpus Christi",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2030-06-21",
+      "name": "Año Nuevo Andino Amazónico Chaqueño",
+      "english_name": "Andean, Amazonian and Chaco New Year",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2030-08-06",
+      "name": "Día de la Independencia de Bolivia",
+      "english_name": "Independence Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2030-11-02",
+      "name": "Día de Todos los Difuntos",
+      "english_name": "All Souls' Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     },
+     {
+      "date": "2030-12-25",
+      "name": "Navidad",
+      "english_name": "Christmas Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.lexivox.org/norms/BO-DS-N2750.html"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "code": "BR",
   "country": "BR",
   "weekend": [
@@ -25222,6 +25809,674 @@
       "status": "calculated",
       "observed": false,
       "source": "https://diariodarepublica.pt/dr/detalhe/lei/8-2016-74007209"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "code": "PY",
+  "country": "PY",
+  "weekend": [
+   "saturday",
+   "sunday"
+  ],
+  "sources": [
+   {
+    "country": "PY",
+    "url": "https://baselegal.com.py/docs/8acbf0d0-7428-11f1-84ad-0200170c11d6",
+    "published": "2026-06-29"
+   },
+   {
+    "country": "PY",
+    "url": "https://decretos.presidencia.gov.py/api/norma/download/699c672be1fa06195895c66d"
+   },
+   {
+    "country": "PY",
+    "url": "https://grupovierci.brightspotcdn.com/39/cd/808fd5cf4b2a91e60a5b066dcbd0/decreto-6215-traslado-feriado-20-al-22-de-junio.pdf",
+    "published": "2026-06-09"
+   },
+   {
+    "country": "PY",
+    "url": "https://www.bacn.gov.py/leyes-paraguayas/12908/",
+    "published": "2025-09-03"
+   },
+   {
+    "country": "PY",
+    "url": "https://www.dnit.gov.py/documents/d/portal-institucional/comunicados-feriados-7-y-8-12"
+   },
+   {
+    "country": "PY",
+    "url": "https://www.lanacion.com.py/politica/2026/08/24/batalla-de-boqueron-ultimo-feriado-movil-se-traslada-al-28-de-setiembre/",
+    "published": "2026-08-20"
+   }
+  ],
+  "years": [
+   {
+    "year": 2026,
+    "holidays": [
+     {
+      "date": "2026-01-01",
+      "name": "Año Nuevo",
+      "english_name": "New Year's Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2026-03-02",
+      "name": "Día de los Héroes de la Patria",
+      "english_name": "National Heroes' Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": true,
+      "source": "https://decretos.presidencia.gov.py/api/norma/download/699c672be1fa06195895c66d"
+     },
+     {
+      "date": "2026-04-02",
+      "name": "Jueves Santo",
+      "english_name": "Maundy Thursday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2026-04-03",
+      "name": "Viernes Santo",
+      "english_name": "Good Friday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2026-05-01",
+      "name": "Día de los Trabajadores",
+      "english_name": "Labour Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2026-05-14",
+      "name": "Día de la Independencia Nacional",
+      "english_name": "Independence Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2026-05-15",
+      "name": "Día de la Independencia Nacional",
+      "english_name": "Independence Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2026-06-12",
+      "name": "Día de la Paz del Chaco",
+      "english_name": "Chaco Armistice Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2026-06-22",
+      "name": "Día de la Jura de la Constitución Nacional",
+      "english_name": "National Constitution Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": true,
+      "source": "https://grupovierci.brightspotcdn.com/39/cd/808fd5cf4b2a91e60a5b066dcbd0/decreto-6215-traslado-feriado-20-al-22-de-junio.pdf"
+     },
+     {
+      "date": "2026-06-30",
+      "name": "Feriado nacional extraordinario",
+      "english_name": "Extraordinary National Holiday",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://baselegal.com.py/docs/8acbf0d0-7428-11f1-84ad-0200170c11d6"
+     },
+     {
+      "date": "2026-08-15",
+      "name": "Día de la Fundación de Asunción",
+      "english_name": "Founding of Asunción Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2026-09-28",
+      "name": "Día de la Batalla de Boquerón",
+      "english_name": "Battle of Boquerón Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": true,
+      "source": "https://www.lanacion.com.py/politica/2026/08/24/batalla-de-boqueron-ultimo-feriado-movil-se-traslada-al-28-de-setiembre/"
+     },
+     {
+      "date": "2026-12-07",
+      "name": "Víspera del Día de la Virgen de Caacupé",
+      "english_name": "Eve of Our Lady of Caacupé Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.dnit.gov.py/documents/d/portal-institucional/comunicados-feriados-7-y-8-12"
+     },
+     {
+      "date": "2026-12-08",
+      "name": "Día de la Virgen de Caacupé",
+      "english_name": "Our Lady of Caacupé Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2026-12-25",
+      "name": "Día de la Navidad",
+      "english_name": "Christmas Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     }
+    ]
+   },
+   {
+    "year": 2027,
+    "holidays": [
+     {
+      "date": "2027-01-01",
+      "name": "Año Nuevo",
+      "english_name": "New Year's Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2027-03-01",
+      "name": "Día de los Héroes de la Patria",
+      "english_name": "National Heroes' Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2027-03-25",
+      "name": "Jueves Santo",
+      "english_name": "Maundy Thursday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2027-03-26",
+      "name": "Viernes Santo",
+      "english_name": "Good Friday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2027-05-01",
+      "name": "Día de los Trabajadores",
+      "english_name": "Labour Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2027-05-14",
+      "name": "Día de la Independencia Nacional",
+      "english_name": "Independence Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2027-05-15",
+      "name": "Día de la Independencia Nacional",
+      "english_name": "Independence Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2027-06-12",
+      "name": "Día de la Paz del Chaco",
+      "english_name": "Chaco Armistice Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2027-06-20",
+      "name": "Día de la Jura de la Constitución Nacional",
+      "english_name": "National Constitution Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2027-08-15",
+      "name": "Día de la Fundación de Asunción",
+      "english_name": "Founding of Asunción Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2027-09-29",
+      "name": "Día de la Batalla de Boquerón",
+      "english_name": "Battle of Boquerón Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2027-12-08",
+      "name": "Día de la Virgen de Caacupé",
+      "english_name": "Our Lady of Caacupé Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2027-12-25",
+      "name": "Día de la Navidad",
+      "english_name": "Christmas Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     }
+    ]
+   },
+   {
+    "year": 2028,
+    "holidays": [
+     {
+      "date": "2028-01-01",
+      "name": "Año Nuevo",
+      "english_name": "New Year's Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2028-03-01",
+      "name": "Día de los Héroes de la Patria",
+      "english_name": "National Heroes' Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2028-04-13",
+      "name": "Jueves Santo",
+      "english_name": "Maundy Thursday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2028-04-14",
+      "name": "Viernes Santo",
+      "english_name": "Good Friday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2028-05-01",
+      "name": "Día de los Trabajadores",
+      "english_name": "Labour Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2028-05-14",
+      "name": "Día de la Independencia Nacional",
+      "english_name": "Independence Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2028-05-15",
+      "name": "Día de la Independencia Nacional",
+      "english_name": "Independence Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2028-06-12",
+      "name": "Día de la Paz del Chaco",
+      "english_name": "Chaco Armistice Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2028-06-20",
+      "name": "Día de la Jura de la Constitución Nacional",
+      "english_name": "National Constitution Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2028-08-15",
+      "name": "Día de la Fundación de Asunción",
+      "english_name": "Founding of Asunción Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2028-09-29",
+      "name": "Día de la Batalla de Boquerón",
+      "english_name": "Battle of Boquerón Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2028-12-08",
+      "name": "Día de la Virgen de Caacupé",
+      "english_name": "Our Lady of Caacupé Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2028-12-25",
+      "name": "Día de la Navidad",
+      "english_name": "Christmas Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     }
+    ]
+   },
+   {
+    "year": 2029,
+    "holidays": [
+     {
+      "date": "2029-01-01",
+      "name": "Año Nuevo",
+      "english_name": "New Year's Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2029-03-01",
+      "name": "Día de los Héroes de la Patria",
+      "english_name": "National Heroes' Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2029-03-29",
+      "name": "Jueves Santo",
+      "english_name": "Maundy Thursday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2029-03-30",
+      "name": "Viernes Santo",
+      "english_name": "Good Friday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2029-05-01",
+      "name": "Día de los Trabajadores",
+      "english_name": "Labour Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2029-05-14",
+      "name": "Día de la Independencia Nacional",
+      "english_name": "Independence Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2029-05-15",
+      "name": "Día de la Independencia Nacional",
+      "english_name": "Independence Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2029-06-12",
+      "name": "Día de la Paz del Chaco",
+      "english_name": "Chaco Armistice Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2029-06-20",
+      "name": "Día de la Jura de la Constitución Nacional",
+      "english_name": "National Constitution Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2029-08-15",
+      "name": "Día de la Fundación de Asunción",
+      "english_name": "Founding of Asunción Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2029-09-29",
+      "name": "Día de la Batalla de Boquerón",
+      "english_name": "Battle of Boquerón Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2029-12-08",
+      "name": "Día de la Virgen de Caacupé",
+      "english_name": "Our Lady of Caacupé Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2029-12-25",
+      "name": "Día de la Navidad",
+      "english_name": "Christmas Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     }
+    ]
+   },
+   {
+    "year": 2030,
+    "holidays": [
+     {
+      "date": "2030-01-01",
+      "name": "Año Nuevo",
+      "english_name": "New Year's Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2030-03-01",
+      "name": "Día de los Héroes de la Patria",
+      "english_name": "National Heroes' Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2030-04-18",
+      "name": "Jueves Santo",
+      "english_name": "Maundy Thursday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2030-04-19",
+      "name": "Viernes Santo",
+      "english_name": "Good Friday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2030-05-01",
+      "name": "Día de los Trabajadores",
+      "english_name": "Labour Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2030-05-14",
+      "name": "Día de la Independencia Nacional",
+      "english_name": "Independence Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2030-05-15",
+      "name": "Día de la Independencia Nacional",
+      "english_name": "Independence Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2030-06-12",
+      "name": "Día de la Paz del Chaco",
+      "english_name": "Chaco Armistice Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2030-06-20",
+      "name": "Día de la Jura de la Constitución Nacional",
+      "english_name": "National Constitution Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2030-08-15",
+      "name": "Día de la Fundación de Asunción",
+      "english_name": "Founding of Asunción Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2030-09-29",
+      "name": "Día de la Batalla de Boquerón",
+      "english_name": "Battle of Boquerón Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2030-12-08",
+      "name": "Día de la Virgen de Caacupé",
+      "english_name": "Our Lady of Caacupé Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
+     },
+     {
+      "date": "2030-12-25",
+      "name": "Día de la Navidad",
+      "english_name": "Christmas Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/12908/"
      }
     ]
    }
