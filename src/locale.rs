@@ -29,6 +29,8 @@ impl Error for InvalidTag {}
 /// Official status of a language within a country from Unicode CLDR `territoryInfo`.
 #[derive(Clone, Copy, Debug, Eq, PartialEq, Hash)]
 #[non_exhaustive]
+#[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]
+#[cfg_attr(feature = "serde", serde(rename_all = "snake_case"))]
 pub enum LanguageStatus {
     /// Nationwide de jure official language.
     Official,
@@ -37,71 +39,105 @@ pub enum LanguageStatus {
     /// Official language in a specific region or subdivision.
     OfficialRegional,
     /// Spoken language without official status in CLDR.
+    #[cfg_attr(feature = "serde", serde(rename = ""))]
     Unofficial,
+}
+
+#[cfg(feature = "serde")]
+impl LanguageStatus {
+    fn is_unofficial(&self) -> bool {
+        *self == Self::Unofficial
+    }
 }
 
 /// Speaker share and official status of a language within a country.
 #[derive(Clone, Copy, Debug, PartialEq)]
 #[non_exhaustive]
+#[cfg_attr(feature = "serde", derive(serde::Serialize))]
 pub struct CountryLanguage {
     /// Canonical ISO 639 language code.
     pub language: &'static str,
     /// Estimated speaker share percentage (0..=100).
     pub population_percent: f64,
     /// Official status within the country.
+    #[cfg_attr(
+        feature = "serde",
+        serde(skip_serializing_if = "LanguageStatus::is_unofficial")
+    )]
     pub status: LanguageStatus,
 }
 
 /// ISO 639-3 scope classification.
 #[derive(Clone, Copy, Debug, Eq, PartialEq, Hash)]
 #[non_exhaustive]
+#[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]
 pub enum LanguageScope {
     /// Single individual language.
+    #[cfg_attr(feature = "serde", serde(rename = "I"))]
     Individual,
     /// Macrolanguage encompassing multiple closely related individual languages.
+    #[cfg_attr(feature = "serde", serde(rename = "M"))]
     Macrolanguage,
     /// Special ISO 639-3 code (such as `und` or `mul`).
+    #[cfg_attr(feature = "serde", serde(rename = "S"))]
     Special,
 }
 
 /// ISO 639-3 language type classification.
 #[derive(Clone, Copy, Debug, Eq, PartialEq, Hash)]
 #[non_exhaustive]
+#[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]
 pub enum LanguageType {
     /// Living language with native speakers.
+    #[cfg_attr(feature = "serde", serde(rename = "L"))]
     Living,
     /// Extinct language in recent times.
+    #[cfg_attr(feature = "serde", serde(rename = "E"))]
     Extinct,
     /// Historical language distinct from any modern descendant.
+    #[cfg_attr(feature = "serde", serde(rename = "H"))]
     Historical,
     /// Constructed language (such as Esperanto).
+    #[cfg_attr(feature = "serde", serde(rename = "C"))]
     Constructed,
     /// Special ISO 639-3 classification.
+    #[cfg_attr(feature = "serde", serde(rename = "S"))]
     Special,
 }
 
 /// An ISO 639-1/2/3 language record.
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
 #[non_exhaustive]
+#[cfg_attr(feature = "serde", derive(serde::Serialize))]
 pub struct Language {
     /// Canonical code (ISO 639-1 alpha-2 when available, otherwise ISO 639-2/3 alpha-3).
     pub code: &'static str,
     /// ISO 639-1 two-letter code, if one exists.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub alpha2: Option<&'static str>,
     /// ISO 639-2/3 three-letter code, if one exists.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub alpha3: Option<&'static str>,
     /// English language name.
     pub name: &'static str,
     /// ISO 639-3 scope classification, when present.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub scope: Option<LanguageScope>,
     /// ISO 639-3 type classification, when present.
+    #[cfg_attr(
+        feature = "serde",
+        serde(rename = "type", skip_serializing_if = "Option::is_none")
+    )]
     pub lang_type: Option<LanguageType>,
     /// ISO 3166-1 alpha-2 codes of countries where the language is nationwide official.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "<[_]>::is_empty"))]
     pub countries: &'static [&'static str],
 }
 
 /// Primary text layout direction of a writing script.
 #[derive(Clone, Copy, Debug, Eq, PartialEq, Hash)]
+#[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]
+#[cfg_attr(feature = "serde", serde(rename_all = "UPPERCASE"))]
 pub enum Direction {
     /// Left-to-right text direction.
     Ltr,
@@ -122,6 +158,7 @@ impl Direction {
 /// An ISO 15924 writing script record.
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
 #[non_exhaustive]
+#[cfg_attr(feature = "serde", derive(serde::Serialize))]
 pub struct Script {
     /// Four-letter ISO 15924 script code in Title Case (such as `"Latn"` or `"Arab"`).
     pub code: &'static str,
@@ -157,12 +194,18 @@ pub struct Tag {
 
 /// A weighted entry parsed from an HTTP `Accept-Language` header.
 #[derive(Clone, Debug, PartialEq)]
+#[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]
 pub struct WeightedTag {
     /// Parsed BCP 47 tag, or `None` when [`Self::wildcard`] is `true`.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub tag: Option<Tag>,
     /// Quality weight (`q` parameter) in `[0.0, 1.0]`.
     pub quality: f64,
     /// Whether this entry represents the `*` wildcard range.
+    #[cfg_attr(
+        feature = "serde",
+        serde(default, skip_serializing_if = "std::ops::Not::not")
+    )]
     pub wildcard: bool,
 }
 
@@ -599,6 +642,21 @@ impl Tag {
     /// Reports whether `self` is written right-to-left.
     pub fn is_rtl(&self) -> bool {
         self.script_direction() == Direction::Rtl
+    }
+}
+
+#[cfg(feature = "serde")]
+impl serde::Serialize for Tag {
+    fn serialize<S: serde::Serializer>(&self, serializer: S) -> Result<S::Ok, S::Error> {
+        serializer.collect_str(self)
+    }
+}
+
+#[cfg(feature = "serde")]
+impl<'de> serde::Deserialize<'de> for Tag {
+    fn deserialize<D: serde::Deserializer<'de>>(deserializer: D) -> Result<Self, D::Error> {
+        let text = <String as serde::Deserialize>::deserialize(deserializer)?;
+        parse_bcp47(&text).map_err(serde::de::Error::custom)
     }
 }
 

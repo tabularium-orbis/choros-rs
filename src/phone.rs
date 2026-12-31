@@ -32,9 +32,12 @@ const fn invalid_number() -> InvalidNumber {
 /// Classification of a telephone number using Google libphonenumber metadata.
 #[derive(Clone, Copy, Debug, Default, Eq, Hash, PartialEq)]
 #[non_exhaustive]
+#[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]
+#[cfg_attr(feature = "serde", serde(rename_all = "snake_case"))]
 pub enum Type {
     /// Unclassified or non-matching number.
     #[default]
+    #[cfg_attr(feature = "serde", serde(rename = ""))]
     Unknown,
     /// Geographic fixed-line number.
     FixedLine,
@@ -80,32 +83,48 @@ impl Type {
     }
 }
 
+#[cfg(feature = "serde")]
+impl Type {
+    fn is_unknown(&self) -> bool {
+        *self == Self::Unknown
+    }
+}
+
 /// Country-level dialing rules and validation metadata from `libphonenumber`.
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
 #[non_exhaustive]
+#[cfg_attr(feature = "serde", derive(serde::Serialize))]
 pub struct Metadata {
     /// ISO 3166-1 alpha-2 country code.
     pub country: &'static str,
     /// ITU-T E.164 calling code digits without `+`.
     pub calling_code: &'static str,
     /// Whether this territory is the main country for a shared calling code.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "std::ops::Not::not"))]
     pub main_country: bool,
     /// Preferred international dialing prefix (IDD), when numeric.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub international_prefix: Option<&'static str>,
     /// Domestic trunk prefix, when present.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub national_prefix: Option<&'static str>,
     /// Disambiguating leading-digits pattern for shared calling codes.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub leading_digits: Option<&'static str>,
     /// General national number regular expression.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "str::is_empty"))]
     pub national_pattern: &'static str,
     /// Valid national significant number digit lengths.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "<[_]>::is_empty"))]
     pub national_lengths: &'static [u8],
     /// Representative valid national number.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub example_number: Option<&'static str>,
 }
 
 /// A validated, parsed ITU-T E.164 telephone number.
 #[derive(Clone, Debug, Eq, PartialEq)]
+#[cfg_attr(feature = "serde", derive(serde::Serialize))]
 pub struct Number {
     /// Resolved ISO 3166-1 alpha-2 country code.
     pub country: &'static str,
@@ -116,6 +135,10 @@ pub struct Number {
     /// Canonical E.164 representation (such as `"+5511961234567"`).
     pub e164: String,
     /// Classified number type.
+    #[cfg_attr(
+        feature = "serde",
+        serde(rename = "type", skip_serializing_if = "Type::is_unknown")
+    )]
     pub number_type: Type,
 }
 

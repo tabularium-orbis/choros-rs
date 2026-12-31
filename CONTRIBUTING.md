@@ -12,6 +12,8 @@ cargo run --locked -p choros-gen -- --check
 cargo fmt --all --check
 cargo clippy --locked --workspace --all-targets -- -D warnings
 cargo test --locked --workspace
+cargo clippy --locked --all-targets --features serde -- -D warnings
+cargo test --locked --features serde
 ```
 
 ## Commits and PR titles

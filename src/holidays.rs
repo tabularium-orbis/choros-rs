@@ -15,6 +15,8 @@ use crate::generated_holidays::{CALENDARS, SUPPORTED_COUNTRIES, SUPPORTED_SUBDIV
 
 /// Day of the week.
 #[derive(Clone, Copy, Debug, Eq, Hash, PartialEq)]
+#[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]
+#[cfg_attr(feature = "serde", serde(rename_all = "snake_case"))]
 pub enum Weekday {
     /// Monday.
     Monday = 0,
@@ -171,6 +173,21 @@ impl FromStr for Date {
     }
 }
 
+#[cfg(feature = "serde")]
+impl serde::Serialize for Date {
+    fn serialize<S: serde::Serializer>(&self, serializer: S) -> Result<S::Ok, S::Error> {
+        serializer.collect_str(self)
+    }
+}
+
+#[cfg(feature = "serde")]
+impl<'de> serde::Deserialize<'de> for Date {
+    fn deserialize<D: serde::Deserializer<'de>>(deserializer: D) -> Result<Self, D::Error> {
+        let text = <String as serde::Deserialize>::deserialize(deserializer)?;
+        text.parse().map_err(serde::de::Error::custom)
+    }
+}
+
 const fn is_leap_year(year: i32) -> bool {
     year % 4 == 0 && (year % 100 != 0 || year % 400 == 0)
 }
@@ -193,6 +210,8 @@ const fn days_in_month(year: i32, month: u8) -> u8 {
 /// Scope of a published holiday.
 #[derive(Clone, Copy, Debug, Eq, Hash, PartialEq)]
 #[non_exhaustive]
+#[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]
+#[cfg_attr(feature = "serde", serde(rename_all = "snake_case"))]
 pub enum HolidayType {
     /// Statutory national holiday.
     National,
@@ -209,6 +228,8 @@ pub enum HolidayType {
 /// Provenance status of a holiday date.
 #[derive(Clone, Copy, Debug, Eq, Hash, PartialEq)]
 #[non_exhaustive]
+#[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]
+#[cfg_attr(feature = "serde", serde(rename_all = "snake_case"))]
 pub enum HolidayStatus {
     /// Published directly by an official schedule.
     Confirmed,
@@ -221,18 +242,21 @@ pub enum HolidayStatus {
 /// Official source document referenced by a holiday calendar.
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
 #[non_exhaustive]
+#[cfg_attr(feature = "serde", derive(serde::Serialize))]
 pub struct Source {
     /// Two-letter country code of the publisher.
     pub country: &'static str,
     /// Official source URL.
     pub url: &'static str,
     /// Publication date (`YYYY-MM-DD`) when supplied by the publisher.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub published: Option<&'static str>,
 }
 
 /// A holiday entry on a civil date.
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
 #[non_exhaustive]
+#[cfg_attr(feature = "serde", derive(serde::Serialize))]
 pub struct Holiday {
     /// Civil date of the holiday.
     pub date: Date,
@@ -243,12 +267,15 @@ pub struct Holiday {
     /// Two-letter country code.
     pub country: &'static str,
     /// Subdivision code for regional calendars.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub subdivision: Option<&'static str>,
     /// Scope of the holiday (`Optional` days are working days).
+    #[cfg_attr(feature = "serde", serde(rename = "type"))]
     pub kind: HolidayType,
     /// Whether this date is a substitute/observed day.
     pub observed: bool,
     /// Additional qualification in the source language, if any.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub note: Option<&'static str>,
     /// Official source URL.
     pub source: &'static str,

@@ -10,6 +10,8 @@ use crate::generated_travel::{
 
 /// Which side of the road traffic drives on.
 #[derive(Clone, Copy, Debug, Eq, Hash, PartialEq)]
+#[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]
+#[cfg_attr(feature = "serde", serde(rename_all = "snake_case"))]
 pub enum DrivingSide {
     /// Left-hand traffic.
     Left,
@@ -45,6 +47,7 @@ impl DrivingSide {
 /// Common A–O classification for household mains plugs and sockets.
 #[derive(Clone, Copy, Debug, Eq, Hash, Ord, PartialEq, PartialOrd)]
 #[non_exhaustive]
+#[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]
 pub enum PlugType {
     /// Type A (NEMA 1-15 ungrounded flat parallel pins).
     A = 0,
@@ -131,6 +134,8 @@ impl PlugType {
 /// Evidence classification for a country and plug family.
 #[derive(Clone, Copy, Debug, Eq, Hash, PartialEq)]
 #[non_exhaustive]
+#[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]
+#[cfg_attr(feature = "serde", serde(rename_all = "snake_case"))]
 pub enum PlugStatus {
     /// A rule requires compliance within the stated scope.
     Mandatory,
@@ -160,28 +165,41 @@ impl PlugStatus {
     }
 }
 
+#[cfg(feature = "serde")]
+fn is_zero<T: Default + PartialEq>(value: &T) -> bool {
+    *value == T::default()
+}
+
 /// Travel, emergency, and electrical standards for a country or territory.
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
 #[non_exhaustive]
+#[cfg_attr(feature = "serde", derive(serde::Serialize))]
 pub struct Info {
     /// ISO 3166-1 alpha-2 country code.
     pub country: &'static str,
     /// Road driving side, when recorded.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub driving_side: Option<DrivingSide>,
     /// Primary nominal voltage in volts (0 when absent).
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "is_zero"))]
     pub voltage: u16,
     /// Primary nominal mains frequency in hertz (0 when absent).
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "is_zero"))]
     pub frequency: u8,
     /// Common A–O plug families in catalog order.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "<[_]>::is_empty"))]
     pub plug_types: &'static [PlugType],
     /// Representative emergency numbers.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "<[_]>::is_empty"))]
     pub emergency_numbers: &'static [&'static str],
     /// Full-match regular expression for recognized emergency numbers.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "str::is_empty"))]
     pub emergency_pattern: &'static str,
 }
 
 /// Nominal household electrical supply in volts and hertz.
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
+#[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]
 pub struct ElectricalSupply {
     /// Nominal voltage in volts.
     pub voltage: u16,
@@ -191,6 +209,7 @@ pub struct ElectricalSupply {
 
 /// One household plug configuration within a plug family.
 #[derive(Clone, Copy, Debug, PartialEq)]
+#[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]
 pub struct PlugVariant {
     /// Number of projecting pins and blades, including ground when present.
     pub pins: u8,
@@ -203,8 +222,10 @@ pub struct PlugVariant {
 /// Plug family specification and selected common household variants.
 #[derive(Clone, Copy, Debug, PartialEq)]
 #[non_exhaustive]
+#[cfg_attr(feature = "serde", derive(serde::Serialize))]
 pub struct PlugInfo {
     /// Plug family classification (`A`–`O`).
+    #[cfg_attr(feature = "serde", serde(rename = "type"))]
     pub plug_type: PlugType,
     /// English description.
     pub description: &'static str,
@@ -215,8 +236,10 @@ pub struct PlugInfo {
 /// Common physical fits for a socket family.
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
 #[non_exhaustive]
+#[cfg_attr(feature = "serde", derive(serde::Serialize))]
 pub struct SocketInfo {
     /// Socket family classification (`A`–`O`).
+    #[cfg_attr(feature = "serde", serde(rename = "type"))]
     pub socket_type: PlugType,
     /// Plug families accepted across standard variants.
     pub accepts: &'static [PlugType],
@@ -227,20 +250,27 @@ pub struct SocketInfo {
 /// Evidence entry for one plug family in a country's profile.
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
 #[non_exhaustive]
+#[cfg_attr(feature = "serde", derive(serde::Serialize))]
 pub struct PlugUsage {
     /// Plug family classification.
+    #[cfg_attr(feature = "serde", serde(rename = "type"))]
     pub plug_type: PlugType,
     /// Regulatory or evidence status.
     pub status: PlugStatus,
     /// National or regional specification name, when known.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub standard: Option<&'static str>,
     /// Applicability scope of the cited rule or report.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub scope: Option<&'static str>,
     /// Publishing authority or reference organization.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub authority: Option<&'static str>,
     /// Source URL.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub source: Option<&'static str>,
     /// Review date (`YYYY-MM-DD`).
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub verified_on: Option<&'static str>,
 }
 

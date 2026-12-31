@@ -8,6 +8,7 @@ use crate::generated::SUBDIVISIONS;
 /// An administrative subdivision from ISO 3166-2.
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
 #[non_exhaustive]
+#[cfg_attr(feature = "serde", derive(serde::Serialize))]
 pub struct Subdivision {
     /// ISO 3166-2 code, such as `BR-SC`.
     pub code: &'static str,
@@ -16,8 +17,10 @@ pub struct Subdivision {
     /// Name from the source data.
     pub name: &'static str,
     /// Category, such as `State` or `Province`.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "str::is_empty"))]
     pub category: &'static str,
     /// Code of the subdivision that contains this one.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
     pub parent: Option<&'static str>,
 }
 
