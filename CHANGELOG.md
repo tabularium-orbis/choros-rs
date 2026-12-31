@@ -5,6 +5,17 @@ All notable changes to this crate are documented in this file. Versions follow
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-12-31
+
+### Added
+
+- Hong Kong (`HK`) general holidays for 2025–2027 from the government's 1823 calendar feed.
+- Uruguay (`UY`) national holidays for 2026–2030. Paid holidays close business days; other national holidays, including Carnival and Tourism Week, are optional. The holiday catalog now covers 49 countries.
+
+### Changed
+
+- Updated bundled data export to `v1.20261231.1`.
+
 ## [1.1.0] - 2026-12-31
 
 ### Added
