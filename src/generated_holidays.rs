@@ -115,6 +115,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 25), name: "Navidad", english_name: "Christmas Day", country: "AR", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://www.argentina.gob.ar/normativa/nacional/ley-27399-281835", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "AT",
@@ -200,6 +201,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Stefanitag", english_name: "Saint Stephen's Day", country: "AT", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008541", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "AU",
@@ -260,6 +262,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Boxing Day", english_name: "Boxing Day", country: "AU", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://www.fairwork.gov.au/employment-conditions/public-holidays/2026-public-holidays", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "AU-ACT",
@@ -352,6 +355,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Boxing Day", english_name: "Boxing Day", country: "AU", subdivision: Some("AU-ACT"), kind: HolidayType::National, observed: false, note: None, source: "https://www.fairwork.gov.au/employment-conditions/public-holidays/2026-public-holidays", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "AU-NSW",
@@ -434,6 +438,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Boxing Day", english_name: "Boxing Day", country: "AU", subdivision: Some("AU-NSW"), kind: HolidayType::National, observed: false, note: None, source: "https://www.fairwork.gov.au/employment-conditions/public-holidays/2026-public-holidays", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "AU-NT",
@@ -519,6 +524,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Boxing Day", english_name: "Boxing Day", country: "AU", subdivision: Some("AU-NT"), kind: HolidayType::National, observed: false, note: None, source: "https://www.fairwork.gov.au/employment-conditions/public-holidays/2026-public-holidays", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "AU-QLD",
@@ -599,6 +605,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Boxing Day", english_name: "Boxing Day", country: "AU", subdivision: Some("AU-QLD"), kind: HolidayType::National, observed: false, note: None, source: "https://www.fairwork.gov.au/employment-conditions/public-holidays/2026-public-holidays", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "AU-SA",
@@ -684,6 +691,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Boxing Day", english_name: "Boxing Day", country: "AU", subdivision: Some("AU-SA"), kind: HolidayType::National, observed: false, note: Some("Proclamation Day holiday"), source: "https://www.fairwork.gov.au/employment-conditions/public-holidays/2026-public-holidays", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "AU-TAS",
@@ -756,6 +764,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Boxing Day", english_name: "Boxing Day", country: "AU", subdivision: Some("AU-TAS"), kind: HolidayType::National, observed: false, note: None, source: "https://www.fairwork.gov.au/employment-conditions/public-holidays/2026-public-holidays", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "AU-VIC",
@@ -842,6 +851,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Boxing Day", english_name: "Boxing Day", country: "AU", subdivision: Some("AU-VIC"), kind: HolidayType::National, observed: false, note: None, source: "https://www.fairwork.gov.au/employment-conditions/public-holidays/2026-public-holidays", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "AU-WA",
@@ -930,6 +940,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Boxing Day", english_name: "Boxing Day", country: "AU", subdivision: Some("AU-WA"), kind: HolidayType::National, observed: false, note: None, source: "https://www.fairwork.gov.au/employment-conditions/public-holidays/2026-public-holidays", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "BE",
@@ -1000,6 +1011,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 25), name: "Kerstmis", english_name: "Christmas Day", country: "BE", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://www.belgium.be/nl/over_belgie/land/belgie_in_een_notendop/feestdagen", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "BG",
@@ -1103,6 +1115,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Рождество Христово (втори ден)", english_name: "Second Day of Christmas", country: "BG", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://www.government.bg/", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "BO",
@@ -1182,6 +1195,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 25), name: "Navidad", english_name: "Christmas Day", country: "BO", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://www.lexivox.org/norms/BO-DS-N2750.html", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "BR",
@@ -1235,6 +1249,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 31), name: "Véspera do Ano Novo", english_name: "New Year's Eve", country: "BR", subdivision: None, kind: HolidayType::Optional, observed: false, note: Some("após às 13 horas"), source: "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "BR-AC",
@@ -1281,6 +1296,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natal", english_name: "Christmas Day", country: "BR", subdivision: Some("BR-AC"), kind: HolidayType::National, observed: false, note: None, source: "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "BR-AL",
@@ -1321,6 +1337,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natal", english_name: "Christmas Day", country: "BR", subdivision: Some("BR-AL"), kind: HolidayType::National, observed: false, note: None, source: "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "BR-AM",
@@ -1359,6 +1376,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natal", english_name: "Christmas Day", country: "BR", subdivision: Some("BR-AM"), kind: HolidayType::National, observed: false, note: None, source: "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "BR-AP",
@@ -1401,6 +1419,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natal", english_name: "Christmas Day", country: "BR", subdivision: Some("BR-AP"), kind: HolidayType::National, observed: false, note: None, source: "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "BR-BA",
@@ -1437,6 +1456,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natal", english_name: "Christmas Day", country: "BR", subdivision: Some("BR-BA"), kind: HolidayType::National, observed: false, note: None, source: "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "BR-CE",
@@ -1475,6 +1495,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natal", english_name: "Christmas Day", country: "BR", subdivision: Some("BR-CE"), kind: HolidayType::National, observed: false, note: None, source: "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "BR-DF",
@@ -1511,6 +1532,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natal", english_name: "Christmas Day", country: "BR", subdivision: Some("BR-DF"), kind: HolidayType::National, observed: false, note: None, source: "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "BR-ES",
@@ -1547,6 +1569,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natal", english_name: "Christmas Day", country: "BR", subdivision: Some("BR-ES"), kind: HolidayType::National, observed: false, note: None, source: "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "BR-GO",
@@ -1581,6 +1604,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natal", english_name: "Christmas Day", country: "BR", subdivision: Some("BR-GO"), kind: HolidayType::National, observed: false, note: None, source: "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "BR-MA",
@@ -1617,6 +1641,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natal", english_name: "Christmas Day", country: "BR", subdivision: Some("BR-MA"), kind: HolidayType::National, observed: false, note: None, source: "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "BR-MG",
@@ -1651,6 +1676,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natal", english_name: "Christmas Day", country: "BR", subdivision: Some("BR-MG"), kind: HolidayType::National, observed: false, note: None, source: "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "BR-MS",
@@ -1687,6 +1713,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natal", english_name: "Christmas Day", country: "BR", subdivision: Some("BR-MS"), kind: HolidayType::National, observed: false, note: None, source: "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "BR-MT",
@@ -1721,6 +1748,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natal", english_name: "Christmas Day", country: "BR", subdivision: Some("BR-MT"), kind: HolidayType::National, observed: false, note: None, source: "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "BR-PA",
@@ -1757,6 +1785,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natal", english_name: "Christmas Day", country: "BR", subdivision: Some("BR-PA"), kind: HolidayType::National, observed: false, note: None, source: "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "BR-PB",
@@ -1793,6 +1822,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natal", english_name: "Christmas Day", country: "BR", subdivision: Some("BR-PB"), kind: HolidayType::National, observed: false, note: None, source: "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "BR-PE",
@@ -1829,6 +1859,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natal", english_name: "Christmas Day", country: "BR", subdivision: Some("BR-PE"), kind: HolidayType::National, observed: false, note: None, source: "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "BR-PI",
@@ -1865,6 +1896,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natal", english_name: "Christmas Day", country: "BR", subdivision: Some("BR-PI"), kind: HolidayType::National, observed: false, note: None, source: "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "BR-PR",
@@ -1899,6 +1931,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natal", english_name: "Christmas Day", country: "BR", subdivision: Some("BR-PR"), kind: HolidayType::National, observed: false, note: None, source: "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "BR-RJ",
@@ -1939,6 +1972,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natal", english_name: "Christmas Day", country: "BR", subdivision: Some("BR-RJ"), kind: HolidayType::National, observed: false, note: None, source: "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "BR-RN",
@@ -1975,6 +2009,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natal", english_name: "Christmas Day", country: "BR", subdivision: Some("BR-RN"), kind: HolidayType::National, observed: false, note: None, source: "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "BR-RO",
@@ -2011,6 +2046,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natal", english_name: "Christmas Day", country: "BR", subdivision: Some("BR-RO"), kind: HolidayType::National, observed: false, note: None, source: "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "BR-RR",
@@ -2047,6 +2083,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natal", english_name: "Christmas Day", country: "BR", subdivision: Some("BR-RR"), kind: HolidayType::National, observed: false, note: None, source: "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "BR-RS",
@@ -2083,6 +2120,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natal", english_name: "Christmas Day", country: "BR", subdivision: Some("BR-RS"), kind: HolidayType::National, observed: false, note: None, source: "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "BR-SC",
@@ -2121,6 +2159,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natal", english_name: "Christmas Day", country: "BR", subdivision: Some("BR-SC"), kind: HolidayType::National, observed: false, note: None, source: "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "BR-SE",
@@ -2157,6 +2196,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natal", english_name: "Christmas Day", country: "BR", subdivision: Some("BR-SE"), kind: HolidayType::National, observed: false, note: None, source: "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "BR-SP",
@@ -2193,6 +2233,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natal", english_name: "Christmas Day", country: "BR", subdivision: Some("BR-SP"), kind: HolidayType::National, observed: false, note: None, source: "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "BR-TO",
@@ -2233,6 +2274,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natal", english_name: "Christmas Day", country: "BR", subdivision: Some("BR-TO"), kind: HolidayType::National, observed: false, note: None, source: "https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CA",
@@ -2303,6 +2345,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Boxing Day", english_name: "Boxing Day", country: "CA", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://laws-lois.justice.gc.ca/eng/acts/L-2/page-22.html", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CA-AB",
@@ -2368,6 +2411,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 25), name: "Christmas Day", english_name: "Christmas Day", country: "CA", subdivision: Some("CA-AB"), kind: HolidayType::National, observed: false, note: None, source: "https://www.alberta.ca/alberta-general-holidays", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CA-BC",
@@ -2443,6 +2487,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 25), name: "Christmas Day", english_name: "Christmas Day", country: "CA", subdivision: Some("CA-BC"), kind: HolidayType::National, observed: false, note: None, source: "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/statutory-holidays", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CA-MB",
@@ -2508,6 +2553,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 25), name: "Christmas Day", english_name: "Christmas Day", country: "CA", subdivision: Some("CA-MB"), kind: HolidayType::National, observed: false, note: None, source: "https://www.gov.mb.ca/labour/standards/doc,gen-holidays-after-april-30-07,factsheet.html", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CA-NB",
@@ -2568,6 +2614,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 25), name: "Christmas Day", english_name: "Christmas Day", country: "CA", subdivision: Some("CA-NB"), kind: HolidayType::National, observed: false, note: None, source: "https://www2.gnb.ca/content/gnb/en/departments/post-secondary_education_training_and_labour/People/content/EmploymentStandards/PublicHolidays.html", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CA-NL",
@@ -2618,6 +2665,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 25), name: "Christmas Day", english_name: "Christmas Day", country: "CA", subdivision: Some("CA-NL"), kind: HolidayType::National, observed: false, note: None, source: "https://www.gov.nl.ca/ecc/labour/nonunion/paid-public-holidays/", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CA-NS",
@@ -2668,6 +2716,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 25), name: "Christmas Day", english_name: "Christmas Day", country: "CA", subdivision: Some("CA-NS"), kind: HolidayType::National, observed: false, note: None, source: "https://novascotia.ca/lae/employmentrights/holidaychart.asp", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CA-NT",
@@ -2743,6 +2792,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 25), name: "Christmas Day", english_name: "Christmas Day", country: "CA", subdivision: Some("CA-NT"), kind: HolidayType::National, observed: false, note: None, source: "https://www.ece.gov.nt.ca/en/services/employment-standards/statutory-holidays", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CA-NU",
@@ -2818,6 +2868,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 25), name: "Christmas Day", english_name: "Christmas Day", country: "CA", subdivision: Some("CA-NU"), kind: HolidayType::National, observed: false, note: None, source: "https://www.nu-lso.ca/general-holidays", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CA-ON",
@@ -2883,6 +2934,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Boxing Day", english_name: "Boxing Day", country: "CA", subdivision: Some("CA-ON"), kind: HolidayType::National, observed: false, note: None, source: "https://www.ontario.ca/document/your-guide-employment-standards-act-0/public-holidays", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CA-PE",
@@ -2943,6 +2995,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 25), name: "Christmas Day", english_name: "Christmas Day", country: "CA", subdivision: Some("CA-PE"), kind: HolidayType::National, observed: false, note: None, source: "https://www.princeedwardisland.ca/en/information/workforce-advanced-learning-and-population/paid-holidays", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CA-QC",
@@ -3008,6 +3061,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 25), name: "Jour de Noël", english_name: "Christmas Day", country: "CA", subdivision: Some("CA-QC"), kind: HolidayType::National, observed: false, note: None, source: "https://www.cnesst.gouv.qc.ca/en/working-conditions/leave/statutory-holidays/list-paid-statutory-holidays", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CA-SK",
@@ -3078,6 +3132,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 25), name: "Christmas Day", english_name: "Christmas Day", country: "CA", subdivision: Some("CA-SK"), kind: HolidayType::National, observed: false, note: None, source: "https://www.saskatchewan.ca/business/employment-standards/public-statutory-holidays/list-of-saskatchewan-public-holidays", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CA-YT",
@@ -3153,6 +3208,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 25), name: "Christmas Day", english_name: "Christmas Day", country: "CA", subdivision: Some("CA-YT"), kind: HolidayType::National, observed: false, note: None, source: "https://yukon.ca/en/find-yukon-statutory-holiday", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CH",
@@ -3178,6 +3234,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 8, 1), name: "Bundesfeiertag", english_name: "Swiss National Day", country: "CH", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://www.seco.admin.ch/dam/de/sd-web/x5LtHPJdNis5/Anhang-Feiertage-Schweiz-Auszug-ArG-ArGV1-5-SECO-SB-2024-DE.pdf", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CH-AG",
@@ -3263,6 +3320,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Stephanstag", english_name: "Saint Stephen's Day", country: "CH", subdivision: Some("CH-AG"), kind: HolidayType::Optional, observed: false, note: Some("Nur in einzelnen Bezirken oder Gemeinden"), source: "https://www.seco.admin.ch/dam/de/sd-web/x5LtHPJdNis5/Anhang-Feiertage-Schweiz-Auszug-ArG-ArGV1-5-SECO-SB-2024-DE.pdf", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CH-AI",
@@ -3326,6 +3384,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Stephanstag", english_name: "Saint Stephen's Day", country: "CH", subdivision: Some("CH-AI"), kind: HolidayType::Regional, observed: false, note: None, source: "https://www.seco.admin.ch/dam/de/sd-web/x5LtHPJdNis5/Anhang-Feiertage-Schweiz-Auszug-ArG-ArGV1-5-SECO-SB-2024-DE.pdf", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CH-AR",
@@ -3384,6 +3443,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Stephanstag", english_name: "Saint Stephen's Day", country: "CH", subdivision: Some("CH-AR"), kind: HolidayType::Regional, observed: false, note: None, source: "https://www.seco.admin.ch/dam/de/sd-web/x5LtHPJdNis5/Anhang-Feiertage-Schweiz-Auszug-ArG-ArGV1-5-SECO-SB-2024-DE.pdf", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CH-BE",
@@ -3449,6 +3509,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Stephanstag", english_name: "Saint Stephen's Day", country: "CH", subdivision: Some("CH-BE"), kind: HolidayType::Regional, observed: false, note: None, source: "https://www.seco.admin.ch/dam/de/sd-web/x5LtHPJdNis5/Anhang-Feiertage-Schweiz-Auszug-ArG-ArGV1-5-SECO-SB-2024-DE.pdf", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CH-BL",
@@ -3514,6 +3575,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Stephanstag", english_name: "Saint Stephen's Day", country: "CH", subdivision: Some("CH-BL"), kind: HolidayType::Regional, observed: false, note: None, source: "https://www.seco.admin.ch/dam/de/sd-web/x5LtHPJdNis5/Anhang-Feiertage-Schweiz-Auszug-ArG-ArGV1-5-SECO-SB-2024-DE.pdf", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CH-BS",
@@ -3579,6 +3641,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Stephanstag", english_name: "Saint Stephen's Day", country: "CH", subdivision: Some("CH-BS"), kind: HolidayType::Regional, observed: false, note: None, source: "https://www.seco.admin.ch/dam/de/sd-web/x5LtHPJdNis5/Anhang-Feiertage-Schweiz-Auszug-ArG-ArGV1-5-SECO-SB-2024-DE.pdf", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CH-FR",
@@ -3664,6 +3727,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Saint-Etienne", english_name: "Saint Stephen's Day", country: "CH", subdivision: Some("CH-FR"), kind: HolidayType::Optional, observed: false, note: Some("Communes à population majoritairement évangélique réformée"), source: "https://www.seco.admin.ch/dam/de/sd-web/x5LtHPJdNis5/Anhang-Feiertage-Schweiz-Auszug-ArG-ArGV1-5-SECO-SB-2024-DE.pdf", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CH-GE",
@@ -3729,6 +3793,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 31), name: "Restauration de la République", english_name: "Restoration of the Republic", country: "CH", subdivision: Some("CH-GE"), kind: HolidayType::Regional, observed: false, note: None, source: "https://www.seco.admin.ch/dam/de/sd-web/x5LtHPJdNis5/Anhang-Feiertage-Schweiz-Auszug-ArG-ArGV1-5-SECO-SB-2024-DE.pdf", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CH-GL",
@@ -3794,6 +3859,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Stephanstag", english_name: "Saint Stephen's Day", country: "CH", subdivision: Some("CH-GL"), kind: HolidayType::Regional, observed: false, note: None, source: "https://www.seco.admin.ch/dam/de/sd-web/x5LtHPJdNis5/Anhang-Feiertage-Schweiz-Auszug-ArG-ArGV1-5-SECO-SB-2024-DE.pdf", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CH-GR",
@@ -3854,6 +3920,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Stephanstag", english_name: "Saint Stephen's Day", country: "CH", subdivision: Some("CH-GR"), kind: HolidayType::Regional, observed: false, note: None, source: "https://www.seco.admin.ch/dam/de/sd-web/x5LtHPJdNis5/Anhang-Feiertage-Schweiz-Auszug-ArG-ArGV1-5-SECO-SB-2024-DE.pdf", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CH-JU",
@@ -3919,6 +3986,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 25), name: "Noël", english_name: "Christmas Day", country: "CH", subdivision: Some("CH-JU"), kind: HolidayType::Regional, observed: false, note: None, source: "https://www.seco.admin.ch/dam/de/sd-web/x5LtHPJdNis5/Anhang-Feiertage-Schweiz-Auszug-ArG-ArGV1-5-SECO-SB-2024-DE.pdf", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CH-LU",
@@ -3984,6 +4052,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Stephanstag", english_name: "Saint Stephen's Day", country: "CH", subdivision: Some("CH-LU"), kind: HolidayType::Regional, observed: false, note: None, source: "https://www.seco.admin.ch/dam/de/sd-web/x5LtHPJdNis5/Anhang-Feiertage-Schweiz-Auszug-ArG-ArGV1-5-SECO-SB-2024-DE.pdf", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CH-NE",
@@ -4044,6 +4113,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 25), name: "Noël", english_name: "Christmas Day", country: "CH", subdivision: Some("CH-NE"), kind: HolidayType::Regional, observed: false, note: None, source: "https://www.seco.admin.ch/dam/de/sd-web/x5LtHPJdNis5/Anhang-Feiertage-Schweiz-Auszug-ArG-ArGV1-5-SECO-SB-2024-DE.pdf", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CH-NW",
@@ -4109,6 +4179,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 25), name: "Weihnachtstag", english_name: "Christmas Day", country: "CH", subdivision: Some("CH-NW"), kind: HolidayType::Regional, observed: false, note: None, source: "https://www.seco.admin.ch/dam/de/sd-web/x5LtHPJdNis5/Anhang-Feiertage-Schweiz-Auszug-ArG-ArGV1-5-SECO-SB-2024-DE.pdf", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CH-OW",
@@ -4174,6 +4245,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 25), name: "Weihnachtstag", english_name: "Christmas Day", country: "CH", subdivision: Some("CH-OW"), kind: HolidayType::Regional, observed: false, note: None, source: "https://www.seco.admin.ch/dam/de/sd-web/x5LtHPJdNis5/Anhang-Feiertage-Schweiz-Auszug-ArG-ArGV1-5-SECO-SB-2024-DE.pdf", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CH-SG",
@@ -4239,6 +4311,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Stephanstag", english_name: "Saint Stephen's Day", country: "CH", subdivision: Some("CH-SG"), kind: HolidayType::Regional, observed: false, note: None, source: "https://www.seco.admin.ch/dam/de/sd-web/x5LtHPJdNis5/Anhang-Feiertage-Schweiz-Auszug-ArG-ArGV1-5-SECO-SB-2024-DE.pdf", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CH-SH",
@@ -4304,6 +4377,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Stephanstag", english_name: "Saint Stephen's Day", country: "CH", subdivision: Some("CH-SH"), kind: HolidayType::Regional, observed: false, note: None, source: "https://www.seco.admin.ch/dam/de/sd-web/x5LtHPJdNis5/Anhang-Feiertage-Schweiz-Auszug-ArG-ArGV1-5-SECO-SB-2024-DE.pdf", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CH-SO",
@@ -4369,6 +4443,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 25), name: "Weihnachtstag", english_name: "Christmas Day", country: "CH", subdivision: Some("CH-SO"), kind: HolidayType::Regional, observed: false, note: None, source: "https://www.seco.admin.ch/dam/de/sd-web/x5LtHPJdNis5/Anhang-Feiertage-Schweiz-Auszug-ArG-ArGV1-5-SECO-SB-2024-DE.pdf", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CH-SZ",
@@ -4434,6 +4509,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 25), name: "Weihnachtstag", english_name: "Christmas Day", country: "CH", subdivision: Some("CH-SZ"), kind: HolidayType::Regional, observed: false, note: None, source: "https://www.seco.admin.ch/dam/de/sd-web/x5LtHPJdNis5/Anhang-Feiertage-Schweiz-Auszug-ArG-ArGV1-5-SECO-SB-2024-DE.pdf", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CH-TG",
@@ -4499,6 +4575,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Stephanstag", english_name: "Saint Stephen's Day", country: "CH", subdivision: Some("CH-TG"), kind: HolidayType::Regional, observed: false, note: None, source: "https://www.seco.admin.ch/dam/de/sd-web/x5LtHPJdNis5/Anhang-Feiertage-Schweiz-Auszug-ArG-ArGV1-5-SECO-SB-2024-DE.pdf", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CH-TI",
@@ -4564,6 +4641,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Santo Stefano", english_name: "Saint Stephen's Day", country: "CH", subdivision: Some("CH-TI"), kind: HolidayType::Regional, observed: false, note: None, source: "https://www.seco.admin.ch/dam/de/sd-web/x5LtHPJdNis5/Anhang-Feiertage-Schweiz-Auszug-ArG-ArGV1-5-SECO-SB-2024-DE.pdf", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CH-UR",
@@ -4629,6 +4707,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 25), name: "Weihnachtstag", english_name: "Christmas Day", country: "CH", subdivision: Some("CH-UR"), kind: HolidayType::Regional, observed: false, note: None, source: "https://www.seco.admin.ch/dam/de/sd-web/x5LtHPJdNis5/Anhang-Feiertage-Schweiz-Auszug-ArG-ArGV1-5-SECO-SB-2024-DE.pdf", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CH-VD",
@@ -4694,6 +4773,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 25), name: "Noël", english_name: "Christmas Day", country: "CH", subdivision: Some("CH-VD"), kind: HolidayType::Regional, observed: false, note: None, source: "https://www.seco.admin.ch/dam/de/sd-web/x5LtHPJdNis5/Anhang-Feiertage-Schweiz-Auszug-ArG-ArGV1-5-SECO-SB-2024-DE.pdf", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CH-VS",
@@ -4759,6 +4839,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 25), name: "Noël", english_name: "Christmas Day", country: "CH", subdivision: Some("CH-VS"), kind: HolidayType::Regional, observed: false, note: None, source: "https://www.seco.admin.ch/dam/de/sd-web/x5LtHPJdNis5/Anhang-Feiertage-Schweiz-Auszug-ArG-ArGV1-5-SECO-SB-2024-DE.pdf", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CH-ZG",
@@ -4824,6 +4905,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 25), name: "Weihnachtstag", english_name: "Christmas Day", country: "CH", subdivision: Some("CH-ZG"), kind: HolidayType::Regional, observed: false, note: None, source: "https://www.seco.admin.ch/dam/de/sd-web/x5LtHPJdNis5/Anhang-Feiertage-Schweiz-Auszug-ArG-ArGV1-5-SECO-SB-2024-DE.pdf", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CH-ZH",
@@ -4889,6 +4971,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Stephanstag", english_name: "Saint Stephen's Day", country: "CH", subdivision: Some("CH-ZH"), kind: HolidayType::Regional, observed: false, note: None, source: "https://www.seco.admin.ch/dam/de/sd-web/x5LtHPJdNis5/Anhang-Feiertage-Schweiz-Auszug-ArG-ArGV1-5-SECO-SB-2024-DE.pdf", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CL",
@@ -4990,6 +5073,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 25), name: "Navidad", english_name: "Christmas Day", country: "CL", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://www.bcn.cl/leychile/navegar?idNorma=1098409", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CO",
@@ -5104,6 +5188,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 25), name: "Navidad", english_name: "Christmas Day", country: "CO", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=4106", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CY",
@@ -5199,6 +5284,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Επομένη Χριστουγέννων", english_name: "Boxing Day", country: "CY", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://www.centralbank.cy/el/the-bank/working-hours-bank-holidays", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "CZ",
@@ -5284,6 +5370,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "2. svátek vánoční", english_name: "Second Day of Christmas", country: "CZ", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://www.zakonyprolidi.cz/cs/2000-245", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "DE",
@@ -5349,6 +5436,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Zweiter Weihnachtstag", english_name: "Second Day of Christmas", country: "DE", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://www.bmi.bund.de/DE/themen/verfassung/staatliche-symbole/nationale-feiertage/nationale-feiertage-node.html", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "DE-BB",
@@ -5429,6 +5517,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Zweiter Weihnachtstag", english_name: "Second Day of Christmas", country: "DE", subdivision: Some("DE-BB"), kind: HolidayType::National, observed: false, note: None, source: "https://www.bmi.bund.de/DE/themen/verfassung/staatliche-symbole/nationale-feiertage/nationale-feiertage-node.html", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "DE-BE",
@@ -5500,6 +5589,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Zweiter Weihnachtstag", english_name: "Second Day of Christmas", country: "DE", subdivision: Some("DE-BE"), kind: HolidayType::National, observed: false, note: None, source: "https://www.bmi.bund.de/DE/themen/verfassung/staatliche-symbole/nationale-feiertage/nationale-feiertage-node.html", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "DE-BW",
@@ -5580,6 +5670,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Zweiter Weihnachtstag", english_name: "Second Day of Christmas", country: "DE", subdivision: Some("DE-BW"), kind: HolidayType::National, observed: false, note: None, source: "https://www.bmi.bund.de/DE/themen/verfassung/staatliche-symbole/nationale-feiertage/nationale-feiertage-node.html", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "DE-BY",
@@ -5660,6 +5751,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Zweiter Weihnachtstag", english_name: "Second Day of Christmas", country: "DE", subdivision: Some("DE-BY"), kind: HolidayType::National, observed: false, note: None, source: "https://www.bmi.bund.de/DE/themen/verfassung/staatliche-symbole/nationale-feiertage/nationale-feiertage-node.html", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "DE-HB",
@@ -5730,6 +5822,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Zweiter Weihnachtstag", english_name: "Second Day of Christmas", country: "DE", subdivision: Some("DE-HB"), kind: HolidayType::National, observed: false, note: None, source: "https://www.bmi.bund.de/DE/themen/verfassung/staatliche-symbole/nationale-feiertage/nationale-feiertage-node.html", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "DE-HE",
@@ -5800,6 +5893,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Zweiter Weihnachtstag", english_name: "Second Day of Christmas", country: "DE", subdivision: Some("DE-HE"), kind: HolidayType::National, observed: false, note: None, source: "https://www.bmi.bund.de/DE/themen/verfassung/staatliche-symbole/nationale-feiertage/nationale-feiertage-node.html", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "DE-HH",
@@ -5870,6 +5964,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Zweiter Weihnachtstag", english_name: "Second Day of Christmas", country: "DE", subdivision: Some("DE-HH"), kind: HolidayType::National, observed: false, note: None, source: "https://www.bmi.bund.de/DE/themen/verfassung/staatliche-symbole/nationale-feiertage/nationale-feiertage-node.html", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "DE-MV",
@@ -5945,6 +6040,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Zweiter Weihnachtstag", english_name: "Second Day of Christmas", country: "DE", subdivision: Some("DE-MV"), kind: HolidayType::National, observed: false, note: None, source: "https://www.bmi.bund.de/DE/themen/verfassung/staatliche-symbole/nationale-feiertage/nationale-feiertage-node.html", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "DE-NI",
@@ -6015,6 +6111,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Zweiter Weihnachtstag", english_name: "Second Day of Christmas", country: "DE", subdivision: Some("DE-NI"), kind: HolidayType::National, observed: false, note: None, source: "https://www.bmi.bund.de/DE/themen/verfassung/staatliche-symbole/nationale-feiertage/nationale-feiertage-node.html", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "DE-NW",
@@ -6090,6 +6187,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Zweiter Weihnachtstag", english_name: "Second Day of Christmas", country: "DE", subdivision: Some("DE-NW"), kind: HolidayType::National, observed: false, note: None, source: "https://www.bmi.bund.de/DE/themen/verfassung/staatliche-symbole/nationale-feiertage/nationale-feiertage-node.html", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "DE-RP",
@@ -6165,6 +6263,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Zweiter Weihnachtstag", english_name: "Second Day of Christmas", country: "DE", subdivision: Some("DE-RP"), kind: HolidayType::National, observed: false, note: None, source: "https://www.bmi.bund.de/DE/themen/verfassung/staatliche-symbole/nationale-feiertage/nationale-feiertage-node.html", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "DE-SH",
@@ -6235,6 +6334,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Zweiter Weihnachtstag", english_name: "Second Day of Christmas", country: "DE", subdivision: Some("DE-SH"), kind: HolidayType::National, observed: false, note: None, source: "https://www.bmi.bund.de/DE/themen/verfassung/staatliche-symbole/nationale-feiertage/nationale-feiertage-node.html", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "DE-SL",
@@ -6315,6 +6415,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Zweiter Weihnachtstag", english_name: "Second Day of Christmas", country: "DE", subdivision: Some("DE-SL"), kind: HolidayType::National, observed: false, note: None, source: "https://www.bmi.bund.de/DE/themen/verfassung/staatliche-symbole/nationale-feiertage/nationale-feiertage-node.html", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "DE-SN",
@@ -6390,6 +6491,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Zweiter Weihnachtstag", english_name: "Second Day of Christmas", country: "DE", subdivision: Some("DE-SN"), kind: HolidayType::National, observed: false, note: None, source: "https://www.bmi.bund.de/DE/themen/verfassung/staatliche-symbole/nationale-feiertage/nationale-feiertage-node.html", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "DE-ST",
@@ -6465,6 +6567,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Zweiter Weihnachtstag", english_name: "Second Day of Christmas", country: "DE", subdivision: Some("DE-ST"), kind: HolidayType::National, observed: false, note: None, source: "https://www.bmi.bund.de/DE/themen/verfassung/staatliche-symbole/nationale-feiertage/nationale-feiertage-node.html", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "DE-TH",
@@ -6540,6 +6643,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Zweiter Weihnachtstag", english_name: "Second Day of Christmas", country: "DE", subdivision: Some("DE-TH"), kind: HolidayType::National, observed: false, note: None, source: "https://www.bmi.bund.de/DE/themen/verfassung/staatliche-symbole/nationale-feiertage/nationale-feiertage-node.html", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "DK",
@@ -6610,6 +6714,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Anden juledag", english_name: "Second Day of Christmas", country: "DK", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://www.retsinformation.dk/eli/lta/2023/214", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "EE",
@@ -6690,6 +6795,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "teine jõulupüha", english_name: "Second Day of Christmas", country: "EE", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://www.riigiteataja.ee/akt/127011998005", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "ES",
@@ -6721,6 +6827,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natividad del Señor", english_name: "Christmas Day", country: "ES", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-21254", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "ES-AN",
@@ -6759,6 +6866,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natividad del Señor", english_name: "Christmas Day", country: "ES", subdivision: Some("ES-AN"), kind: HolidayType::National, observed: false, note: None, source: "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-21254", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "ES-AR",
@@ -6797,6 +6905,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natividad del Señor", english_name: "Christmas Day", country: "ES", subdivision: Some("ES-AR"), kind: HolidayType::National, observed: false, note: None, source: "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-21254", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "ES-AS",
@@ -6835,6 +6944,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natividad del Señor", english_name: "Christmas Day", country: "ES", subdivision: Some("ES-AS"), kind: HolidayType::National, observed: false, note: None, source: "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-21254", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "ES-CB",
@@ -6873,6 +6983,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natividad del Señor", english_name: "Christmas Day", country: "ES", subdivision: Some("ES-CB"), kind: HolidayType::National, observed: false, note: None, source: "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-21254", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "ES-CE",
@@ -6911,6 +7022,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natividad del Señor", english_name: "Christmas Day", country: "ES", subdivision: Some("ES-CE"), kind: HolidayType::National, observed: false, note: None, source: "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-21254", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "ES-CL",
@@ -6949,6 +7061,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natividad del Señor", english_name: "Christmas Day", country: "ES", subdivision: Some("ES-CL"), kind: HolidayType::National, observed: false, note: None, source: "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-21254", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "ES-CM",
@@ -6987,6 +7100,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natividad del Señor", english_name: "Christmas Day", country: "ES", subdivision: Some("ES-CM"), kind: HolidayType::National, observed: false, note: None, source: "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-21254", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "ES-CN",
@@ -7023,6 +7137,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natividad del Señor", english_name: "Christmas Day", country: "ES", subdivision: Some("ES-CN"), kind: HolidayType::National, observed: false, note: None, source: "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-21254", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "ES-CT",
@@ -7061,6 +7176,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natividad del Señor", english_name: "Christmas Day", country: "ES", subdivision: Some("ES-CT"), kind: HolidayType::National, observed: false, note: None, source: "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-21254", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "ES-EX",
@@ -7099,6 +7215,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natividad del Señor", english_name: "Christmas Day", country: "ES", subdivision: Some("ES-EX"), kind: HolidayType::National, observed: false, note: None, source: "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-21254", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "ES-GA",
@@ -7137,6 +7254,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natividad del Señor", english_name: "Christmas Day", country: "ES", subdivision: Some("ES-GA"), kind: HolidayType::National, observed: false, note: None, source: "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-21254", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "ES-IB",
@@ -7175,6 +7293,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natividad del Señor", english_name: "Christmas Day", country: "ES", subdivision: Some("ES-IB"), kind: HolidayType::National, observed: false, note: None, source: "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-21254", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "ES-MC",
@@ -7213,6 +7332,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natividad del Señor", english_name: "Christmas Day", country: "ES", subdivision: Some("ES-MC"), kind: HolidayType::National, observed: false, note: None, source: "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-21254", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "ES-MD",
@@ -7251,6 +7371,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natividad del Señor", english_name: "Christmas Day", country: "ES", subdivision: Some("ES-MD"), kind: HolidayType::National, observed: false, note: None, source: "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-21254", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "ES-ML",
@@ -7289,6 +7410,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natividad del Señor", english_name: "Christmas Day", country: "ES", subdivision: Some("ES-ML"), kind: HolidayType::National, observed: false, note: None, source: "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-21254", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "ES-NC",
@@ -7327,6 +7449,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natividad del Señor", english_name: "Christmas Day", country: "ES", subdivision: Some("ES-NC"), kind: HolidayType::National, observed: false, note: None, source: "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-21254", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "ES-PV",
@@ -7365,6 +7488,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natividad del Señor", english_name: "Christmas Day", country: "ES", subdivision: Some("ES-PV"), kind: HolidayType::National, observed: false, note: None, source: "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-21254", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "ES-RI",
@@ -7403,6 +7527,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natividad del Señor", english_name: "Christmas Day", country: "ES", subdivision: Some("ES-RI"), kind: HolidayType::National, observed: false, note: None, source: "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-21254", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "ES-VC",
@@ -7441,6 +7566,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Natividad del Señor", english_name: "Christmas Day", country: "ES", subdivision: Some("ES-VC"), kind: HolidayType::National, observed: false, note: None, source: "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-21254", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "FI",
@@ -7526,6 +7652,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Tapaninpäivä", english_name: "St. Stephen's Day", country: "FI", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://almanakka.helsinki.fi/en/flag-days-and-holidays/flag-days-in-finland/", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "FR",
@@ -7873,6 +8000,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2031, 12, 25), name: "Jour de Noël", english_name: "Christmas Day", country: "FR", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://calendrier.api.gouv.fr/jours-feries/metropole.json", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "GB",
@@ -7958,6 +8086,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2029, 12, 26), name: "Boxing Day", english_name: "Boxing Day", country: "GB", subdivision: None, kind: HolidayType::Bank, observed: false, note: None, source: "https://www.gov.uk/bank-holidays.json", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "GB-ENG",
@@ -8061,6 +8190,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2029, 12, 26), name: "Boxing Day", english_name: "Boxing Day", country: "GB", subdivision: Some("GB-ENG"), kind: HolidayType::Bank, observed: false, note: None, source: "https://www.gov.uk/bank-holidays.json", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "GB-NIR",
@@ -8182,6 +8312,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2029, 12, 26), name: "Boxing Day", english_name: "Boxing Day", country: "GB", subdivision: Some("GB-NIR"), kind: HolidayType::Bank, observed: false, note: None, source: "https://www.gov.uk/bank-holidays.json", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "GB-SCT",
@@ -8295,6 +8426,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2029, 12, 26), name: "Boxing Day", english_name: "Boxing Day", country: "GB", subdivision: Some("GB-SCT"), kind: HolidayType::Bank, observed: false, note: None, source: "https://www.gov.uk/bank-holidays.json", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "GB-WLS",
@@ -8398,6 +8530,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2029, 12, 26), name: "Boxing Day", english_name: "Boxing Day", country: "GB", subdivision: Some("GB-WLS"), kind: HolidayType::Bank, observed: false, note: None, source: "https://www.gov.uk/bank-holidays.json", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "GR",
@@ -8463,6 +8596,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Επόμενη των Χριστουγέννων", english_name: "Synaxis of the Mother of God", country: "GR", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://www.hli.gov.gr/", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "HK",
@@ -8530,6 +8664,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 27), name: "The first weekday after Christmas Day", english_name: "The first weekday after Christmas Day", country: "HK", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://www.1823.gov.hk/common/ical/en.json", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "HR",
@@ -8620,6 +8755,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Sveti Stjepan", english_name: "Saint Stephen's Day", country: "HR", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://narodne-novine.nn.hr/clanci/sluzbeni/2019_11_110_2212.html", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "HU",
@@ -8700,6 +8836,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Karácsony másnapja", english_name: "Second Day of Christmas", country: "HU", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://net.jogtar.hu/jogszabaly?docid=a1200001.tv", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "ID",
@@ -8765,6 +8902,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 26), name: "Isra Mikraj Nabi Muhammad S.A.W. 1449 Hijriah", english_name: "Prophet Muhammad's Ascension 1449 AH", country: "ID", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://www2.kemenkopmk.go.id/sites/default/files/pengumuman/2026-09/SKB%20Libur%20Nasional%20dan%20Cuti%20Bersama%20Tahun%202027.pdf", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "IE",
@@ -8835,6 +8973,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "St. Stephen's Day", english_name: "St. Stephen's Day", country: "IE", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://www.irishstatutebook.ie/eli/1997/act/20/enacted/en/html", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "IN",
@@ -8882,6 +9021,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Christmas Day", english_name: "Christmas Day", country: "IN", subdivision: None, kind: HolidayType::Government, observed: false, note: None, source: "https://dopt.gov.in/static/uploads/2026/08/2ffd159748162a48c025f7e6ca5807d5.pdf", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "IT",
@@ -8967,6 +9107,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Santo Stefano", english_name: "Saint Stephen's Day", country: "IT", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1949-05-27;260", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "JP",
@@ -9116,6 +9257,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 11, 23), name: "勤労感謝の日", english_name: "Labour Thanksgiving Day", country: "JP", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "KR",
@@ -9240,6 +9382,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 25), name: "기독탄신일", english_name: "Christmas Day", country: "KR", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://www.law.go.kr/lsInfoP.do?lsiSeq=283311&viewCls=lsRvsDocInfoR", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "LT",
@@ -9340,6 +9483,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Kalėdų antroji diena", english_name: "Second Day of Christmas", country: "LT", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://www.e-tar.lt/portal/lt/legalAct/TAR.52EE1A9C8D46", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "LU",
@@ -9415,6 +9559,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Saint-Étienne", english_name: "Saint Stephen's Day", country: "LU", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://legilux.public.lu/", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "LV",
@@ -9513,6 +9658,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 31), name: "Vecgada diena", english_name: "New Year's Eve", country: "LV", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://likumi.lv/ta/id/72654-par-svetku-atceres-un-atzimejamam-dienam", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "MT",
@@ -9603,6 +9749,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 25), name: "Il-Milied", english_name: "Christmas Day", country: "MT", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://legislation.mt/eli/cap/252/mlt/pdf", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "MX",
@@ -9659,6 +9806,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 25), name: "Navidad", english_name: "Christmas Day", country: "MX", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://www.diputados.gob.mx/LeyesBiblio/ref/lft.htm", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "NL",
@@ -9734,6 +9882,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Tweede Kerstdag", english_name: "Second Day of Christmas", country: "NL", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://wetten.overheid.nl/BWBR0002448/", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "NO",
@@ -9813,6 +9962,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Andre juledag", english_name: "Second Day of Christmas", country: "NO", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://lovdata.no/dokument/NL/lov/1995-02-24-12", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "NZ",
@@ -9888,6 +10038,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Boxing Day", english_name: "Boxing Day", country: "NZ", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://www.legislation.govt.nz/act/public/2003/0129/latest/whole.html", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "PL",
@@ -9978,6 +10129,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Drugi dzień Bożego Narodzenia", english_name: "Second Day of Christmas", country: "PL", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19510040028", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "PT",
@@ -10063,6 +10215,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 25), name: "Natal", english_name: "Christmas Day", country: "PT", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://diariodarepublica.pt/dr/detalhe/lei/8-2016-74007209", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "PY",
@@ -10150,6 +10303,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 25), name: "Día de la Navidad", english_name: "Christmas Day", country: "PY", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://www.bacn.gov.py/leyes-paraguayas/12908/", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "RO",
@@ -10254,6 +10408,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "A doua zi de Crăciun", english_name: "Second Day of Christmas", country: "RO", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://legislatie.just.ro/", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "SE",
@@ -10339,6 +10494,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Annandag jul", english_name: "Second Day of Christmas", country: "SE", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1989253-om-allmanna-helgdagar_sfs-1989-253/", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "SG",
@@ -10379,6 +10535,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 25), name: "Christmas Day", english_name: "Christmas Day", country: "SG", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://data.gov.sg/api/action/datastore_search?resource_id=d_0ba69fc6d56717ff0bf8083c6af3bb84", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "SI",
@@ -10474,6 +10631,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Dan samostojnosti in enotnosti", english_name: "Independence and Unity Day", country: "SI", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://www.pisrs.si/Pis.web/pregledPredpisa?id=ZAKO572", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "SK",
@@ -10557,6 +10715,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Druhý sviatok vianočný", english_name: "Second Day of Christmas", country: "SK", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://www.slov-lex.sk/", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "TR",
@@ -10660,6 +10819,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 10, 29), name: "Cumhuriyet Bayramı", english_name: "Republic Day", country: "TR", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.2429.htm", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "TW",
@@ -10720,6 +10880,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2027, 12, 31), name: "中華民國開國紀念日", english_name: "Republic of China Founding Day", country: "TW", subdivision: None, kind: HolidayType::National, observed: true, note: Some("Compensatory day for 中華民國開國紀念日."), source: "https://www.dgpa.gov.tw/information?pid=13114&uid=41", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "US",
@@ -10795,6 +10956,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 25), name: "Christmas Day", english_name: "Christmas Day", country: "US", subdivision: None, kind: HolidayType::Government, observed: false, note: None, source: "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/", status: HolidayStatus::Confirmed },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "UY",
@@ -10916,6 +11078,7 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 25), name: "Navidad", english_name: "Christmas Day", country: "UY", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://www.impo.com.uy/bases/leyes/12590-1958", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
     CalendarData {
         code: "ZA",
@@ -11002,5 +11165,6 @@ pub(crate) static CALENDARS: &[CalendarData] = &[
                 Holiday { date: Date::new_unchecked(2030, 12, 26), name: "Day of Goodwill", english_name: "Day of Goodwill", country: "ZA", subdivision: None, kind: HolidayType::National, observed: false, note: None, source: "https://www.gov.za/documents/public-holidays-act", status: HolidayStatus::Calculated },
             ] },
         ],
+        makeup_workdays: &[],
     },
 ];
