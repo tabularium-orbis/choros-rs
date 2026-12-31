@@ -15008,6 +15008,11 @@
    {
     "country": "HU",
     "url": "https://net.jogtar.hu/jogszabaly?docid=a1200001.tv"
+   },
+   {
+    "country": "HU",
+    "url": "https://njt.jog.gov.hu/jogszabaly/2025-10-20-2X",
+    "published": "2025-04-30"
    }
   ],
   "years": [
@@ -15022,6 +15027,16 @@
       "status": "calculated",
       "observed": false,
       "source": "https://net.jogtar.hu/jogszabaly?docid=a1200001.tv"
+     },
+     {
+      "date": "2026-01-02",
+      "name": "Pihenőnap",
+      "english_name": "Rest Day",
+      "type": "government",
+      "status": "confirmed",
+      "observed": false,
+      "note": "2026. január 10., szombat munkanap; 2026. január 2., péntek pihenőnap",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2025-10-20-2X"
      },
      {
       "date": "2026-03-15",
@@ -15078,6 +15093,16 @@
       "source": "https://net.jogtar.hu/jogszabaly?docid=a1200001.tv"
      },
      {
+      "date": "2026-08-21",
+      "name": "Pihenőnap",
+      "english_name": "Rest Day",
+      "type": "government",
+      "status": "confirmed",
+      "observed": false,
+      "note": "2026. augusztus 8., szombat munkanap; 2026. augusztus 21., péntek pihenőnap",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2025-10-20-2X"
+     },
+     {
       "date": "2026-10-23",
       "name": "Az 1956-os forradalom ünnepe",
       "english_name": "1956 Revolution Memorial Day",
@@ -15121,6 +15146,20 @@
       "status": "calculated",
       "observed": false,
       "source": "https://net.jogtar.hu/jogszabaly?docid=a1200001.tv"
+     }
+    ],
+    "makeup_workdays": [
+     {
+      "date": "2026-01-10",
+      "status": "confirmed",
+      "note": "2026. január 10., szombat munkanap; 2026. január 2., péntek pihenőnap",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2025-10-20-2X"
+     },
+     {
+      "date": "2026-08-08",
+      "status": "confirmed",
+      "note": "2026. augusztus 8., szombat munkanap; 2026. augusztus 21., péntek pihenőnap",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2025-10-20-2X"
      }
     ]
    },
