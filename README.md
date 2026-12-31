@@ -90,9 +90,11 @@ and parent.
 The `holidays` module provides offline national and regional holiday calendars for the
 countries and subdivisions in the bundled data (`supported_countries`,
 `supported_subdivisions`, `for_country`, `for_subdivision`, `is_holiday`,
-`holiday_on`, `next_holiday`, `between`, `is_business_day`, `add_business_days`, and
-`business_days_between`) using a zero-dependency civil `Date`. A year without data
-returns `Err(NoCoverage)` rather than an empty result.
+`holiday_on`, `next_holiday`, `between`, `is_business_day`, `add_business_days`,
+`business_days_between`, `makeup_workdays`, and `is_makeup_workday`) using a
+zero-dependency civil `Date`. `next_holiday`, `between` and the business-day functions
+return `Err(NoCoverage)` for a year without data. Make-up workdays are weekend dates that a government turned into
+working days; the business-day functions count them as working days.
 
 The `timezone` module provides 312 canonical IANA zones (`zone1970.tab`), 237 legacy
 aliases (`backward`), and 141 CLDR Windows timezone mappings (`by_id`, `canonical`,

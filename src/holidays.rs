@@ -5,6 +5,7 @@
 //! [`Calendar::has_coverage`] before interpreting a `false` result from
 //! [`Calendar::is_holiday`]. Business-day calculations and [`Calendar::next_holiday`]
 //! return [`Err`]`(`[`NoCoverage`]`)` whenever a required calendar or year has no data.
+//! They count the weekend dates listed by [`Calendar::makeup_workdays`] as working days.
 
 use std::error::Error;
 use std::fmt;
@@ -283,6 +284,28 @@ pub struct Holiday {
     pub status: HolidayStatus,
 }
 
+/// A weekend date that the publisher turned into a working day, usually in exchange
+/// for a day off next to a holiday.
+#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+#[non_exhaustive]
+#[cfg_attr(feature = "serde", derive(serde::Serialize))]
+pub struct MakeupWorkday {
+    /// Civil date of the working day.
+    pub date: Date,
+    /// Two-letter country code.
+    pub country: &'static str,
+    /// Subdivision code for regional calendars.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
+    pub subdivision: Option<&'static str>,
+    /// The publisher's wording in the source language, such as the day off it makes up for.
+    #[cfg_attr(feature = "serde", serde(skip_serializing_if = "Option::is_none"))]
+    pub note: Option<&'static str>,
+    /// Official source URL.
+    pub source: &'static str,
+    /// Whether the date is confirmed, calculated, or provisional.
+    pub status: HolidayStatus,
+}
+
 /// Error returned when a calendar or required year has no bundled holiday data.
 #[derive(Clone, Debug, Eq, PartialEq)]
 pub struct NoCoverage {
@@ -331,6 +354,8 @@ pub(crate) struct CalendarData {
     pub(crate) coverage: &'static [i32],
     pub(crate) sources: &'static [Source],
     pub(crate) years: &'static [YearData],
+    /// Sorted by date.
+    pub(crate) makeup_workdays: &'static [MakeupWorkday],
 }
 
 /// A national (ISO 3166-1) or regional (ISO 3166-2) holiday calendar handle.
@@ -487,6 +512,25 @@ impl Calendar {
         false
     }
 
+    /// Returns the published make-up workdays of `year` in date order: weekend dates
+    /// that count as working days. Returns an empty slice outside coverage and when
+    /// there are none. A later year can lack them because its schedule is not
+    /// published yet.
+    pub fn makeup_workdays(self, year: i32) -> &'static [MakeupWorkday] {
+        let list = self.all_makeup_workdays();
+        let start = list.partition_point(|m| m.date.year < year);
+        let end = list.partition_point(|m| m.date.year <= year);
+        &list[start..end]
+    }
+
+    /// Reports whether `date` is a published make-up workday in this calendar.
+    /// Returns `false` outside coverage.
+    pub fn is_makeup_workday(self, date: Date) -> bool {
+        self.all_makeup_workdays()
+            .binary_search_by_key(&date, |m| m.date)
+            .is_ok()
+    }
+
     /// Returns the first non-optional holiday strictly after `date`.
     /// Returns [`Err`]`(`[`NoCoverage`]`)` when it reaches a year without data.
     pub fn next_holiday(self, date: Date) -> Result<&'static Holiday, NoCoverage> {
@@ -535,12 +579,12 @@ impl Calendar {
         Ok(out)
     }
 
-    /// Reports whether `date` is a working day (neither a country weekend nor a
-    /// non-optional holiday).
+    /// Reports whether `date` is a working day: not a non-optional holiday, and either
+    /// outside the country's weekend or a make-up workday.
     pub fn is_business_day(self, date: Date) -> Result<bool, NoCoverage> {
         let data = self.require_data(date.year)?;
         let _ = self.require_year(date.year)?;
-        Ok(!is_weekend(data.weekend_mask, date) && !self.is_holiday(date))
+        Ok(self.is_open(data, date) && !self.is_holiday(date))
     }
 
     /// Returns the first working day strictly after `date`.
@@ -557,7 +601,7 @@ impl Calendar {
         while days != 0 {
             loop {
                 date = date.add_days(step);
-                if !is_weekend(data.weekend_mask, date) {
+                if self.is_open(data, date) {
                     break;
                 }
             }
@@ -599,7 +643,21 @@ impl Calendar {
             }
         }
         let weekdays = count_non_weekend_days(data.weekend_mask, a, b);
-        Ok((sign * (weekdays - excluded)) as i32)
+        let makeup = data
+            .makeup_workdays
+            .iter()
+            .filter(|m| m.date >= a && m.date < b)
+            .count() as i64;
+        Ok((sign * (weekdays - excluded + makeup)) as i32)
+    }
+
+    fn all_makeup_workdays(self) -> &'static [MakeupWorkday] {
+        self.data.map_or(&[], |data| data.makeup_workdays)
+    }
+
+    /// Reports whether `date` is outside the weekend or a make-up workday.
+    fn is_open(self, data: &CalendarData, date: Date) -> bool {
+        !is_weekend(data.weekend_mask, date) || self.is_makeup_workday(date)
     }
 
     fn require_data(self, year: i32) -> Result<&'static CalendarData, NoCoverage> {
@@ -666,6 +724,16 @@ pub fn is_holiday(country: &str, date: Date) -> bool {
     for_country(country).is_holiday(date)
 }
 
+/// Returns the published make-up workdays of `country`'s national calendar in `year`.
+pub fn makeup_workdays(country: &str, year: i32) -> &'static [MakeupWorkday] {
+    for_country(country).makeup_workdays(year)
+}
+
+/// Reports whether `date` is a published make-up workday in `country`'s national calendar.
+pub fn is_makeup_workday(country: &str, date: Date) -> bool {
+    for_country(country).is_makeup_workday(date)
+}
+
 /// Returns the first non-optional national holiday strictly after `date`.
 pub fn next_holiday(country: &str, date: Date) -> Result<&'static Holiday, NoCoverage> {
     for_country(country).next_holiday(date)
@@ -694,4 +762,66 @@ pub fn add_business_days(country: &str, date: Date, days: i32) -> Result<Date, N
 /// Counts working days in `[start, end)` under `country`'s national calendar.
 pub fn business_days_between(country: &str, start: Date, end: Date) -> Result<i32, NoCoverage> {
     for_country(country).business_days_between(start, end)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    const fn day(day: u8) -> Date {
+        Date::new_unchecked(2026, 1, day)
+    }
+
+    static MAKEUP: MakeupWorkday = MakeupWorkday {
+        date: day(10),
+        country: "HU",
+        subdivision: None,
+        note: None,
+        source: "https://example.org",
+        status: HolidayStatus::Confirmed,
+    };
+
+    // January 2026 with Saturday 10 as a working day, independent of the bundled data.
+    static DATA: CalendarData = CalendarData {
+        code: "HU",
+        country: "HU",
+        subdivision: None,
+        weekend_mask: 0x60,
+        coverage: &[2026],
+        sources: &[],
+        years: &[YearData {
+            year: 2026,
+            holidays: &[],
+        }],
+        makeup_workdays: &[MAKEUP],
+    };
+
+    #[test]
+    fn makeup_workdays_are_working_days() {
+        let cal = Calendar { data: Some(&DATA) };
+        let (friday, saturday, sunday, monday) = (day(9), day(10), day(11), day(12));
+
+        assert_eq!(cal.makeup_workdays(2026), [MAKEUP]);
+        assert!(cal.makeup_workdays(2025).is_empty());
+        assert!(cal.makeup_workdays(2027).is_empty());
+        assert!(cal.is_makeup_workday(saturday));
+        assert!(!cal.is_makeup_workday(sunday));
+        assert!(!cal.is_holiday(saturday));
+
+        assert_eq!(cal.is_business_day(saturday), Ok(true));
+        assert_eq!(cal.is_business_day(sunday), Ok(false));
+        assert_eq!(cal.next_business_day(friday), Ok(saturday));
+        assert_eq!(cal.next_business_day(saturday), Ok(monday));
+        assert_eq!(cal.add_business_days(monday, -1), Ok(saturday));
+        assert_eq!(cal.add_business_days(monday, -2), Ok(friday));
+        assert_eq!(cal.business_days_between(friday, monday), Ok(2));
+        assert_eq!(cal.business_days_between(monday, friday), Ok(-2));
+        assert_eq!(cal.business_days_between(friday, saturday), Ok(1));
+    }
+
+    #[test]
+    fn unknown_calendars_have_no_makeup_workdays() {
+        assert!(makeup_workdays("ZZ", 2026).is_empty());
+        assert!(!is_makeup_workday("ZZ", day(10)));
+    }
 }

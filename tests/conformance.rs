@@ -101,6 +101,16 @@ fn call(function: &str, args: &[Value]) -> (Value, Option<&'static str>) {
             json!(holidays::calendar(str_arg(args, 0)).is_holiday(date_arg(args, 1))),
             None,
         ),
+        "holidays.makeup_workdays" => {
+            let year = args[1].as_i64().unwrap() as i32;
+            let days = holidays::calendar(str_arg(args, 0)).makeup_workdays(year);
+            let dates: Vec<String> = days.iter().map(|m| m.date.to_string()).collect();
+            (json!(dates), None)
+        }
+        "holidays.is_makeup_workday" => (
+            json!(holidays::calendar(str_arg(args, 0)).is_makeup_workday(date_arg(args, 1))),
+            None,
+        ),
         "holidays.is_business_day" => {
             match holidays::calendar(str_arg(args, 0)).is_business_day(date_arg(args, 1)) {
                 Ok(v) => (json!(v), None),

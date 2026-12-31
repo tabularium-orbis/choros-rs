@@ -86,16 +86,23 @@ fn holidays_match_the_export() {
         assert_eq!(encode(&calendar.sources()), want["sources"], "{code}");
         for year in want["years"].as_array_mut().unwrap() {
             // The export states the calendar once instead of on each holiday.
-            for holiday in year["holidays"].as_array_mut().unwrap() {
-                holiday["country"] = json!(code[..2]);
+            let mut makeup = year.get("makeup_workdays").cloned().unwrap_or(json!([]));
+            let holidays = year["holidays"].as_array_mut().unwrap();
+            for day in holidays.iter_mut().chain(makeup.as_array_mut().unwrap()) {
+                day["country"] = json!(code[..2]);
                 if code.len() > 2 {
-                    holiday["subdivision"] = json!(code);
+                    day["subdivision"] = json!(code);
                 }
             }
             let number = year["year"].as_f64().unwrap() as i32;
             assert_eq!(
                 encode(calendar.holidays(number)),
                 year["holidays"],
+                "{code} {number}"
+            );
+            assert_eq!(
+                encode(calendar.makeup_workdays(number)),
+                makeup,
                 "{code} {number}"
             );
         }
