@@ -87,8 +87,9 @@ official name and aliases.
 The `subdivision` module finds ISO 3166-2 records by code, country, name, category
 and parent.
 
-The `holidays` module provides offline national and regional holiday calendars across
-47 countries and 113 subdivisions (`for_country`, `for_subdivision`, `is_holiday`,
+The `holidays` module provides offline national and regional holiday calendars for the
+countries and subdivisions in the bundled data (`supported_countries`,
+`supported_subdivisions`, `for_country`, `for_subdivision`, `is_holiday`,
 `holiday_on`, `next_holiday`, `between`, `is_business_day`, `add_business_days`, and
 `business_days_between`) using a zero-dependency civil `Date`. A year without data
 returns `Err(NoCoverage)` rather than an empty result.
