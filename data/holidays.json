@@ -25734,6 +25734,410 @@
   ]
  },
  {
+  "code": "PH",
+  "country": "PH",
+  "weekend": [
+   "saturday",
+   "sunday"
+  ],
+  "sources": [
+   {
+    "country": "PH",
+    "url": "https://omcrs.nia.gov.ph/?q=system%2Ffiles%2Fmc%2F2026_110.pdf",
+    "published": "2026-09-08"
+   },
+   {
+    "country": "PH",
+    "url": "https://pco.gov.ph/wp-content/uploads/2025/09/20250903-PROC-1006-FRM.pdf.pdf",
+    "published": "2025-09-03"
+   },
+   {
+    "country": "PH",
+    "url": "https://pco.gov.ph/wp-content/uploads/2026/03/20260312-PROC-1189-FRM_.pdf",
+    "published": "2026-03-12"
+   },
+   {
+    "country": "PH",
+    "url": "https://pco.gov.ph/wp-content/uploads/2026/05/20260521-PROC-1264-FRM.pdf",
+    "published": "2026-05-21"
+   }
+  ],
+  "years": [
+   {
+    "year": 2026,
+    "holidays": [
+     {
+      "date": "2026-01-01",
+      "name": "New Year's Day",
+      "english_name": "New Year's Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://pco.gov.ph/wp-content/uploads/2025/09/20250903-PROC-1006-FRM.pdf.pdf"
+     },
+     {
+      "date": "2026-02-17",
+      "name": "Chinese New Year",
+      "english_name": "Chinese New Year",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://pco.gov.ph/wp-content/uploads/2025/09/20250903-PROC-1006-FRM.pdf.pdf"
+     },
+     {
+      "date": "2026-03-20",
+      "name": "Eid'l Fitr",
+      "english_name": "Eid al-Fitr",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://pco.gov.ph/wp-content/uploads/2026/03/20260312-PROC-1189-FRM_.pdf"
+     },
+     {
+      "date": "2026-04-02",
+      "name": "Maundy Thursday",
+      "english_name": "Maundy Thursday",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://pco.gov.ph/wp-content/uploads/2025/09/20250903-PROC-1006-FRM.pdf.pdf"
+     },
+     {
+      "date": "2026-04-03",
+      "name": "Good Friday",
+      "english_name": "Good Friday",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://pco.gov.ph/wp-content/uploads/2025/09/20250903-PROC-1006-FRM.pdf.pdf"
+     },
+     {
+      "date": "2026-04-04",
+      "name": "Black Saturday",
+      "english_name": "Black Saturday",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://pco.gov.ph/wp-content/uploads/2025/09/20250903-PROC-1006-FRM.pdf.pdf"
+     },
+     {
+      "date": "2026-04-09",
+      "name": "Araw ng Kagitingan",
+      "english_name": "Day of Valor",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://pco.gov.ph/wp-content/uploads/2025/09/20250903-PROC-1006-FRM.pdf.pdf"
+     },
+     {
+      "date": "2026-05-01",
+      "name": "Labor Day",
+      "english_name": "Labor Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://pco.gov.ph/wp-content/uploads/2025/09/20250903-PROC-1006-FRM.pdf.pdf"
+     },
+     {
+      "date": "2026-05-27",
+      "name": "Eid'l Adha",
+      "english_name": "Eid al-Adha",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://pco.gov.ph/wp-content/uploads/2026/05/20260521-PROC-1264-FRM.pdf"
+     },
+     {
+      "date": "2026-06-12",
+      "name": "Independence Day",
+      "english_name": "Independence Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://pco.gov.ph/wp-content/uploads/2025/09/20250903-PROC-1006-FRM.pdf.pdf"
+     },
+     {
+      "date": "2026-08-21",
+      "name": "Ninoy Aquino Day",
+      "english_name": "Ninoy Aquino Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://pco.gov.ph/wp-content/uploads/2025/09/20250903-PROC-1006-FRM.pdf.pdf"
+     },
+     {
+      "date": "2026-08-31",
+      "name": "National Heroes Day",
+      "english_name": "National Heroes Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://pco.gov.ph/wp-content/uploads/2025/09/20250903-PROC-1006-FRM.pdf.pdf"
+     },
+     {
+      "date": "2026-11-01",
+      "name": "All Saints' Day",
+      "english_name": "All Saints' Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://pco.gov.ph/wp-content/uploads/2025/09/20250903-PROC-1006-FRM.pdf.pdf"
+     },
+     {
+      "date": "2026-11-02",
+      "name": "All Souls' Day",
+      "english_name": "All Souls' Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://pco.gov.ph/wp-content/uploads/2025/09/20250903-PROC-1006-FRM.pdf.pdf"
+     },
+     {
+      "date": "2026-11-30",
+      "name": "Bonifacio Day",
+      "english_name": "Bonifacio Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://pco.gov.ph/wp-content/uploads/2025/09/20250903-PROC-1006-FRM.pdf.pdf"
+     },
+     {
+      "date": "2026-12-08",
+      "name": "Feast of the Immaculate Conception of Mary",
+      "english_name": "Feast of the Immaculate Conception of Mary",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://pco.gov.ph/wp-content/uploads/2025/09/20250903-PROC-1006-FRM.pdf.pdf"
+     },
+     {
+      "date": "2026-12-24",
+      "name": "Christmas Eve",
+      "english_name": "Christmas Eve",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://pco.gov.ph/wp-content/uploads/2025/09/20250903-PROC-1006-FRM.pdf.pdf"
+     },
+     {
+      "date": "2026-12-25",
+      "name": "Christmas Day",
+      "english_name": "Christmas Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://pco.gov.ph/wp-content/uploads/2025/09/20250903-PROC-1006-FRM.pdf.pdf"
+     },
+     {
+      "date": "2026-12-30",
+      "name": "Rizal Day",
+      "english_name": "Rizal Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://pco.gov.ph/wp-content/uploads/2025/09/20250903-PROC-1006-FRM.pdf.pdf"
+     },
+     {
+      "date": "2026-12-31",
+      "name": "Last Day of the Year",
+      "english_name": "Last Day of the Year",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://pco.gov.ph/wp-content/uploads/2025/09/20250903-PROC-1006-FRM.pdf.pdf"
+     }
+    ]
+   },
+   {
+    "year": 2027,
+    "holidays": [
+     {
+      "date": "2027-01-01",
+      "name": "New Year's Day",
+      "english_name": "New Year's Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://omcrs.nia.gov.ph/?q=system%2Ffiles%2Fmc%2F2026_110.pdf"
+     },
+     {
+      "date": "2027-02-06",
+      "name": "Chinese New Year",
+      "english_name": "Chinese New Year",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://omcrs.nia.gov.ph/?q=system%2Ffiles%2Fmc%2F2026_110.pdf"
+     },
+     {
+      "date": "2027-03-10",
+      "name": "Eid'l Fitr",
+      "english_name": "Eid al-Fitr",
+      "type": "national",
+      "status": "provisional",
+      "observed": false,
+      "note": "Estimated date, matching the 2027 calendars of Singapore and Indonesia; the official date awaits a proclamation after moon sighting.",
+      "source": "https://omcrs.nia.gov.ph/?q=system%2Ffiles%2Fmc%2F2026_110.pdf"
+     },
+     {
+      "date": "2027-03-25",
+      "name": "Maundy Thursday",
+      "english_name": "Maundy Thursday",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://omcrs.nia.gov.ph/?q=system%2Ffiles%2Fmc%2F2026_110.pdf"
+     },
+     {
+      "date": "2027-03-26",
+      "name": "Good Friday",
+      "english_name": "Good Friday",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://omcrs.nia.gov.ph/?q=system%2Ffiles%2Fmc%2F2026_110.pdf"
+     },
+     {
+      "date": "2027-03-27",
+      "name": "Black Saturday",
+      "english_name": "Black Saturday",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://omcrs.nia.gov.ph/?q=system%2Ffiles%2Fmc%2F2026_110.pdf"
+     },
+     {
+      "date": "2027-04-09",
+      "name": "Araw ng Kagitingan",
+      "english_name": "Day of Valor",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://omcrs.nia.gov.ph/?q=system%2Ffiles%2Fmc%2F2026_110.pdf"
+     },
+     {
+      "date": "2027-05-01",
+      "name": "Labor Day",
+      "english_name": "Labor Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://omcrs.nia.gov.ph/?q=system%2Ffiles%2Fmc%2F2026_110.pdf"
+     },
+     {
+      "date": "2027-05-17",
+      "name": "Eid'l Adha",
+      "english_name": "Eid al-Adha",
+      "type": "national",
+      "status": "provisional",
+      "observed": false,
+      "note": "Estimated date, matching the 2027 calendars of Singapore and Indonesia; the official date awaits a proclamation after moon sighting.",
+      "source": "https://omcrs.nia.gov.ph/?q=system%2Ffiles%2Fmc%2F2026_110.pdf"
+     },
+     {
+      "date": "2027-06-12",
+      "name": "Independence Day",
+      "english_name": "Independence Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://omcrs.nia.gov.ph/?q=system%2Ffiles%2Fmc%2F2026_110.pdf"
+     },
+     {
+      "date": "2027-08-21",
+      "name": "Ninoy Aquino Day",
+      "english_name": "Ninoy Aquino Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://omcrs.nia.gov.ph/?q=system%2Ffiles%2Fmc%2F2026_110.pdf"
+     },
+     {
+      "date": "2027-08-30",
+      "name": "National Heroes Day",
+      "english_name": "National Heroes Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://omcrs.nia.gov.ph/?q=system%2Ffiles%2Fmc%2F2026_110.pdf"
+     },
+     {
+      "date": "2027-11-01",
+      "name": "All Saints' Day",
+      "english_name": "All Saints' Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://omcrs.nia.gov.ph/?q=system%2Ffiles%2Fmc%2F2026_110.pdf"
+     },
+     {
+      "date": "2027-11-02",
+      "name": "All Souls' Day",
+      "english_name": "All Souls' Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://omcrs.nia.gov.ph/?q=system%2Ffiles%2Fmc%2F2026_110.pdf"
+     },
+     {
+      "date": "2027-11-30",
+      "name": "Bonifacio Day",
+      "english_name": "Bonifacio Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://omcrs.nia.gov.ph/?q=system%2Ffiles%2Fmc%2F2026_110.pdf"
+     },
+     {
+      "date": "2027-12-08",
+      "name": "Feast of the Immaculate Conception of Mary",
+      "english_name": "Feast of the Immaculate Conception of Mary",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://omcrs.nia.gov.ph/?q=system%2Ffiles%2Fmc%2F2026_110.pdf"
+     },
+     {
+      "date": "2027-12-24",
+      "name": "Christmas Eve",
+      "english_name": "Christmas Eve",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://omcrs.nia.gov.ph/?q=system%2Ffiles%2Fmc%2F2026_110.pdf"
+     },
+     {
+      "date": "2027-12-25",
+      "name": "Christmas Day",
+      "english_name": "Christmas Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://omcrs.nia.gov.ph/?q=system%2Ffiles%2Fmc%2F2026_110.pdf"
+     },
+     {
+      "date": "2027-12-30",
+      "name": "Rizal Day",
+      "english_name": "Rizal Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://omcrs.nia.gov.ph/?q=system%2Ffiles%2Fmc%2F2026_110.pdf"
+     },
+     {
+      "date": "2027-12-31",
+      "name": "Last Day of the Year",
+      "english_name": "Last Day of the Year",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://omcrs.nia.gov.ph/?q=system%2Ffiles%2Fmc%2F2026_110.pdf"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "code": "PL",
   "country": "PL",
   "weekend": [
@@ -28894,6 +29298,220 @@
   ]
  },
  {
+  "code": "SA",
+  "country": "SA",
+  "weekend": [
+   "friday",
+   "saturday"
+  ],
+  "sources": [
+   {
+    "country": "SA",
+    "url": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9-%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%88%D9%85%D9%84%D8%AD%D9%82%D8%A7%D8%AA%D9%87%D8%A7"
+   }
+  ],
+  "years": [
+   {
+    "year": 2026,
+    "holidays": [
+     {
+      "date": "2026-02-22",
+      "name": "يوم التأسيس",
+      "english_name": "Founding Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9-%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%88%D9%85%D9%84%D8%AD%D9%82%D8%A7%D8%AA%D9%87%D8%A7"
+     },
+     {
+      "date": "2026-03-19",
+      "name": "إجازة عيد الفطر",
+      "english_name": "Eid al-Fitr Holiday",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9-%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%88%D9%85%D9%84%D8%AD%D9%82%D8%A7%D8%AA%D9%87%D8%A7"
+     },
+     {
+      "date": "2026-03-20",
+      "name": "إجازة عيد الفطر",
+      "english_name": "Eid al-Fitr Holiday",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "note": "If this is a worker's weekly rest day, equivalent time off is due before or after the holiday.",
+      "source": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9-%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%88%D9%85%D9%84%D8%AD%D9%82%D8%A7%D8%AA%D9%87%D8%A7"
+     },
+     {
+      "date": "2026-03-21",
+      "name": "إجازة عيد الفطر",
+      "english_name": "Eid al-Fitr Holiday",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "note": "If this is a worker's weekly rest day, equivalent time off is due before or after the holiday.",
+      "source": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9-%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%88%D9%85%D9%84%D8%AD%D9%82%D8%A7%D8%AA%D9%87%D8%A7"
+     },
+     {
+      "date": "2026-03-22",
+      "name": "إجازة عيد الفطر",
+      "english_name": "Eid al-Fitr Holiday",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9-%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%88%D9%85%D9%84%D8%AD%D9%82%D8%A7%D8%AA%D9%87%D8%A7"
+     },
+     {
+      "date": "2026-05-26",
+      "name": "إجازة عيد الأضحى",
+      "english_name": "Eid al-Adha Holiday",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9-%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%88%D9%85%D9%84%D8%AD%D9%82%D8%A7%D8%AA%D9%87%D8%A7"
+     },
+     {
+      "date": "2026-05-27",
+      "name": "إجازة عيد الأضحى",
+      "english_name": "Eid al-Adha Holiday",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9-%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%88%D9%85%D9%84%D8%AD%D9%82%D8%A7%D8%AA%D9%87%D8%A7"
+     },
+     {
+      "date": "2026-05-28",
+      "name": "إجازة عيد الأضحى",
+      "english_name": "Eid al-Adha Holiday",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9-%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%88%D9%85%D9%84%D8%AD%D9%82%D8%A7%D8%AA%D9%87%D8%A7"
+     },
+     {
+      "date": "2026-05-29",
+      "name": "إجازة عيد الأضحى",
+      "english_name": "Eid al-Adha Holiday",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "note": "If this is a worker's weekly rest day, equivalent time off is due before or after the holiday.",
+      "source": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9-%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%88%D9%85%D9%84%D8%AD%D9%82%D8%A7%D8%AA%D9%87%D8%A7"
+     },
+     {
+      "date": "2026-09-23",
+      "name": "اليوم الوطني",
+      "english_name": "National Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9-%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%88%D9%85%D9%84%D8%AD%D9%82%D8%A7%D8%AA%D9%87%D8%A7"
+     }
+    ]
+   },
+   {
+    "year": 2027,
+    "holidays": [
+     {
+      "date": "2027-02-22",
+      "name": "يوم التأسيس",
+      "english_name": "Founding Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9-%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%88%D9%85%D9%84%D8%AD%D9%82%D8%A7%D8%AA%D9%87%D8%A7"
+     },
+     {
+      "date": "2027-03-09",
+      "name": "إجازة عيد الفطر",
+      "english_name": "Eid al-Fitr Holiday",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9-%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%88%D9%85%D9%84%D8%AD%D9%82%D8%A7%D8%AA%D9%87%D8%A7"
+     },
+     {
+      "date": "2027-03-10",
+      "name": "إجازة عيد الفطر",
+      "english_name": "Eid al-Fitr Holiday",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9-%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%88%D9%85%D9%84%D8%AD%D9%82%D8%A7%D8%AA%D9%87%D8%A7"
+     },
+     {
+      "date": "2027-03-11",
+      "name": "إجازة عيد الفطر",
+      "english_name": "Eid al-Fitr Holiday",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9-%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%88%D9%85%D9%84%D8%AD%D9%82%D8%A7%D8%AA%D9%87%D8%A7"
+     },
+     {
+      "date": "2027-03-12",
+      "name": "إجازة عيد الفطر",
+      "english_name": "Eid al-Fitr Holiday",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "note": "If this is a worker's weekly rest day, equivalent time off is due before or after the holiday.",
+      "source": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9-%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%88%D9%85%D9%84%D8%AD%D9%82%D8%A7%D8%AA%D9%87%D8%A7"
+     },
+     {
+      "date": "2027-05-15",
+      "name": "إجازة عيد الأضحى",
+      "english_name": "Eid al-Adha Holiday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "note": "Provisional date from the Umm al-Qura calendar; subject to official moon sighting. If this is a worker's weekly rest day, equivalent time off is due before or after the holiday.",
+      "source": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9-%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%88%D9%85%D9%84%D8%AD%D9%82%D8%A7%D8%AA%D9%87%D8%A7"
+     },
+     {
+      "date": "2027-05-16",
+      "name": "إجازة عيد الأضحى",
+      "english_name": "Eid al-Adha Holiday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "note": "Provisional date from the Umm al-Qura calendar; subject to official moon sighting.",
+      "source": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9-%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%88%D9%85%D9%84%D8%AD%D9%82%D8%A7%D8%AA%D9%87%D8%A7"
+     },
+     {
+      "date": "2027-05-17",
+      "name": "إجازة عيد الأضحى",
+      "english_name": "Eid al-Adha Holiday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "note": "Provisional date from the Umm al-Qura calendar; subject to official moon sighting.",
+      "source": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9-%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%88%D9%85%D9%84%D8%AD%D9%82%D8%A7%D8%AA%D9%87%D8%A7"
+     },
+     {
+      "date": "2027-05-18",
+      "name": "إجازة عيد الأضحى",
+      "english_name": "Eid al-Adha Holiday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "note": "Provisional date from the Umm al-Qura calendar; subject to official moon sighting.",
+      "source": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9-%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%88%D9%85%D9%84%D8%AD%D9%82%D8%A7%D8%AA%D9%87%D8%A7"
+     },
+     {
+      "date": "2027-09-23",
+      "name": "اليوم الوطني",
+      "english_name": "National Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9-%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%88%D9%85%D9%84%D8%AD%D9%82%D8%A7%D8%AA%D9%87%D8%A7"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "code": "SE",
   "country": "SE",
   "weekend": [
@@ -31102,6 +31720,504 @@
       "status": "calculated",
       "observed": false,
       "source": "https://www.slov-lex.sk/"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "code": "TH",
+  "country": "TH",
+  "weekend": [
+   "saturday",
+   "sunday"
+  ],
+  "sources": [
+   {
+    "country": "TH",
+    "url": "https://image.mfa.go.th/mfa/0/mkKfL2iULZ/March_2026/March_2026.pdf"
+   },
+   {
+    "country": "TH",
+    "url": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2568/ThaiPDF/25680162.pdf",
+    "published": "2025-08-15"
+   },
+   {
+    "country": "TH",
+    "url": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/ThaiPDF/25690175.pdf",
+    "published": "2026-08-25"
+   },
+   {
+    "country": "TH",
+    "url": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/ThaiPDF/25690238.pdf",
+    "published": "2026-11-16"
+   },
+   {
+    "country": "TH",
+    "url": "https://www.thaigov.go.th/th/news/163361"
+   },
+   {
+    "country": "TH",
+    "url": "https://www.thailandtravel.or.jp/common/pdf/thailand-schedule2027.pdf"
+   }
+  ],
+  "years": [
+   {
+    "year": 2026,
+    "holidays": [
+     {
+      "date": "2026-01-01",
+      "name": "วันขึ้นปีใหม่",
+      "english_name": "New Year's Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2568/ThaiPDF/25680162.pdf"
+     },
+     {
+      "date": "2026-01-02",
+      "name": "วันหยุดราชการเพิ่มเป็นกรณีพิเศษ",
+      "english_name": "Additional New Year Public Holiday",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2568/ThaiPDF/25680162.pdf"
+     },
+     {
+      "date": "2026-03-03",
+      "name": "วันมาฆบูชา",
+      "english_name": "Makha Bucha Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2568/ThaiPDF/25680162.pdf"
+     },
+     {
+      "date": "2026-04-06",
+      "name": "วันพระบาทสมเด็จพระพุทธยอดฟ้าจุฬาโลกมหาราช และวันที่ระลึกมหาจักรีบรมราชวงศ์",
+      "english_name": "Chakri Memorial Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2568/ThaiPDF/25680162.pdf"
+     },
+     {
+      "date": "2026-04-13",
+      "name": "วันสงกรานต์",
+      "english_name": "Songkran Festival",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2568/ThaiPDF/25680162.pdf"
+     },
+     {
+      "date": "2026-04-14",
+      "name": "วันสงกรานต์",
+      "english_name": "Songkran Festival",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2568/ThaiPDF/25680162.pdf"
+     },
+     {
+      "date": "2026-04-15",
+      "name": "วันสงกรานต์",
+      "english_name": "Songkran Festival",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2568/ThaiPDF/25680162.pdf"
+     },
+     {
+      "date": "2026-05-01",
+      "name": "วันแรงงานแห่งชาติ",
+      "english_name": "National Labour Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "note": "Banks and private employers; not a government holiday.",
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2568/ThaiPDF/25680162.pdf"
+     },
+     {
+      "date": "2026-05-04",
+      "name": "วันฉัตรมงคล",
+      "english_name": "Coronation Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2568/ThaiPDF/25680162.pdf"
+     },
+     {
+      "date": "2026-05-13",
+      "name": "วันพระราชพิธีพืชมงคลจรดพระนังคัลแรกนาขวัญ",
+      "english_name": "Royal Ploughing Ceremony Day",
+      "type": "government",
+      "status": "confirmed",
+      "observed": false,
+      "note": "Government offices only; banks and most private businesses open.",
+      "source": "https://www.thaigov.go.th/th/news/163361"
+     },
+     {
+      "date": "2026-05-31",
+      "name": "วันวิสาขบูชา",
+      "english_name": "Visakha Bucha Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2568/ThaiPDF/25680162.pdf"
+     },
+     {
+      "date": "2026-06-01",
+      "name": "วันหยุดชดเชยวันวิสาขบูชา",
+      "english_name": "Substitution for Visakha Bucha Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": true,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2568/ThaiPDF/25680162.pdf"
+     },
+     {
+      "date": "2026-06-03",
+      "name": "วันเฉลิมพระชนมพรรษาสมเด็จพระนางเจ้าสุทิดา พัชรสุธาพิมลลักษณ พระบรมราชินี",
+      "english_name": "H.M. Queen Suthida's Birthday",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2568/ThaiPDF/25680162.pdf"
+     },
+     {
+      "date": "2026-07-28",
+      "name": "วันเฉลิมพระชนมพรรษาพระบาทสมเด็จพระเจ้าอยู่หัว",
+      "english_name": "H.M. King Maha Vajiralongkorn's Birthday",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2568/ThaiPDF/25680162.pdf"
+     },
+     {
+      "date": "2026-07-29",
+      "name": "วันอาสาฬหบูชา",
+      "english_name": "Asalha Bucha Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2568/ThaiPDF/25680162.pdf"
+     },
+     {
+      "date": "2026-07-30",
+      "name": "วันเข้าพรรษา",
+      "english_name": "Khao Phansa (Beginning of Buddhist Lent)",
+      "type": "government",
+      "status": "confirmed",
+      "observed": false,
+      "note": "Government offices only; banks and most private businesses open.",
+      "source": "https://image.mfa.go.th/mfa/0/mkKfL2iULZ/March_2026/March_2026.pdf"
+     },
+     {
+      "date": "2026-08-12",
+      "name": "วันคล้ายวันพระราชสมภพสมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง และวันแม่แห่งชาติ",
+      "english_name": "Queen Sirikit the Queen Mother's Birthday Anniversary and National Mother's Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2568/ThaiPDF/25680162.pdf"
+     },
+     {
+      "date": "2026-10-13",
+      "name": "วันนวมินทรมหาราช",
+      "english_name": "King Bhumibol Adulyadej the Great Memorial Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2568/ThaiPDF/25680162.pdf"
+     },
+     {
+      "date": "2026-10-23",
+      "name": "วันปิยมหาราช",
+      "english_name": "King Chulalongkorn the Great Memorial Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2568/ThaiPDF/25680162.pdf"
+     },
+     {
+      "date": "2026-12-05",
+      "name": "วันคล้ายวันพระบรมราชสมภพพระบาทสมเด็จพระบรมชนกาธิเบศร มหาภูมิพลอดุลยเดชมหาราช บรมนาถบพิตร วันชาติ และวันพ่อแห่งชาติ",
+      "english_name": "King Bhumibol Adulyadej the Great's Birthday Anniversary, National Day and Father's Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2568/ThaiPDF/25680162.pdf"
+     },
+     {
+      "date": "2026-12-07",
+      "name": "วันหยุดชดเชยวันคล้ายวันพระบรมราชสมภพพระบาทสมเด็จพระบรมชนกาธิเบศร มหาภูมิพลอดุลยเดชมหาราช บรมนาถบพิตร วันชาติ และวันพ่อแห่งชาติ",
+      "english_name": "Substitution for King Bhumibol Adulyadej the Great's Birthday Anniversary, National Day and Father's Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": true,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2568/ThaiPDF/25680162.pdf"
+     },
+     {
+      "date": "2026-12-10",
+      "name": "วันรัฐธรรมนูญ",
+      "english_name": "Constitution Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2568/ThaiPDF/25680162.pdf"
+     },
+     {
+      "date": "2026-12-16",
+      "name": "วันหยุดราชการกรณีพิเศษ เนื่องในพระราชพิธีถวายพระเพลิงพระบรมศพ",
+      "english_name": "Special Public Holiday for the Royal Cremation of Queen Sirikit the Queen Mother",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/ThaiPDF/25690238.pdf"
+     },
+     {
+      "date": "2026-12-31",
+      "name": "วันสิ้นปี",
+      "english_name": "New Year's Eve",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2568/ThaiPDF/25680162.pdf"
+     }
+    ]
+   },
+   {
+    "year": 2027,
+    "holidays": [
+     {
+      "date": "2027-01-01",
+      "name": "วันขึ้นปีใหม่",
+      "english_name": "New Year's Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/ThaiPDF/25690175.pdf"
+     },
+     {
+      "date": "2027-02-21",
+      "name": "วันมาฆบูชา",
+      "english_name": "Makha Bucha Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/ThaiPDF/25690175.pdf"
+     },
+     {
+      "date": "2027-02-22",
+      "name": "วันหยุดชดเชยวันมาฆบูชา",
+      "english_name": "Substitution for Makha Bucha Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": true,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/ThaiPDF/25690175.pdf"
+     },
+     {
+      "date": "2027-04-06",
+      "name": "วันพระบาทสมเด็จพระพุทธยอดฟ้าจุฬาโลกมหาราช และวันที่ระลึกมหาจักรีบรมราชวงศ์",
+      "english_name": "Chakri Memorial Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/ThaiPDF/25690175.pdf"
+     },
+     {
+      "date": "2027-04-13",
+      "name": "วันสงกรานต์",
+      "english_name": "Songkran Festival",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/ThaiPDF/25690175.pdf"
+     },
+     {
+      "date": "2027-04-14",
+      "name": "วันสงกรานต์",
+      "english_name": "Songkran Festival",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/ThaiPDF/25690175.pdf"
+     },
+     {
+      "date": "2027-04-15",
+      "name": "วันสงกรานต์",
+      "english_name": "Songkran Festival",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/ThaiPDF/25690175.pdf"
+     },
+     {
+      "date": "2027-05-01",
+      "name": "วันแรงงานแห่งชาติ",
+      "english_name": "National Labour Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "note": "Banks and private employers; not a government holiday.",
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/ThaiPDF/25690175.pdf"
+     },
+     {
+      "date": "2027-05-03",
+      "name": "วันหยุดชดเชยวันแรงงานแห่งชาติ",
+      "english_name": "Substitution for National Labour Day",
+      "type": "bank",
+      "status": "confirmed",
+      "observed": true,
+      "note": "Substitute for banks, and for private employees whose weekly rest day is Saturday; not a government holiday.",
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/ThaiPDF/25690175.pdf"
+     },
+     {
+      "date": "2027-05-04",
+      "name": "วันฉัตรมงคล",
+      "english_name": "Coronation Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/ThaiPDF/25690175.pdf"
+     },
+     {
+      "date": "2027-05-10",
+      "name": "วันพระราชพิธีพืชมงคลจรดพระนังคัลแรกนาขวัญ",
+      "english_name": "Royal Ploughing Ceremony Day",
+      "type": "government",
+      "status": "provisional",
+      "observed": false,
+      "note": "Government offices only; date awaits official confirmation.",
+      "source": "https://www.thailandtravel.or.jp/common/pdf/thailand-schedule2027.pdf"
+     },
+     {
+      "date": "2027-05-20",
+      "name": "วันวิสาขบูชา",
+      "english_name": "Visakha Bucha Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/ThaiPDF/25690175.pdf"
+     },
+     {
+      "date": "2027-06-03",
+      "name": "วันเฉลิมพระชนมพรรษาสมเด็จพระนางเจ้าสุทิดา พัชรสุธาพิมลลักษณ พระบรมราชินี",
+      "english_name": "H.M. Queen Suthida's Birthday",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/ThaiPDF/25690175.pdf"
+     },
+     {
+      "date": "2027-07-18",
+      "name": "วันอาสาฬหบูชา",
+      "english_name": "Asalha Bucha Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/ThaiPDF/25690175.pdf"
+     },
+     {
+      "date": "2027-07-19",
+      "name": "วันเข้าพรรษา",
+      "english_name": "Khao Phansa (Beginning of Buddhist Lent)",
+      "type": "government",
+      "status": "provisional",
+      "observed": false,
+      "note": "Government offices; awaits official confirmation. Banks close on this date for the Asalha Bucha substitute (confirmed).",
+      "source": "https://www.thailandtravel.or.jp/common/pdf/thailand-schedule2027.pdf"
+     },
+     {
+      "date": "2027-07-20",
+      "name": "วันหยุดชดเชยวันอาสาฬหบูชา",
+      "english_name": "Substitution for Asalha Bucha Day",
+      "type": "government",
+      "status": "provisional",
+      "observed": true,
+      "note": "Government offices only; awaits official confirmation. Banks observe the substitute on July 19.",
+      "source": "https://www.thailandtravel.or.jp/common/pdf/thailand-schedule2027.pdf"
+     },
+     {
+      "date": "2027-07-28",
+      "name": "วันเฉลิมพระชนมพรรษาพระบาทสมเด็จพระเจ้าอยู่หัว",
+      "english_name": "H.M. King Maha Vajiralongkorn's Birthday",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/ThaiPDF/25690175.pdf"
+     },
+     {
+      "date": "2027-08-12",
+      "name": "วันคล้ายวันพระราชสมภพสมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง และวันแม่แห่งชาติ",
+      "english_name": "Queen Sirikit the Queen Mother's Birthday Anniversary and National Mother's Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/ThaiPDF/25690175.pdf"
+     },
+     {
+      "date": "2027-10-13",
+      "name": "วันนวมินทรมหาราช",
+      "english_name": "King Bhumibol Adulyadej the Great Memorial Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/ThaiPDF/25690175.pdf"
+     },
+     {
+      "date": "2027-10-23",
+      "name": "วันปิยมหาราช",
+      "english_name": "King Chulalongkorn the Great Memorial Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/ThaiPDF/25690175.pdf"
+     },
+     {
+      "date": "2027-10-25",
+      "name": "วันหยุดชดเชยวันปิยมหาราช",
+      "english_name": "Substitution for King Chulalongkorn the Great Memorial Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": true,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/ThaiPDF/25690175.pdf"
+     },
+     {
+      "date": "2027-12-05",
+      "name": "วันคล้ายวันพระบรมราชสมภพพระบาทสมเด็จพระบรมชนกาธิเบศร มหาภูมิพลอดุลยเดชมหาราช บรมนาถบพิตร วันชาติ และวันพ่อแห่งชาติ",
+      "english_name": "King Bhumibol Adulyadej the Great's Birthday Anniversary, National Day and Father's Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/ThaiPDF/25690175.pdf"
+     },
+     {
+      "date": "2027-12-06",
+      "name": "วันหยุดชดเชยวันคล้ายวันพระบรมราชสมภพพระบาทสมเด็จพระบรมชนกาธิเบศร มหาภูมิพลอดุลยเดชมหาราช บรมนาถบพิตร วันชาติ และวันพ่อแห่งชาติ",
+      "english_name": "Substitution for King Bhumibol Adulyadej the Great's Birthday Anniversary, National Day and Father's Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": true,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/ThaiPDF/25690175.pdf"
+     },
+     {
+      "date": "2027-12-10",
+      "name": "วันรัฐธรรมนูญ",
+      "english_name": "Constitution Day",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/ThaiPDF/25690175.pdf"
+     },
+     {
+      "date": "2027-12-31",
+      "name": "วันสิ้นปี",
+      "english_name": "New Year's Eve",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/ThaiPDF/25690175.pdf"
      }
     ]
    }
