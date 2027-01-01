@@ -1,17 +1,14 @@
 {
  "schema_version": 2,
- "data_version": "v1.20261231.4",
+ "data_version": "v1.20270101.0",
  "upstream": {
   "source_releases": {
-   "cldr-json": "49.0.0",
-   "iso-codes": "4.20.1",
-   "libphonenumber": "9.0.46",
-   "tzdb": "2026f"
+   "cldr-json": "49.0.0"
   },
-  "iso_codes_ref": "0fa2d0bfa4a5e7e35c10dc26a892f359f42f22a4",
+  "iso_codes_ref": "5f42254f724fbeb3e67fbd4f6e91db6a437a501f",
   "cldr_ref": "7d2b9cb11cec08f4d333ad73209deb3df0711c3b",
-  "libphonenumber_ref": "48eba20d8b96f304d59d0a0f268949cb68b1103f",
-  "tz_ref": "8ddc342da873577625dd56cc5769dc168fc03907"
+  "libphonenumber_ref": "ab26fc93529a2ed465456ea565f01aeeeca11bb4",
+  "tz_ref": "af495e48290864b007f84a9bda25376dd1e5b906"
  },
  "files": {
   "LICENSE": {
@@ -43,8 +40,8 @@
    "size": 275215
   },
   "conformance.json": {
-   "sha256": "77afc3f0c373dd4aefd82c2dca5c56bd446ffeaad572133f720740f8825db74a",
-   "size": 657941
+   "sha256": "97aa515f89aadeee28aee7cd5d871fc1be82b6620889030c32257ac843617891",
+   "size": 661460
   },
   "countries.json": {
    "sha256": "2059a235daca21c780d0aa73a9258f353cc2eb62ce4aaf014ed7c47da75648d1",
@@ -71,8 +68,8 @@
    "size": 5616
   },
   "holidays.json": {
-   "sha256": "9b4ae28bd67a34b4f9882acb15ee60d278c8738f7c42446f3152c2f8075ed28d",
-   "size": 2566006
+   "sha256": "669c66503c27426c81df4a36cceab991308a5ad3b192bfbb734c156eb5d34a3e",
+   "size": 2612451
   },
   "locales.json": {
    "sha256": "89acae7c3001f4fc15d428d406b7b8cac25cc0c576a4557130f63db2fe265f72",

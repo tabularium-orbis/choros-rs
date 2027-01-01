@@ -15763,6 +15763,90 @@
  {
   "function": "holidays.coverage",
   "args": [
+   "PH"
+  ],
+  "want": [
+   2026,
+   2027
+  ]
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "PH",
+   "2026-01-01",
+   "2027-01-01"
+  ],
+  "want": 243
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "PH",
+   "2027-01-01",
+   "2028-01-01"
+  ],
+  "want": 247
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "PH",
+   "2025-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "PH",
+   "2028-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "PH",
+   "2027-12-31",
+   "2028-01-02"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "PH",
+   "2027-12-31",
+   1
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "PH",
+   "2027-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "PH",
+   "2028-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.coverage",
+  "args": [
    "PL"
   ],
   "want": [
@@ -16661,6 +16745,90 @@
  {
   "function": "holidays.coverage",
   "args": [
+   "SA"
+  ],
+  "want": [
+   2026,
+   2027
+  ]
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "SA",
+   "2026-01-01",
+   "2027-01-01"
+  ],
+  "want": 254
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "SA",
+   "2027-01-01",
+   "2028-01-01"
+  ],
+  "want": 252
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "SA",
+   "2025-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "SA",
+   "2028-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "SA",
+   "2027-12-31",
+   "2028-01-02"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "SA",
+   "2027-12-31",
+   1
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "SA",
+   "2027-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "SA",
+   "2028-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.coverage",
+  "args": [
    "SE"
   ],
   "want": [
@@ -17080,6 +17248,90 @@
   "args": [
    "SK",
    "2031-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.coverage",
+  "args": [
+   "TH"
+  ],
+  "want": [
+   2026,
+   2027
+  ]
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "TH",
+   "2026-01-01",
+   "2027-01-01"
+  ],
+  "want": 239
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "TH",
+   "2027-01-01",
+   "2028-01-01"
+  ],
+  "want": 241
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "TH",
+   "2025-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "TH",
+   "2028-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "TH",
+   "2027-12-31",
+   "2028-01-02"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "TH",
+   "2027-12-31",
+   1
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "TH",
+   "2027-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "TH",
+   "2028-01-01"
   ],
   "want": null,
   "error": "no_coverage"
