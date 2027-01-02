@@ -5,6 +5,20 @@ All notable changes to this crate are documented in this file. Versions follow
 
 ## [Unreleased]
 
+## [1.5.0] - 2027-01-01
+
+### Added
+
+- Saudi Arabia (`SA`) private and non-profit sector holidays for 2026–2027 under Article 24 of the Labor Law implementing regulations. Eid al-Adha 2027 is marked `Calculated` pending official moon sighting.
+- Philippines (`PH`) nationwide regular and special non-working holidays for 2026–2027 under Proclamations 1006, 1189, 1264, and 1427. The 2027 Eid dates are `Provisional` estimates. Local holidays are excluded.
+- Thailand (`TH`) national and government holidays for 2026–2027, including Bank of Thailand substitute dates and provisional 2027 government-only dates.
+- The holiday catalog now covers 57 countries.
+
+### Changed
+
+- The generator accepts data exports that list iso-codes by commit only, without a release number.
+- Updated bundled data export to `v1.20270101.0`.
+
 ## [1.4.0] - 2026-12-31
 
 ### Added
