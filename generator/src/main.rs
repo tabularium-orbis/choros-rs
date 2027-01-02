@@ -169,7 +169,10 @@ fn records(dir: &Path, manifest: &Value, name: &str) -> Result<Vec<Value>> {
 
 fn verify(manifest: &Value, name: &str, bytes: &[u8]) -> Result<()> {
     let expected = required(&manifest["files"][name], "sha256")?;
-    let actual = format!("{:x}", Sha256::digest(bytes));
+    let mut actual = String::with_capacity(64);
+    for byte in Sha256::digest(bytes) {
+        let _ = write!(&mut actual, "{byte:02x}");
+    }
     if actual != expected {
         return Err(format!("{name}: checksum {actual} does not match manifest.json").into());
     }
