@@ -14148,6 +14148,10 @@
   "sources": [
    {
     "country": "GR",
+    "url": "https://www.apdkritis.gov.gr/el/%CE%B1%CF%81%CE%B3%CE%AF%CE%B5%CF%82"
+   },
+   {
+    "country": "GR",
     "url": "https://www.hli.gov.gr/",
     "published": "2021-06-19"
    }
@@ -14175,6 +14179,16 @@
       "source": "https://www.hli.gov.gr/"
      },
      {
+      "date": "2026-02-23",
+      "name": "Καθαρά Δευτέρα",
+      "english_name": "Green Monday",
+      "type": "government",
+      "status": "calculated",
+      "observed": false,
+      "note": "Public-service holiday; not mandatory for private employers.",
+      "source": "https://www.apdkritis.gov.gr/el/%CE%B1%CF%81%CE%B3%CE%AF%CE%B5%CF%82"
+     },
+     {
       "date": "2026-03-25",
       "name": "25η Μαρτίου",
       "english_name": "Independence Day",
@@ -14182,6 +14196,26 @@
       "status": "calculated",
       "observed": false,
       "source": "https://www.hli.gov.gr/"
+     },
+     {
+      "date": "2026-04-10",
+      "name": "Μεγάλη Παρασκευή",
+      "english_name": "Orthodox Good Friday",
+      "type": "government",
+      "status": "calculated",
+      "observed": false,
+      "note": "Public-service holiday; not mandatory for private employers.",
+      "source": "https://www.apdkritis.gov.gr/el/%CE%B1%CF%81%CE%B3%CE%AF%CE%B5%CF%82"
+     },
+     {
+      "date": "2026-04-11",
+      "name": "Μεγάλο Σάββατο",
+      "english_name": "Orthodox Holy Saturday",
+      "type": "government",
+      "status": "calculated",
+      "observed": false,
+      "note": "Public-service holiday; not mandatory for private employers.",
+      "source": "https://www.apdkritis.gov.gr/el/%CE%B1%CF%81%CE%B3%CE%AF%CE%B5%CF%82"
      },
      {
       "date": "2026-04-13",
@@ -14200,6 +14234,16 @@
       "status": "calculated",
       "observed": false,
       "source": "https://www.hli.gov.gr/"
+     },
+     {
+      "date": "2026-06-01",
+      "name": "Δευτέρα του Αγίου Πνεύματος",
+      "english_name": "Orthodox Pentecost Monday",
+      "type": "government",
+      "status": "calculated",
+      "observed": false,
+      "note": "Public-service holiday; not mandatory for private employers.",
+      "source": "https://www.apdkritis.gov.gr/el/%CE%B1%CF%81%CE%B3%CE%AF%CE%B5%CF%82"
      },
      {
       "date": "2026-08-15",
@@ -14261,6 +14305,16 @@
       "source": "https://www.hli.gov.gr/"
      },
      {
+      "date": "2027-03-15",
+      "name": "Καθαρά Δευτέρα",
+      "english_name": "Green Monday",
+      "type": "government",
+      "status": "calculated",
+      "observed": false,
+      "note": "Public-service holiday; not mandatory for private employers.",
+      "source": "https://www.apdkritis.gov.gr/el/%CE%B1%CF%81%CE%B3%CE%AF%CE%B5%CF%82"
+     },
+     {
       "date": "2027-03-25",
       "name": "25η Μαρτίου",
       "english_name": "Independence Day",
@@ -14270,12 +14324,23 @@
       "source": "https://www.hli.gov.gr/"
      },
      {
+      "date": "2027-04-30",
+      "name": "Μεγάλη Παρασκευή",
+      "english_name": "Orthodox Good Friday",
+      "type": "government",
+      "status": "calculated",
+      "observed": false,
+      "note": "Public-service holiday; not mandatory for private employers.",
+      "source": "https://www.apdkritis.gov.gr/el/%CE%B1%CF%81%CE%B3%CE%AF%CE%B5%CF%82"
+     },
+     {
       "date": "2027-05-01",
       "name": "Πρωτομαγιά",
       "english_name": "Labour Day",
       "type": "national",
       "status": "calculated",
       "observed": false,
+      "note": "Μεγάλο Σάββατο: Public-service holiday; not mandatory for private employers.",
       "source": "https://www.hli.gov.gr/"
      },
      {
@@ -14286,6 +14351,16 @@
       "status": "calculated",
       "observed": false,
       "source": "https://www.hli.gov.gr/"
+     },
+     {
+      "date": "2027-06-21",
+      "name": "Δευτέρα του Αγίου Πνεύματος",
+      "english_name": "Orthodox Pentecost Monday",
+      "type": "government",
+      "status": "calculated",
+      "observed": false,
+      "note": "Public-service holiday; not mandatory for private employers.",
+      "source": "https://www.apdkritis.gov.gr/el/%CE%B1%CF%81%CE%B3%CE%AF%CE%B5%CF%82"
      },
      {
       "date": "2027-08-15",
@@ -14347,6 +14422,16 @@
       "source": "https://www.hli.gov.gr/"
      },
      {
+      "date": "2028-02-28",
+      "name": "Καθαρά Δευτέρα",
+      "english_name": "Green Monday",
+      "type": "government",
+      "status": "calculated",
+      "observed": false,
+      "note": "Public-service holiday; not mandatory for private employers.",
+      "source": "https://www.apdkritis.gov.gr/el/%CE%B1%CF%81%CE%B3%CE%AF%CE%B5%CF%82"
+     },
+     {
       "date": "2028-03-25",
       "name": "25η Μαρτίου",
       "english_name": "Independence Day",
@@ -14354,6 +14439,26 @@
       "status": "calculated",
       "observed": false,
       "source": "https://www.hli.gov.gr/"
+     },
+     {
+      "date": "2028-04-14",
+      "name": "Μεγάλη Παρασκευή",
+      "english_name": "Orthodox Good Friday",
+      "type": "government",
+      "status": "calculated",
+      "observed": false,
+      "note": "Public-service holiday; not mandatory for private employers.",
+      "source": "https://www.apdkritis.gov.gr/el/%CE%B1%CF%81%CE%B3%CE%AF%CE%B5%CF%82"
+     },
+     {
+      "date": "2028-04-15",
+      "name": "Μεγάλο Σάββατο",
+      "english_name": "Orthodox Holy Saturday",
+      "type": "government",
+      "status": "calculated",
+      "observed": false,
+      "note": "Public-service holiday; not mandatory for private employers.",
+      "source": "https://www.apdkritis.gov.gr/el/%CE%B1%CF%81%CE%B3%CE%AF%CE%B5%CF%82"
      },
      {
       "date": "2028-04-17",
@@ -14372,6 +14477,16 @@
       "status": "calculated",
       "observed": false,
       "source": "https://www.hli.gov.gr/"
+     },
+     {
+      "date": "2028-06-05",
+      "name": "Δευτέρα του Αγίου Πνεύματος",
+      "english_name": "Orthodox Pentecost Monday",
+      "type": "government",
+      "status": "calculated",
+      "observed": false,
+      "note": "Public-service holiday; not mandatory for private employers.",
+      "source": "https://www.apdkritis.gov.gr/el/%CE%B1%CF%81%CE%B3%CE%AF%CE%B5%CF%82"
      },
      {
       "date": "2028-08-15",
@@ -14433,6 +14548,16 @@
       "source": "https://www.hli.gov.gr/"
      },
      {
+      "date": "2029-02-19",
+      "name": "Καθαρά Δευτέρα",
+      "english_name": "Green Monday",
+      "type": "government",
+      "status": "calculated",
+      "observed": false,
+      "note": "Public-service holiday; not mandatory for private employers.",
+      "source": "https://www.apdkritis.gov.gr/el/%CE%B1%CF%81%CE%B3%CE%AF%CE%B5%CF%82"
+     },
+     {
       "date": "2029-03-25",
       "name": "25η Μαρτίου",
       "english_name": "Independence Day",
@@ -14440,6 +14565,26 @@
       "status": "calculated",
       "observed": false,
       "source": "https://www.hli.gov.gr/"
+     },
+     {
+      "date": "2029-04-06",
+      "name": "Μεγάλη Παρασκευή",
+      "english_name": "Orthodox Good Friday",
+      "type": "government",
+      "status": "calculated",
+      "observed": false,
+      "note": "Public-service holiday; not mandatory for private employers.",
+      "source": "https://www.apdkritis.gov.gr/el/%CE%B1%CF%81%CE%B3%CE%AF%CE%B5%CF%82"
+     },
+     {
+      "date": "2029-04-07",
+      "name": "Μεγάλο Σάββατο",
+      "english_name": "Orthodox Holy Saturday",
+      "type": "government",
+      "status": "calculated",
+      "observed": false,
+      "note": "Public-service holiday; not mandatory for private employers.",
+      "source": "https://www.apdkritis.gov.gr/el/%CE%B1%CF%81%CE%B3%CE%AF%CE%B5%CF%82"
      },
      {
       "date": "2029-04-09",
@@ -14458,6 +14603,16 @@
       "status": "calculated",
       "observed": false,
       "source": "https://www.hli.gov.gr/"
+     },
+     {
+      "date": "2029-05-28",
+      "name": "Δευτέρα του Αγίου Πνεύματος",
+      "english_name": "Orthodox Pentecost Monday",
+      "type": "government",
+      "status": "calculated",
+      "observed": false,
+      "note": "Public-service holiday; not mandatory for private employers.",
+      "source": "https://www.apdkritis.gov.gr/el/%CE%B1%CF%81%CE%B3%CE%AF%CE%B5%CF%82"
      },
      {
       "date": "2029-08-15",
@@ -14519,6 +14674,16 @@
       "source": "https://www.hli.gov.gr/"
      },
      {
+      "date": "2030-03-11",
+      "name": "Καθαρά Δευτέρα",
+      "english_name": "Green Monday",
+      "type": "government",
+      "status": "calculated",
+      "observed": false,
+      "note": "Public-service holiday; not mandatory for private employers.",
+      "source": "https://www.apdkritis.gov.gr/el/%CE%B1%CF%81%CE%B3%CE%AF%CE%B5%CF%82"
+     },
+     {
       "date": "2030-03-25",
       "name": "25η Μαρτίου",
       "english_name": "Independence Day",
@@ -14526,6 +14691,26 @@
       "status": "calculated",
       "observed": false,
       "source": "https://www.hli.gov.gr/"
+     },
+     {
+      "date": "2030-04-26",
+      "name": "Μεγάλη Παρασκευή",
+      "english_name": "Orthodox Good Friday",
+      "type": "government",
+      "status": "calculated",
+      "observed": false,
+      "note": "Public-service holiday; not mandatory for private employers.",
+      "source": "https://www.apdkritis.gov.gr/el/%CE%B1%CF%81%CE%B3%CE%AF%CE%B5%CF%82"
+     },
+     {
+      "date": "2030-04-27",
+      "name": "Μεγάλο Σάββατο",
+      "english_name": "Orthodox Holy Saturday",
+      "type": "government",
+      "status": "calculated",
+      "observed": false,
+      "note": "Public-service holiday; not mandatory for private employers.",
+      "source": "https://www.apdkritis.gov.gr/el/%CE%B1%CF%81%CE%B3%CE%AF%CE%B5%CF%82"
      },
      {
       "date": "2030-04-29",
@@ -14544,6 +14729,16 @@
       "status": "calculated",
       "observed": false,
       "source": "https://www.hli.gov.gr/"
+     },
+     {
+      "date": "2030-06-17",
+      "name": "Δευτέρα του Αγίου Πνεύματος",
+      "english_name": "Orthodox Pentecost Monday",
+      "type": "government",
+      "status": "calculated",
+      "observed": false,
+      "note": "Public-service holiday; not mandatory for private employers.",
+      "source": "https://www.apdkritis.gov.gr/el/%CE%B1%CF%81%CE%B3%CE%AF%CE%B5%CF%82"
      },
      {
       "date": "2030-08-15",
@@ -23805,6 +24000,16 @@
   "sources": [
    {
     "country": "MX",
+    "url": "https://sidof.segob.gob.mx/notas/5805364",
+    "published": "2026-11-26"
+   },
+   {
+    "country": "MX",
+    "url": "https://www.abm.org.mx/dias-feriados/DOF20251212.pdf",
+    "published": "2025-12-10"
+   },
+   {
+    "country": "MX",
     "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lft.htm"
    }
   ],
@@ -23840,6 +24045,26 @@
       "source": "https://www.diputados.gob.mx/LeyesBiblio/ref/lft.htm"
      },
      {
+      "date": "2026-04-02",
+      "name": "Jueves Santo",
+      "english_name": "Maundy Thursday",
+      "type": "bank",
+      "status": "confirmed",
+      "observed": false,
+      "note": "Bank closing day; not a mandatory rest day for other employers.",
+      "source": "https://www.abm.org.mx/dias-feriados/DOF20251212.pdf"
+     },
+     {
+      "date": "2026-04-03",
+      "name": "Viernes Santo",
+      "english_name": "Good Friday",
+      "type": "bank",
+      "status": "confirmed",
+      "observed": false,
+      "note": "Bank closing day; not a mandatory rest day for other employers.",
+      "source": "https://www.abm.org.mx/dias-feriados/DOF20251212.pdf"
+     },
+     {
       "date": "2026-05-01",
       "name": "Día del Trabajo",
       "english_name": "Labour Day",
@@ -23858,6 +24083,16 @@
       "source": "https://www.diputados.gob.mx/LeyesBiblio/ref/lft.htm"
      },
      {
+      "date": "2026-11-02",
+      "name": "Día de Muertos",
+      "english_name": "Day of the Dead",
+      "type": "bank",
+      "status": "confirmed",
+      "observed": false,
+      "note": "Bank closing day; not a mandatory rest day for other employers.",
+      "source": "https://www.abm.org.mx/dias-feriados/DOF20251212.pdf"
+     },
+     {
       "date": "2026-11-16",
       "name": "Día de la Revolución Mexicana",
       "english_name": "Revolution Day",
@@ -23865,6 +24100,16 @@
       "status": "calculated",
       "observed": true,
       "source": "https://www.diputados.gob.mx/LeyesBiblio/ref/lft.htm"
+     },
+     {
+      "date": "2026-12-12",
+      "name": "Día de la Virgen de Guadalupe",
+      "english_name": "Day of the Virgin of Guadalupe",
+      "type": "bank",
+      "status": "confirmed",
+      "observed": false,
+      "note": "Bank closing day; not a mandatory rest day for other employers.",
+      "source": "https://www.abm.org.mx/dias-feriados/DOF20251212.pdf"
      },
      {
       "date": "2026-12-25",
@@ -23908,6 +24153,26 @@
       "source": "https://www.diputados.gob.mx/LeyesBiblio/ref/lft.htm"
      },
      {
+      "date": "2027-03-25",
+      "name": "Jueves Santo",
+      "english_name": "Maundy Thursday",
+      "type": "bank",
+      "status": "confirmed",
+      "observed": false,
+      "note": "Bank closing day; not a mandatory rest day for other employers.",
+      "source": "https://sidof.segob.gob.mx/notas/5805364"
+     },
+     {
+      "date": "2027-03-26",
+      "name": "Viernes Santo",
+      "english_name": "Good Friday",
+      "type": "bank",
+      "status": "confirmed",
+      "observed": false,
+      "note": "Bank closing day; not a mandatory rest day for other employers.",
+      "source": "https://sidof.segob.gob.mx/notas/5805364"
+     },
+     {
       "date": "2027-05-01",
       "name": "Día del Trabajo",
       "english_name": "Labour Day",
@@ -23926,6 +24191,16 @@
       "source": "https://www.diputados.gob.mx/LeyesBiblio/ref/lft.htm"
      },
      {
+      "date": "2027-11-02",
+      "name": "Día de Muertos",
+      "english_name": "Day of the Dead",
+      "type": "bank",
+      "status": "confirmed",
+      "observed": false,
+      "note": "Bank closing day; not a mandatory rest day for other employers.",
+      "source": "https://sidof.segob.gob.mx/notas/5805364"
+     },
+     {
       "date": "2027-11-15",
       "name": "Día de la Revolución Mexicana",
       "english_name": "Revolution Day",
@@ -23933,6 +24208,16 @@
       "status": "calculated",
       "observed": true,
       "source": "https://www.diputados.gob.mx/LeyesBiblio/ref/lft.htm"
+     },
+     {
+      "date": "2027-12-12",
+      "name": "Día de la Virgen de Guadalupe",
+      "english_name": "Day of the Virgin of Guadalupe",
+      "type": "bank",
+      "status": "confirmed",
+      "observed": false,
+      "note": "Bank closing day; not a mandatory rest day for other employers.",
+      "source": "https://sidof.segob.gob.mx/notas/5805364"
      },
      {
       "date": "2027-12-25",
@@ -23976,6 +24261,26 @@
       "source": "https://www.diputados.gob.mx/LeyesBiblio/ref/lft.htm"
      },
      {
+      "date": "2028-04-13",
+      "name": "Jueves Santo",
+      "english_name": "Maundy Thursday",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "note": "Bank closing day; not a mandatory rest day for other employers. Awaits the yearly CNBV order.",
+      "source": "https://sidof.segob.gob.mx/notas/5805364"
+     },
+     {
+      "date": "2028-04-14",
+      "name": "Viernes Santo",
+      "english_name": "Good Friday",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "note": "Bank closing day; not a mandatory rest day for other employers. Awaits the yearly CNBV order.",
+      "source": "https://sidof.segob.gob.mx/notas/5805364"
+     },
+     {
       "date": "2028-05-01",
       "name": "Día del Trabajo",
       "english_name": "Labour Day",
@@ -23994,6 +24299,16 @@
       "source": "https://www.diputados.gob.mx/LeyesBiblio/ref/lft.htm"
      },
      {
+      "date": "2028-11-02",
+      "name": "Día de Muertos",
+      "english_name": "Day of the Dead",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "note": "Bank closing day; not a mandatory rest day for other employers. Awaits the yearly CNBV order.",
+      "source": "https://sidof.segob.gob.mx/notas/5805364"
+     },
+     {
       "date": "2028-11-20",
       "name": "Día de la Revolución Mexicana",
       "english_name": "Revolution Day",
@@ -24001,6 +24316,16 @@
       "status": "calculated",
       "observed": false,
       "source": "https://www.diputados.gob.mx/LeyesBiblio/ref/lft.htm"
+     },
+     {
+      "date": "2028-12-12",
+      "name": "Día de la Virgen de Guadalupe",
+      "english_name": "Day of the Virgin of Guadalupe",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "note": "Bank closing day; not a mandatory rest day for other employers. Awaits the yearly CNBV order.",
+      "source": "https://sidof.segob.gob.mx/notas/5805364"
      },
      {
       "date": "2028-12-25",
@@ -24044,6 +24369,26 @@
       "source": "https://www.diputados.gob.mx/LeyesBiblio/ref/lft.htm"
      },
      {
+      "date": "2029-03-29",
+      "name": "Jueves Santo",
+      "english_name": "Maundy Thursday",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "note": "Bank closing day; not a mandatory rest day for other employers. Awaits the yearly CNBV order.",
+      "source": "https://sidof.segob.gob.mx/notas/5805364"
+     },
+     {
+      "date": "2029-03-30",
+      "name": "Viernes Santo",
+      "english_name": "Good Friday",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "note": "Bank closing day; not a mandatory rest day for other employers. Awaits the yearly CNBV order.",
+      "source": "https://sidof.segob.gob.mx/notas/5805364"
+     },
+     {
       "date": "2029-05-01",
       "name": "Día del Trabajo",
       "english_name": "Labour Day",
@@ -24062,6 +24407,16 @@
       "source": "https://www.diputados.gob.mx/LeyesBiblio/ref/lft.htm"
      },
      {
+      "date": "2029-11-02",
+      "name": "Día de Muertos",
+      "english_name": "Day of the Dead",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "note": "Bank closing day; not a mandatory rest day for other employers. Awaits the yearly CNBV order.",
+      "source": "https://sidof.segob.gob.mx/notas/5805364"
+     },
+     {
       "date": "2029-11-19",
       "name": "Día de la Revolución Mexicana",
       "english_name": "Revolution Day",
@@ -24069,6 +24424,16 @@
       "status": "calculated",
       "observed": true,
       "source": "https://www.diputados.gob.mx/LeyesBiblio/ref/lft.htm"
+     },
+     {
+      "date": "2029-12-12",
+      "name": "Día de la Virgen de Guadalupe",
+      "english_name": "Day of the Virgin of Guadalupe",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "note": "Bank closing day; not a mandatory rest day for other employers. Awaits the yearly CNBV order.",
+      "source": "https://sidof.segob.gob.mx/notas/5805364"
      },
      {
       "date": "2029-12-25",
@@ -24112,6 +24477,26 @@
       "source": "https://www.diputados.gob.mx/LeyesBiblio/ref/lft.htm"
      },
      {
+      "date": "2030-04-18",
+      "name": "Jueves Santo",
+      "english_name": "Maundy Thursday",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "note": "Bank closing day; not a mandatory rest day for other employers. Awaits the yearly CNBV order.",
+      "source": "https://sidof.segob.gob.mx/notas/5805364"
+     },
+     {
+      "date": "2030-04-19",
+      "name": "Viernes Santo",
+      "english_name": "Good Friday",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "note": "Bank closing day; not a mandatory rest day for other employers. Awaits the yearly CNBV order.",
+      "source": "https://sidof.segob.gob.mx/notas/5805364"
+     },
+     {
       "date": "2030-05-01",
       "name": "Día del Trabajo",
       "english_name": "Labour Day",
@@ -24139,6 +24524,16 @@
       "source": "https://www.diputados.gob.mx/LeyesBiblio/ref/lft.htm"
      },
      {
+      "date": "2030-11-02",
+      "name": "Día de Muertos",
+      "english_name": "Day of the Dead",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "note": "Bank closing day; not a mandatory rest day for other employers. Awaits the yearly CNBV order.",
+      "source": "https://sidof.segob.gob.mx/notas/5805364"
+     },
+     {
       "date": "2030-11-18",
       "name": "Día de la Revolución Mexicana",
       "english_name": "Revolution Day",
@@ -24146,6 +24541,16 @@
       "status": "calculated",
       "observed": true,
       "source": "https://www.diputados.gob.mx/LeyesBiblio/ref/lft.htm"
+     },
+     {
+      "date": "2030-12-12",
+      "name": "Día de la Virgen de Guadalupe",
+      "english_name": "Day of the Virgin of Guadalupe",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "note": "Bank closing day; not a mandatory rest day for other employers. Awaits the yearly CNBV order.",
+      "source": "https://sidof.segob.gob.mx/notas/5805364"
      },
      {
       "date": "2030-12-25",

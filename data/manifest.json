@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "data_version": "v1.20270101.1",
+ "data_version": "v1.20270102.0",
  "upstream": {
   "source_releases": {
    "cldr-json": "49.0.0"
@@ -40,7 +40,7 @@
    "size": 275215
   },
   "conformance.json": {
-   "sha256": "555e0dc3ef0e386356dd920b21405503fdb3bee360e7f9b2c818c3777c2a5d86",
+   "sha256": "edbeeaad90e04c38a0d071d42915890e883c5fbe293552cb0d95fa152644c469",
    "size": 709954
   },
   "countries.json": {
@@ -68,8 +68,8 @@
    "size": 5616
   },
   "holidays.json": {
-   "sha256": "7ca21c4b424be76d968abac456d86a5d3871bdd27283270855a70ebc26391ef7",
-   "size": 3224282
+   "sha256": "8bf4d4da9eb4705bf7c6eca33ea0cee6f5053b159e2453276373e4cc4ae7bb27",
+   "size": 3239325
   },
   "locales.json": {
    "sha256": "89acae7c3001f4fc15d428d406b7b8cac25cc0c576a4557130f63db2fe265f72",
