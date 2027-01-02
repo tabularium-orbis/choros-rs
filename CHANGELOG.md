@@ -5,6 +5,18 @@ All notable changes to this crate are documented in this file. Versions follow
 
 ## [Unreleased]
 
+## [1.7.0] - 2027-01-02
+
+### Added
+
+- Greece (`GR`): Clean Monday, Good Friday, Holy Saturday and Whit Monday for 2026–2030, with kind `HolidayType::Government` because only public services must close.
+- Mexico (`MX`): Maundy Thursday, Good Friday, November 2 and December 12 for 2026–2030, with kind `HolidayType::Bank` because only financial institutions must close. Dates for 2026–2027 have status `HolidayStatus::Confirmed` from the yearly CNBV orders and later years have status `HolidayStatus::Calculated`.
+
+### Changed
+
+- Updated bundled data export to `v1.20270102.0`.
+- `is_holiday` now returns `true` on the added `GR` and `MX` dates, and business-day functions skip them. Filter by `kind` to keep only `HolidayType::National` holidays.
+
 ## [1.6.0] - 2027-01-01
 
 ### Added
