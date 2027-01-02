@@ -7058,6 +7058,602 @@
   ]
  },
  {
+  "code": "CR",
+  "country": "CR",
+  "weekend": [
+   "saturday",
+   "sunday"
+  ],
+  "sources": [
+   {
+    "country": "CR",
+    "url": "https://www.mtss.go.cr/"
+   }
+  ],
+  "years": [
+   {
+    "year": 2026,
+    "holidays": [
+     {
+      "date": "2026-01-01",
+      "name": "Año Nuevo",
+      "english_name": "New Year's Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2026-04-02",
+      "name": "Jueves Santo",
+      "english_name": "Maundy Thursday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2026-04-03",
+      "name": "Viernes Santo",
+      "english_name": "Good Friday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2026-04-11",
+      "name": "Día de Juan Santamaría",
+      "english_name": "Juan Santamaría Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2026-05-01",
+      "name": "Día Internacional del Trabajo",
+      "english_name": "International Workers' Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2026-07-25",
+      "name": "Anexión del Partido de Nicoya",
+      "english_name": "Annexation of Nicoya",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2026-08-02",
+      "name": "Día de la Virgen de los Ángeles",
+      "english_name": "Our Lady of the Angels Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "note": "Pago no obligatorio",
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2026-08-15",
+      "name": "Día de la Madre",
+      "english_name": "Mother's Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2026-08-31",
+      "name": "Día de la Persona Negra y la Cultura Afrocostarricense",
+      "english_name": "Day of the Black Person and Afro-Costa Rican Culture",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "note": "Pago no obligatorio",
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2026-09-15",
+      "name": "Día de la Independencia",
+      "english_name": "Independence Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2026-12-01",
+      "name": "Día de la Abolición del Ejército",
+      "english_name": "Army Abolition Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "note": "Pago no obligatorio",
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2026-12-25",
+      "name": "Navidad",
+      "english_name": "Christmas Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     }
+    ]
+   },
+   {
+    "year": 2027,
+    "holidays": [
+     {
+      "date": "2027-01-01",
+      "name": "Año Nuevo",
+      "english_name": "New Year's Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2027-03-25",
+      "name": "Jueves Santo",
+      "english_name": "Maundy Thursday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2027-03-26",
+      "name": "Viernes Santo",
+      "english_name": "Good Friday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2027-04-11",
+      "name": "Día de Juan Santamaría",
+      "english_name": "Juan Santamaría Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2027-05-01",
+      "name": "Día Internacional del Trabajo",
+      "english_name": "International Workers' Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2027-07-25",
+      "name": "Anexión del Partido de Nicoya",
+      "english_name": "Annexation of Nicoya",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2027-08-02",
+      "name": "Día de la Virgen de los Ángeles",
+      "english_name": "Our Lady of the Angels Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "note": "Pago no obligatorio",
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2027-08-15",
+      "name": "Día de la Madre",
+      "english_name": "Mother's Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2027-08-31",
+      "name": "Día de la Persona Negra y la Cultura Afrocostarricense",
+      "english_name": "Day of the Black Person and Afro-Costa Rican Culture",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "note": "Pago no obligatorio",
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2027-09-15",
+      "name": "Día de la Independencia",
+      "english_name": "Independence Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2027-12-01",
+      "name": "Día de la Abolición del Ejército",
+      "english_name": "Army Abolition Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "note": "Pago no obligatorio",
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2027-12-25",
+      "name": "Navidad",
+      "english_name": "Christmas Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     }
+    ]
+   },
+   {
+    "year": 2028,
+    "holidays": [
+     {
+      "date": "2028-01-01",
+      "name": "Año Nuevo",
+      "english_name": "New Year's Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2028-04-11",
+      "name": "Día de Juan Santamaría",
+      "english_name": "Juan Santamaría Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2028-04-13",
+      "name": "Jueves Santo",
+      "english_name": "Maundy Thursday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2028-04-14",
+      "name": "Viernes Santo",
+      "english_name": "Good Friday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2028-05-01",
+      "name": "Día Internacional del Trabajo",
+      "english_name": "International Workers' Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2028-07-25",
+      "name": "Anexión del Partido de Nicoya",
+      "english_name": "Annexation of Nicoya",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2028-08-02",
+      "name": "Día de la Virgen de los Ángeles",
+      "english_name": "Our Lady of the Angels Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "note": "Pago no obligatorio",
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2028-08-15",
+      "name": "Día de la Madre",
+      "english_name": "Mother's Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2028-08-31",
+      "name": "Día de la Persona Negra y la Cultura Afrocostarricense",
+      "english_name": "Day of the Black Person and Afro-Costa Rican Culture",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "note": "Pago no obligatorio",
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2028-09-15",
+      "name": "Día de la Independencia",
+      "english_name": "Independence Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2028-12-01",
+      "name": "Día de la Abolición del Ejército",
+      "english_name": "Army Abolition Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "note": "Pago no obligatorio",
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2028-12-25",
+      "name": "Navidad",
+      "english_name": "Christmas Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     }
+    ]
+   },
+   {
+    "year": 2029,
+    "holidays": [
+     {
+      "date": "2029-01-01",
+      "name": "Año Nuevo",
+      "english_name": "New Year's Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2029-03-29",
+      "name": "Jueves Santo",
+      "english_name": "Maundy Thursday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2029-03-30",
+      "name": "Viernes Santo",
+      "english_name": "Good Friday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2029-04-11",
+      "name": "Día de Juan Santamaría",
+      "english_name": "Juan Santamaría Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2029-05-01",
+      "name": "Día Internacional del Trabajo",
+      "english_name": "International Workers' Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2029-07-25",
+      "name": "Anexión del Partido de Nicoya",
+      "english_name": "Annexation of Nicoya",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2029-08-02",
+      "name": "Día de la Virgen de los Ángeles",
+      "english_name": "Our Lady of the Angels Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "note": "Pago no obligatorio",
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2029-08-15",
+      "name": "Día de la Madre",
+      "english_name": "Mother's Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2029-08-31",
+      "name": "Día de la Persona Negra y la Cultura Afrocostarricense",
+      "english_name": "Day of the Black Person and Afro-Costa Rican Culture",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "note": "Pago no obligatorio",
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2029-09-15",
+      "name": "Día de la Independencia",
+      "english_name": "Independence Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2029-12-01",
+      "name": "Día de la Abolición del Ejército",
+      "english_name": "Army Abolition Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "note": "Pago no obligatorio",
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2029-12-25",
+      "name": "Navidad",
+      "english_name": "Christmas Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     }
+    ]
+   },
+   {
+    "year": 2030,
+    "holidays": [
+     {
+      "date": "2030-01-01",
+      "name": "Año Nuevo",
+      "english_name": "New Year's Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2030-04-11",
+      "name": "Día de Juan Santamaría",
+      "english_name": "Juan Santamaría Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2030-04-18",
+      "name": "Jueves Santo",
+      "english_name": "Maundy Thursday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2030-04-19",
+      "name": "Viernes Santo",
+      "english_name": "Good Friday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2030-05-01",
+      "name": "Día Internacional del Trabajo",
+      "english_name": "International Workers' Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2030-07-25",
+      "name": "Anexión del Partido de Nicoya",
+      "english_name": "Annexation of Nicoya",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2030-08-02",
+      "name": "Día de la Virgen de los Ángeles",
+      "english_name": "Our Lady of the Angels Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "note": "Pago no obligatorio",
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2030-08-15",
+      "name": "Día de la Madre",
+      "english_name": "Mother's Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2030-08-31",
+      "name": "Día de la Persona Negra y la Cultura Afrocostarricense",
+      "english_name": "Day of the Black Person and Afro-Costa Rican Culture",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "note": "Pago no obligatorio",
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2030-09-15",
+      "name": "Día de la Independencia",
+      "english_name": "Independence Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2030-12-01",
+      "name": "Día de la Abolición del Ejército",
+      "english_name": "Army Abolition Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "note": "Pago no obligatorio",
+      "source": "https://www.mtss.go.cr/"
+     },
+     {
+      "date": "2030-12-25",
+      "name": "Navidad",
+      "english_name": "Christmas Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mtss.go.cr/"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "code": "CY",
   "country": "CY",
   "weekend": [
@@ -8879,6 +9475,10 @@
   "sources": [
    {
     "country": "DK",
+    "url": "https://www.nationalbanken.dk/en/what-we-do/stable-prices-monetary-policy-and-the-danish-economy/bank-holidays"
+   },
+   {
+    "country": "DK",
     "url": "https://www.retsinformation.dk/eli/lta/2023/214",
     "published": "2023-03-06"
    }
@@ -8942,6 +9542,15 @@
       "source": "https://www.retsinformation.dk/eli/lta/2023/214"
      },
      {
+      "date": "2026-05-15",
+      "name": "Banklukkedag",
+      "english_name": "Day after Ascension Day",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.nationalbanken.dk/en/what-we-do/stable-prices-monetary-policy-and-the-danish-economy/bank-holidays"
+     },
+     {
       "date": "2026-05-24",
       "name": "Pinsedag",
       "english_name": "Whit Sunday",
@@ -8960,6 +9569,24 @@
       "source": "https://www.retsinformation.dk/eli/lta/2023/214"
      },
      {
+      "date": "2026-06-05",
+      "name": "Grundlovsdag",
+      "english_name": "Constitution Day",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.nationalbanken.dk/en/what-we-do/stable-prices-monetary-policy-and-the-danish-economy/bank-holidays"
+     },
+     {
+      "date": "2026-12-24",
+      "name": "Juleaftensdag",
+      "english_name": "Christmas Eve",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.nationalbanken.dk/en/what-we-do/stable-prices-monetary-policy-and-the-danish-economy/bank-holidays"
+     },
+     {
       "date": "2026-12-25",
       "name": "Juledag",
       "english_name": "Christmas Day",
@@ -8976,6 +9603,15 @@
       "status": "calculated",
       "observed": false,
       "source": "https://www.retsinformation.dk/eli/lta/2023/214"
+     },
+     {
+      "date": "2026-12-31",
+      "name": "Nytårsaftensdag",
+      "english_name": "New Year's Eve",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.nationalbanken.dk/en/what-we-do/stable-prices-monetary-policy-and-the-danish-economy/bank-holidays"
      }
     ]
    },
@@ -9037,6 +9673,15 @@
       "source": "https://www.retsinformation.dk/eli/lta/2023/214"
      },
      {
+      "date": "2027-05-07",
+      "name": "Banklukkedag",
+      "english_name": "Day after Ascension Day",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.nationalbanken.dk/en/what-we-do/stable-prices-monetary-policy-and-the-danish-economy/bank-holidays"
+     },
+     {
       "date": "2027-05-16",
       "name": "Pinsedag",
       "english_name": "Whit Sunday",
@@ -9055,6 +9700,24 @@
       "source": "https://www.retsinformation.dk/eli/lta/2023/214"
      },
      {
+      "date": "2027-06-05",
+      "name": "Grundlovsdag",
+      "english_name": "Constitution Day",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.nationalbanken.dk/en/what-we-do/stable-prices-monetary-policy-and-the-danish-economy/bank-holidays"
+     },
+     {
+      "date": "2027-12-24",
+      "name": "Juleaftensdag",
+      "english_name": "Christmas Eve",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.nationalbanken.dk/en/what-we-do/stable-prices-monetary-policy-and-the-danish-economy/bank-holidays"
+     },
+     {
       "date": "2027-12-25",
       "name": "Juledag",
       "english_name": "Christmas Day",
@@ -9071,6 +9734,15 @@
       "status": "calculated",
       "observed": false,
       "source": "https://www.retsinformation.dk/eli/lta/2023/214"
+     },
+     {
+      "date": "2027-12-31",
+      "name": "Nytårsaftensdag",
+      "english_name": "New Year's Eve",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.nationalbanken.dk/en/what-we-do/stable-prices-monetary-policy-and-the-danish-economy/bank-holidays"
      }
     ]
    },
@@ -9132,6 +9804,15 @@
       "source": "https://www.retsinformation.dk/eli/lta/2023/214"
      },
      {
+      "date": "2028-05-26",
+      "name": "Banklukkedag",
+      "english_name": "Day after Ascension Day",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.nationalbanken.dk/en/what-we-do/stable-prices-monetary-policy-and-the-danish-economy/bank-holidays"
+     },
+     {
       "date": "2028-06-04",
       "name": "Pinsedag",
       "english_name": "Whit Sunday",
@@ -9147,7 +9828,17 @@
       "type": "national",
       "status": "calculated",
       "observed": false,
+      "note": "Grundlovsdag",
       "source": "https://www.retsinformation.dk/eli/lta/2023/214"
+     },
+     {
+      "date": "2028-12-24",
+      "name": "Juleaftensdag",
+      "english_name": "Christmas Eve",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.nationalbanken.dk/en/what-we-do/stable-prices-monetary-policy-and-the-danish-economy/bank-holidays"
      },
      {
       "date": "2028-12-25",
@@ -9166,6 +9857,15 @@
       "status": "calculated",
       "observed": false,
       "source": "https://www.retsinformation.dk/eli/lta/2023/214"
+     },
+     {
+      "date": "2028-12-31",
+      "name": "Nytårsaftensdag",
+      "english_name": "New Year's Eve",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.nationalbanken.dk/en/what-we-do/stable-prices-monetary-policy-and-the-danish-economy/bank-holidays"
      }
     ]
    },
@@ -9227,6 +9927,15 @@
       "source": "https://www.retsinformation.dk/eli/lta/2023/214"
      },
      {
+      "date": "2029-05-11",
+      "name": "Banklukkedag",
+      "english_name": "Day after Ascension Day",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.nationalbanken.dk/en/what-we-do/stable-prices-monetary-policy-and-the-danish-economy/bank-holidays"
+     },
+     {
       "date": "2029-05-20",
       "name": "Pinsedag",
       "english_name": "Whit Sunday",
@@ -9245,6 +9954,24 @@
       "source": "https://www.retsinformation.dk/eli/lta/2023/214"
      },
      {
+      "date": "2029-06-05",
+      "name": "Grundlovsdag",
+      "english_name": "Constitution Day",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.nationalbanken.dk/en/what-we-do/stable-prices-monetary-policy-and-the-danish-economy/bank-holidays"
+     },
+     {
+      "date": "2029-12-24",
+      "name": "Juleaftensdag",
+      "english_name": "Christmas Eve",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.nationalbanken.dk/en/what-we-do/stable-prices-monetary-policy-and-the-danish-economy/bank-holidays"
+     },
+     {
       "date": "2029-12-25",
       "name": "Juledag",
       "english_name": "Christmas Day",
@@ -9261,6 +9988,15 @@
       "status": "calculated",
       "observed": false,
       "source": "https://www.retsinformation.dk/eli/lta/2023/214"
+     },
+     {
+      "date": "2029-12-31",
+      "name": "Nytårsaftensdag",
+      "english_name": "New Year's Eve",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.nationalbanken.dk/en/what-we-do/stable-prices-monetary-policy-and-the-danish-economy/bank-holidays"
      }
     ]
    },
@@ -9322,6 +10058,24 @@
       "source": "https://www.retsinformation.dk/eli/lta/2023/214"
      },
      {
+      "date": "2030-05-31",
+      "name": "Banklukkedag",
+      "english_name": "Day after Ascension Day",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.nationalbanken.dk/en/what-we-do/stable-prices-monetary-policy-and-the-danish-economy/bank-holidays"
+     },
+     {
+      "date": "2030-06-05",
+      "name": "Grundlovsdag",
+      "english_name": "Constitution Day",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.nationalbanken.dk/en/what-we-do/stable-prices-monetary-policy-and-the-danish-economy/bank-holidays"
+     },
+     {
       "date": "2030-06-09",
       "name": "Pinsedag",
       "english_name": "Whit Sunday",
@@ -9340,6 +10094,15 @@
       "source": "https://www.retsinformation.dk/eli/lta/2023/214"
      },
      {
+      "date": "2030-12-24",
+      "name": "Juleaftensdag",
+      "english_name": "Christmas Eve",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.nationalbanken.dk/en/what-we-do/stable-prices-monetary-policy-and-the-danish-economy/bank-holidays"
+     },
+     {
       "date": "2030-12-25",
       "name": "Juledag",
       "english_name": "Christmas Day",
@@ -9356,6 +10119,565 @@
       "status": "calculated",
       "observed": false,
       "source": "https://www.retsinformation.dk/eli/lta/2023/214"
+     },
+     {
+      "date": "2030-12-31",
+      "name": "Nytårsaftensdag",
+      "english_name": "New Year's Eve",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.nationalbanken.dk/en/what-we-do/stable-prices-monetary-policy-and-the-danish-economy/bank-holidays"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "code": "EC",
+  "country": "EC",
+  "weekend": [
+   "saturday",
+   "sunday"
+  ],
+  "sources": [
+   {
+    "country": "EC",
+    "url": "https://www.presidencia.gob.ec/",
+    "published": "2026-04-28"
+   },
+   {
+    "country": "EC",
+    "url": "https://www.turismo.gob.ec/"
+   }
+  ],
+  "years": [
+   {
+    "year": 2026,
+    "holidays": [
+     {
+      "date": "2026-01-01",
+      "name": "Año Nuevo",
+      "english_name": "New Year's Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2026-02-16",
+      "name": "Carnaval",
+      "english_name": "Carnival",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2026-02-17",
+      "name": "Carnaval",
+      "english_name": "Carnival",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2026-04-03",
+      "name": "Viernes Santo",
+      "english_name": "Good Friday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2026-04-30",
+      "name": "Suspensión de la jornada laboral",
+      "english_name": "Workday Suspension",
+      "type": "national",
+      "status": "confirmed",
+      "observed": false,
+      "source": "https://www.presidencia.gob.ec/"
+     },
+     {
+      "date": "2026-05-01",
+      "name": "Día del Trabajo",
+      "english_name": "Labour Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2026-05-25",
+      "name": "Batalla de Pichincha",
+      "english_name": "Battle of Pichincha",
+      "type": "national",
+      "status": "calculated",
+      "observed": true,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2026-08-10",
+      "name": "Primer Grito de Independencia",
+      "english_name": "First Cry of Independence",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2026-10-09",
+      "name": "Independencia de Guayaquil",
+      "english_name": "Independence of Guayaquil",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2026-11-02",
+      "name": "Día de los Difuntos",
+      "english_name": "All Souls' Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2026-11-03",
+      "name": "Independencia de Cuenca",
+      "english_name": "Independence of Cuenca",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2026-12-25",
+      "name": "Navidad",
+      "english_name": "Christmas Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.turismo.gob.ec/"
+     }
+    ]
+   },
+   {
+    "year": 2027,
+    "holidays": [
+     {
+      "date": "2027-01-01",
+      "name": "Año Nuevo",
+      "english_name": "New Year's Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2027-02-08",
+      "name": "Carnaval",
+      "english_name": "Carnival",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2027-02-09",
+      "name": "Carnaval",
+      "english_name": "Carnival",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2027-03-26",
+      "name": "Viernes Santo",
+      "english_name": "Good Friday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2027-04-30",
+      "name": "Día del Trabajo",
+      "english_name": "Labour Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": true,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2027-05-24",
+      "name": "Batalla de Pichincha",
+      "english_name": "Battle of Pichincha",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2027-08-09",
+      "name": "Primer Grito de Independencia",
+      "english_name": "First Cry of Independence",
+      "type": "national",
+      "status": "calculated",
+      "observed": true,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2027-10-08",
+      "name": "Independencia de Guayaquil",
+      "english_name": "Independence of Guayaquil",
+      "type": "national",
+      "status": "calculated",
+      "observed": true,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2027-11-01",
+      "name": "Independencia de Cuenca",
+      "english_name": "Independence of Cuenca",
+      "type": "national",
+      "status": "calculated",
+      "observed": true,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2027-11-02",
+      "name": "Día de los Difuntos",
+      "english_name": "All Souls' Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2027-12-25",
+      "name": "Navidad",
+      "english_name": "Christmas Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.turismo.gob.ec/"
+     }
+    ]
+   },
+   {
+    "year": 2028,
+    "holidays": [
+     {
+      "date": "2028-01-01",
+      "name": "Año Nuevo",
+      "english_name": "New Year's Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2028-02-28",
+      "name": "Carnaval",
+      "english_name": "Carnival",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2028-02-29",
+      "name": "Carnaval",
+      "english_name": "Carnival",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2028-04-14",
+      "name": "Viernes Santo",
+      "english_name": "Good Friday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2028-05-01",
+      "name": "Día del Trabajo",
+      "english_name": "Labour Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2028-05-26",
+      "name": "Batalla de Pichincha",
+      "english_name": "Battle of Pichincha",
+      "type": "national",
+      "status": "calculated",
+      "observed": true,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2028-08-11",
+      "name": "Primer Grito de Independencia",
+      "english_name": "First Cry of Independence",
+      "type": "national",
+      "status": "calculated",
+      "observed": true,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2028-10-09",
+      "name": "Independencia de Guayaquil",
+      "english_name": "Independence of Guayaquil",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2028-11-02",
+      "name": "Día de los Difuntos",
+      "english_name": "All Souls' Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2028-11-03",
+      "name": "Independencia de Cuenca",
+      "english_name": "Independence of Cuenca",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2028-12-25",
+      "name": "Navidad",
+      "english_name": "Christmas Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.turismo.gob.ec/"
+     }
+    ]
+   },
+   {
+    "year": 2029,
+    "holidays": [
+     {
+      "date": "2029-01-01",
+      "name": "Año Nuevo",
+      "english_name": "New Year's Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2029-02-12",
+      "name": "Carnaval",
+      "english_name": "Carnival",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2029-02-13",
+      "name": "Carnaval",
+      "english_name": "Carnival",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2029-03-30",
+      "name": "Viernes Santo",
+      "english_name": "Good Friday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2029-04-30",
+      "name": "Día del Trabajo",
+      "english_name": "Labour Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": true,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2029-05-25",
+      "name": "Batalla de Pichincha",
+      "english_name": "Battle of Pichincha",
+      "type": "national",
+      "status": "calculated",
+      "observed": true,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2029-08-10",
+      "name": "Primer Grito de Independencia",
+      "english_name": "First Cry of Independence",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2029-10-08",
+      "name": "Independencia de Guayaquil",
+      "english_name": "Independence of Guayaquil",
+      "type": "national",
+      "status": "calculated",
+      "observed": true,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2029-11-01",
+      "name": "Independencia de Cuenca",
+      "english_name": "Independence of Cuenca",
+      "type": "national",
+      "status": "calculated",
+      "observed": true,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2029-11-02",
+      "name": "Día de los Difuntos",
+      "english_name": "All Souls' Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2029-12-25",
+      "name": "Navidad",
+      "english_name": "Christmas Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.turismo.gob.ec/"
+     }
+    ]
+   },
+   {
+    "year": 2030,
+    "holidays": [
+     {
+      "date": "2030-01-01",
+      "name": "Año Nuevo",
+      "english_name": "New Year's Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2030-03-04",
+      "name": "Carnaval",
+      "english_name": "Carnival",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2030-03-05",
+      "name": "Carnaval",
+      "english_name": "Carnival",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2030-04-19",
+      "name": "Viernes Santo",
+      "english_name": "Good Friday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2030-05-03",
+      "name": "Día del Trabajo",
+      "english_name": "Labour Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": true,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2030-05-24",
+      "name": "Batalla de Pichincha",
+      "english_name": "Battle of Pichincha",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2030-08-09",
+      "name": "Primer Grito de Independencia",
+      "english_name": "First Cry of Independence",
+      "type": "national",
+      "status": "calculated",
+      "observed": true,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2030-10-11",
+      "name": "Independencia de Guayaquil",
+      "english_name": "Independence of Guayaquil",
+      "type": "national",
+      "status": "calculated",
+      "observed": true,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2030-11-01",
+      "name": "Día de los Difuntos",
+      "english_name": "All Souls' Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": true,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2030-11-04",
+      "name": "Independencia de Cuenca",
+      "english_name": "Independence of Cuenca",
+      "type": "national",
+      "status": "calculated",
+      "observed": true,
+      "source": "https://www.turismo.gob.ec/"
+     },
+     {
+      "date": "2030-12-25",
+      "name": "Navidad",
+      "english_name": "Christmas Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.turismo.gob.ec/"
      }
     ]
    }
@@ -19078,6 +20400,10 @@
   "sources": [
    {
     "country": "JP",
+    "url": "https://www.boj.or.jp/en/about/outline/holi.htm"
+   },
+   {
+    "country": "JP",
     "url": "https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv"
    }
   ],
@@ -19093,6 +20419,24 @@
       "status": "confirmed",
       "observed": false,
       "source": "https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv"
+     },
+     {
+      "date": "2021-01-02",
+      "name": "銀行休業日",
+      "english_name": "Bank Holiday",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.boj.or.jp/en/about/outline/holi.htm"
+     },
+     {
+      "date": "2021-01-03",
+      "name": "銀行休業日",
+      "english_name": "Bank Holiday",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.boj.or.jp/en/about/outline/holi.htm"
      },
      {
       "date": "2021-01-11",
@@ -19238,6 +20582,15 @@
       "status": "confirmed",
       "observed": false,
       "source": "https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv"
+     },
+     {
+      "date": "2021-12-31",
+      "name": "銀行休業日",
+      "english_name": "Bank Holiday",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.boj.or.jp/en/about/outline/holi.htm"
      }
     ]
    },
@@ -19252,6 +20605,24 @@
       "status": "confirmed",
       "observed": false,
       "source": "https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv"
+     },
+     {
+      "date": "2022-01-02",
+      "name": "銀行休業日",
+      "english_name": "Bank Holiday",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.boj.or.jp/en/about/outline/holi.htm"
+     },
+     {
+      "date": "2022-01-03",
+      "name": "銀行休業日",
+      "english_name": "Bank Holiday",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.boj.or.jp/en/about/outline/holi.htm"
      },
      {
       "date": "2022-01-10",
@@ -19387,6 +20758,15 @@
       "status": "confirmed",
       "observed": false,
       "source": "https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv"
+     },
+     {
+      "date": "2022-12-31",
+      "name": "銀行休業日",
+      "english_name": "Bank Holiday",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.boj.or.jp/en/about/outline/holi.htm"
      }
     ]
    },
@@ -19411,6 +20791,15 @@
       "observed": true,
       "note": "振替休日",
       "source": "https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv"
+     },
+     {
+      "date": "2023-01-03",
+      "name": "銀行休業日",
+      "english_name": "Bank Holiday",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.boj.or.jp/en/about/outline/holi.htm"
      },
      {
       "date": "2023-01-09",
@@ -19546,6 +20935,15 @@
       "status": "confirmed",
       "observed": false,
       "source": "https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv"
+     },
+     {
+      "date": "2023-12-31",
+      "name": "銀行休業日",
+      "english_name": "Bank Holiday",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.boj.or.jp/en/about/outline/holi.htm"
      }
     ]
    },
@@ -19560,6 +20958,24 @@
       "status": "confirmed",
       "observed": false,
       "source": "https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv"
+     },
+     {
+      "date": "2024-01-02",
+      "name": "銀行休業日",
+      "english_name": "Bank Holiday",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.boj.or.jp/en/about/outline/holi.htm"
+     },
+     {
+      "date": "2024-01-03",
+      "name": "銀行休業日",
+      "english_name": "Bank Holiday",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.boj.or.jp/en/about/outline/holi.htm"
      },
      {
       "date": "2024-01-08",
@@ -19745,6 +21161,15 @@
       "status": "confirmed",
       "observed": false,
       "source": "https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv"
+     },
+     {
+      "date": "2024-12-31",
+      "name": "銀行休業日",
+      "english_name": "Bank Holiday",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.boj.or.jp/en/about/outline/holi.htm"
      }
     ]
    },
@@ -19759,6 +21184,24 @@
       "status": "confirmed",
       "observed": false,
       "source": "https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv"
+     },
+     {
+      "date": "2025-01-02",
+      "name": "銀行休業日",
+      "english_name": "Bank Holiday",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.boj.or.jp/en/about/outline/holi.htm"
+     },
+     {
+      "date": "2025-01-03",
+      "name": "銀行休業日",
+      "english_name": "Bank Holiday",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.boj.or.jp/en/about/outline/holi.htm"
      },
      {
       "date": "2025-01-13",
@@ -19924,6 +21367,15 @@
       "observed": true,
       "note": "振替休日",
       "source": "https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv"
+     },
+     {
+      "date": "2025-12-31",
+      "name": "銀行休業日",
+      "english_name": "Bank Holiday",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.boj.or.jp/en/about/outline/holi.htm"
      }
     ]
    },
@@ -19938,6 +21390,24 @@
       "status": "confirmed",
       "observed": false,
       "source": "https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv"
+     },
+     {
+      "date": "2026-01-02",
+      "name": "銀行休業日",
+      "english_name": "Bank Holiday",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.boj.or.jp/en/about/outline/holi.htm"
+     },
+     {
+      "date": "2026-01-03",
+      "name": "銀行休業日",
+      "english_name": "Bank Holiday",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.boj.or.jp/en/about/outline/holi.htm"
      },
      {
       "date": "2026-01-12",
@@ -20093,6 +21563,15 @@
       "status": "confirmed",
       "observed": false,
       "source": "https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv"
+     },
+     {
+      "date": "2026-12-31",
+      "name": "銀行休業日",
+      "english_name": "Bank Holiday",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.boj.or.jp/en/about/outline/holi.htm"
      }
     ]
    },
@@ -20107,6 +21586,24 @@
       "status": "confirmed",
       "observed": false,
       "source": "https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv"
+     },
+     {
+      "date": "2027-01-02",
+      "name": "銀行休業日",
+      "english_name": "Bank Holiday",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.boj.or.jp/en/about/outline/holi.htm"
+     },
+     {
+      "date": "2027-01-03",
+      "name": "銀行休業日",
+      "english_name": "Bank Holiday",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.boj.or.jp/en/about/outline/holi.htm"
      },
      {
       "date": "2027-01-11",
@@ -20252,6 +21749,15 @@
       "status": "confirmed",
       "observed": false,
       "source": "https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv"
+     },
+     {
+      "date": "2027-12-31",
+      "name": "銀行休業日",
+      "english_name": "Bank Holiday",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.boj.or.jp/en/about/outline/holi.htm"
      }
     ]
    }
@@ -26319,6 +27825,668 @@
   ]
  },
  {
+  "code": "PA",
+  "country": "PA",
+  "weekend": [
+   "saturday",
+   "sunday"
+  ],
+  "sources": [
+   {
+    "country": "PA",
+    "url": "https://www.mitradel.gob.pa/"
+   }
+  ],
+  "years": [
+   {
+    "year": 2026,
+    "holidays": [
+     {
+      "date": "2026-01-01",
+      "name": "Año Nuevo",
+      "english_name": "New Year's Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2026-01-09",
+      "name": "Día de los Mártires",
+      "english_name": "Martyrs' Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2026-02-17",
+      "name": "Martes de Carnaval",
+      "english_name": "Carnival Tuesday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2026-04-03",
+      "name": "Viernes Santo",
+      "english_name": "Good Friday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2026-05-01",
+      "name": "Día del Trabajo",
+      "english_name": "Labour Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2026-11-03",
+      "name": "Separación de Panamá de Colombia",
+      "english_name": "Separation Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2026-11-05",
+      "name": "Consolidación de la Separación en Colón",
+      "english_name": "Colón Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2026-11-10",
+      "name": "Primer Grito de Independencia en La Villa de Los Santos",
+      "english_name": "First Cry of Independence in Villa de Los Santos",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2026-11-28",
+      "name": "Independencia de Panamá de España",
+      "english_name": "Independence from Spain",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2026-12-08",
+      "name": "Día de las Madres",
+      "english_name": "Mother's Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2026-12-20",
+      "name": "Día de Duelo Nacional",
+      "english_name": "National Mourning Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2026-12-21",
+      "name": "Día de Duelo Nacional",
+      "english_name": "National Mourning Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": true,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2026-12-25",
+      "name": "Navidad",
+      "english_name": "Christmas Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     }
+    ]
+   },
+   {
+    "year": 2027,
+    "holidays": [
+     {
+      "date": "2027-01-01",
+      "name": "Año Nuevo",
+      "english_name": "New Year's Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2027-01-09",
+      "name": "Día de los Mártires",
+      "english_name": "Martyrs' Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2027-02-09",
+      "name": "Martes de Carnaval",
+      "english_name": "Carnival Tuesday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2027-03-26",
+      "name": "Viernes Santo",
+      "english_name": "Good Friday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2027-05-01",
+      "name": "Día del Trabajo",
+      "english_name": "Labour Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2027-11-03",
+      "name": "Separación de Panamá de Colombia",
+      "english_name": "Separation Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2027-11-05",
+      "name": "Consolidación de la Separación en Colón",
+      "english_name": "Colón Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2027-11-10",
+      "name": "Primer Grito de Independencia en La Villa de Los Santos",
+      "english_name": "First Cry of Independence in Villa de Los Santos",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2027-11-28",
+      "name": "Independencia de Panamá de España",
+      "english_name": "Independence from Spain",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2027-11-29",
+      "name": "Independencia de Panamá de España",
+      "english_name": "Independence from Spain",
+      "type": "national",
+      "status": "calculated",
+      "observed": true,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2027-12-08",
+      "name": "Día de las Madres",
+      "english_name": "Mother's Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2027-12-20",
+      "name": "Día de Duelo Nacional",
+      "english_name": "National Mourning Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2027-12-25",
+      "name": "Navidad",
+      "english_name": "Christmas Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     }
+    ]
+   },
+   {
+    "year": 2028,
+    "holidays": [
+     {
+      "date": "2028-01-01",
+      "name": "Año Nuevo",
+      "english_name": "New Year's Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2028-01-09",
+      "name": "Día de los Mártires",
+      "english_name": "Martyrs' Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2028-01-10",
+      "name": "Día de los Mártires",
+      "english_name": "Martyrs' Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": true,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2028-02-29",
+      "name": "Martes de Carnaval",
+      "english_name": "Carnival Tuesday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2028-04-14",
+      "name": "Viernes Santo",
+      "english_name": "Good Friday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2028-05-01",
+      "name": "Día del Trabajo",
+      "english_name": "Labour Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2028-11-03",
+      "name": "Separación de Panamá de Colombia",
+      "english_name": "Separation Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2028-11-05",
+      "name": "Consolidación de la Separación en Colón",
+      "english_name": "Colón Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2028-11-06",
+      "name": "Consolidación de la Separación en Colón",
+      "english_name": "Colón Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": true,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2028-11-10",
+      "name": "Primer Grito de Independencia en La Villa de Los Santos",
+      "english_name": "First Cry of Independence in Villa de Los Santos",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2028-11-28",
+      "name": "Independencia de Panamá de España",
+      "english_name": "Independence from Spain",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2028-12-08",
+      "name": "Día de las Madres",
+      "english_name": "Mother's Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2028-12-20",
+      "name": "Día de Duelo Nacional",
+      "english_name": "National Mourning Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2028-12-25",
+      "name": "Navidad",
+      "english_name": "Christmas Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     }
+    ]
+   },
+   {
+    "year": 2029,
+    "holidays": [
+     {
+      "date": "2029-01-01",
+      "name": "Año Nuevo",
+      "english_name": "New Year's Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2029-01-09",
+      "name": "Día de los Mártires",
+      "english_name": "Martyrs' Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2029-02-13",
+      "name": "Martes de Carnaval",
+      "english_name": "Carnival Tuesday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2029-03-30",
+      "name": "Viernes Santo",
+      "english_name": "Good Friday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2029-05-01",
+      "name": "Día del Trabajo",
+      "english_name": "Labour Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2029-07-01",
+      "name": "Toma de Posesión Presidencial",
+      "english_name": "Presidential Inauguration Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2029-07-02",
+      "name": "Toma de Posesión Presidencial",
+      "english_name": "Presidential Inauguration Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": true,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2029-11-03",
+      "name": "Separación de Panamá de Colombia",
+      "english_name": "Separation Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2029-11-05",
+      "name": "Consolidación de la Separación en Colón",
+      "english_name": "Colón Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2029-11-10",
+      "name": "Primer Grito de Independencia en La Villa de Los Santos",
+      "english_name": "First Cry of Independence in Villa de Los Santos",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2029-11-28",
+      "name": "Independencia de Panamá de España",
+      "english_name": "Independence from Spain",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2029-12-08",
+      "name": "Día de las Madres",
+      "english_name": "Mother's Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2029-12-20",
+      "name": "Día de Duelo Nacional",
+      "english_name": "National Mourning Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2029-12-25",
+      "name": "Navidad",
+      "english_name": "Christmas Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     }
+    ]
+   },
+   {
+    "year": 2030,
+    "holidays": [
+     {
+      "date": "2030-01-01",
+      "name": "Año Nuevo",
+      "english_name": "New Year's Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2030-01-09",
+      "name": "Día de los Mártires",
+      "english_name": "Martyrs' Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2030-03-05",
+      "name": "Martes de Carnaval",
+      "english_name": "Carnival Tuesday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2030-04-19",
+      "name": "Viernes Santo",
+      "english_name": "Good Friday",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2030-05-01",
+      "name": "Día del Trabajo",
+      "english_name": "Labour Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2030-11-03",
+      "name": "Separación de Panamá de Colombia",
+      "english_name": "Separation Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2030-11-04",
+      "name": "Separación de Panamá de Colombia",
+      "english_name": "Separation Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": true,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2030-11-05",
+      "name": "Consolidación de la Separación en Colón",
+      "english_name": "Colón Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2030-11-10",
+      "name": "Primer Grito de Independencia en La Villa de Los Santos",
+      "english_name": "First Cry of Independence in Villa de Los Santos",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2030-11-11",
+      "name": "Primer Grito de Independencia en La Villa de Los Santos",
+      "english_name": "First Cry of Independence in Villa de Los Santos",
+      "type": "national",
+      "status": "calculated",
+      "observed": true,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2030-11-28",
+      "name": "Independencia de Panamá de España",
+      "english_name": "Independence from Spain",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2030-12-08",
+      "name": "Día de las Madres",
+      "english_name": "Mother's Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2030-12-09",
+      "name": "Día de las Madres",
+      "english_name": "Mother's Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": true,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2030-12-20",
+      "name": "Día de Duelo Nacional",
+      "english_name": "National Mourning Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     },
+     {
+      "date": "2030-12-25",
+      "name": "Navidad",
+      "english_name": "Christmas Day",
+      "type": "national",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.mitradel.gob.pa/"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "code": "PH",
   "country": "PH",
   "weekend": [
@@ -30106,6 +32274,10 @@
   "sources": [
    {
     "country": "SE",
+    "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1930173-om-berakning-av-lagstadgad-tid_sfs-1930-173/"
+   },
+   {
+    "country": "SE",
     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1989253-om-allmanna-helgdagar_sfs-1989-253/"
    }
   ],
@@ -30195,6 +32367,15 @@
       "source": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1989253-om-allmanna-helgdagar_sfs-1989-253/"
      },
      {
+      "date": "2026-06-19",
+      "name": "Midsommarafton",
+      "english_name": "Midsummer Eve",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1930173-om-berakning-av-lagstadgad-tid_sfs-1930-173/"
+     },
+     {
       "date": "2026-06-20",
       "name": "Midsommardagen",
       "english_name": "Midsummer Day",
@@ -30213,6 +32394,15 @@
       "source": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1989253-om-allmanna-helgdagar_sfs-1989-253/"
      },
      {
+      "date": "2026-12-24",
+      "name": "Julafton",
+      "english_name": "Christmas Eve",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1930173-om-berakning-av-lagstadgad-tid_sfs-1930-173/"
+     },
+     {
       "date": "2026-12-25",
       "name": "Juldagen",
       "english_name": "Christmas Day",
@@ -30229,6 +32419,15 @@
       "status": "calculated",
       "observed": false,
       "source": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1989253-om-allmanna-helgdagar_sfs-1989-253/"
+     },
+     {
+      "date": "2026-12-31",
+      "name": "Nyårsafton",
+      "english_name": "New Year's Eve",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1930173-om-berakning-av-lagstadgad-tid_sfs-1930-173/"
      }
     ]
    },
@@ -30317,6 +32516,15 @@
       "source": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1989253-om-allmanna-helgdagar_sfs-1989-253/"
      },
      {
+      "date": "2027-06-25",
+      "name": "Midsommarafton",
+      "english_name": "Midsummer Eve",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1930173-om-berakning-av-lagstadgad-tid_sfs-1930-173/"
+     },
+     {
       "date": "2027-06-26",
       "name": "Midsommardagen",
       "english_name": "Midsummer Day",
@@ -30335,6 +32543,15 @@
       "source": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1989253-om-allmanna-helgdagar_sfs-1989-253/"
      },
      {
+      "date": "2027-12-24",
+      "name": "Julafton",
+      "english_name": "Christmas Eve",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1930173-om-berakning-av-lagstadgad-tid_sfs-1930-173/"
+     },
+     {
       "date": "2027-12-25",
       "name": "Juldagen",
       "english_name": "Christmas Day",
@@ -30351,6 +32568,15 @@
       "status": "calculated",
       "observed": false,
       "source": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1989253-om-allmanna-helgdagar_sfs-1989-253/"
+     },
+     {
+      "date": "2027-12-31",
+      "name": "Nyårsafton",
+      "english_name": "New Year's Eve",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1930173-om-berakning-av-lagstadgad-tid_sfs-1930-173/"
      }
     ]
    },
@@ -30439,6 +32665,15 @@
       "source": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1989253-om-allmanna-helgdagar_sfs-1989-253/"
      },
      {
+      "date": "2028-06-23",
+      "name": "Midsommarafton",
+      "english_name": "Midsummer Eve",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1930173-om-berakning-av-lagstadgad-tid_sfs-1930-173/"
+     },
+     {
       "date": "2028-06-24",
       "name": "Midsommardagen",
       "english_name": "Midsummer Day",
@@ -30457,6 +32692,15 @@
       "source": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1989253-om-allmanna-helgdagar_sfs-1989-253/"
      },
      {
+      "date": "2028-12-24",
+      "name": "Julafton",
+      "english_name": "Christmas Eve",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1930173-om-berakning-av-lagstadgad-tid_sfs-1930-173/"
+     },
+     {
       "date": "2028-12-25",
       "name": "Juldagen",
       "english_name": "Christmas Day",
@@ -30473,6 +32717,15 @@
       "status": "calculated",
       "observed": false,
       "source": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1989253-om-allmanna-helgdagar_sfs-1989-253/"
+     },
+     {
+      "date": "2028-12-31",
+      "name": "Nyårsafton",
+      "english_name": "New Year's Eve",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1930173-om-berakning-av-lagstadgad-tid_sfs-1930-173/"
      }
     ]
    },
@@ -30561,6 +32814,15 @@
       "source": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1989253-om-allmanna-helgdagar_sfs-1989-253/"
      },
      {
+      "date": "2029-06-22",
+      "name": "Midsommarafton",
+      "english_name": "Midsummer Eve",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1930173-om-berakning-av-lagstadgad-tid_sfs-1930-173/"
+     },
+     {
       "date": "2029-06-23",
       "name": "Midsommardagen",
       "english_name": "Midsummer Day",
@@ -30579,6 +32841,15 @@
       "source": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1989253-om-allmanna-helgdagar_sfs-1989-253/"
      },
      {
+      "date": "2029-12-24",
+      "name": "Julafton",
+      "english_name": "Christmas Eve",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1930173-om-berakning-av-lagstadgad-tid_sfs-1930-173/"
+     },
+     {
       "date": "2029-12-25",
       "name": "Juldagen",
       "english_name": "Christmas Day",
@@ -30595,6 +32866,15 @@
       "status": "calculated",
       "observed": false,
       "source": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1989253-om-allmanna-helgdagar_sfs-1989-253/"
+     },
+     {
+      "date": "2029-12-31",
+      "name": "Nyårsafton",
+      "english_name": "New Year's Eve",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1930173-om-berakning-av-lagstadgad-tid_sfs-1930-173/"
      }
     ]
    },
@@ -30683,6 +32963,15 @@
       "source": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1989253-om-allmanna-helgdagar_sfs-1989-253/"
      },
      {
+      "date": "2030-06-21",
+      "name": "Midsommarafton",
+      "english_name": "Midsummer Eve",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1930173-om-berakning-av-lagstadgad-tid_sfs-1930-173/"
+     },
+     {
       "date": "2030-06-22",
       "name": "Midsommardagen",
       "english_name": "Midsummer Day",
@@ -30701,6 +32990,15 @@
       "source": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1989253-om-allmanna-helgdagar_sfs-1989-253/"
      },
      {
+      "date": "2030-12-24",
+      "name": "Julafton",
+      "english_name": "Christmas Eve",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1930173-om-berakning-av-lagstadgad-tid_sfs-1930-173/"
+     },
+     {
       "date": "2030-12-25",
       "name": "Juldagen",
       "english_name": "Christmas Day",
@@ -30717,6 +33015,15 @@
       "status": "calculated",
       "observed": false,
       "source": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1989253-om-allmanna-helgdagar_sfs-1989-253/"
+     },
+     {
+      "date": "2030-12-31",
+      "name": "Nyårsafton",
+      "english_name": "New Year's Eve",
+      "type": "bank",
+      "status": "calculated",
+      "observed": false,
+      "source": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1930173-om-berakning-av-lagstadgad-tid_sfs-1930-173/"
      }
     ]
    }
