@@ -5,6 +5,22 @@ All notable changes to this crate are documented in this file. Versions follow
 
 ## [Unreleased]
 
+## [1.6.0] - 2027-01-01
+
+### Added
+
+- France: 11 regional calendars (`FR-*`) for 2026–2031. Alsace-Moselle adds Good Friday and December 26, and Guadeloupe, Martinique, French Guiana, Réunion, Mayotte, Saint-Barthélemy and Saint-Martin add their abolition of slavery day.
+- New Zealand: calendars for all 17 regions (`NZ-*`) for 2026–2030 with provincial anniversary days. Days observed in only part of a region have type `HolidayType::Optional`.
+- The holiday catalog now covers 141 subdivisions.
+
+### Changed
+
+- Updated bundled data export to `v1.20270101.1`.
+
+### Fixed
+
+- `US`, `GB`, `GB-*` and `NZ` calendars now list a holiday's own date when it falls on a weekend, as well as its substitute day. `is_holiday` returned false for Christmas Day 2027 and New Year's Day 2028 in these calendars. The added dates have status `HolidayStatus::Calculated` and are not `observed`. Business-day results do not change, but `holidays`, `between` and `next_holiday` now include these dates.
+
 ## [1.5.0] - 2027-01-01
 
 ### Added
