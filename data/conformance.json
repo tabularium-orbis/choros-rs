@@ -28925,6 +28925,1370 @@
  {
   "function": "holidays.coverage",
   "args": [
+   "FR-57"
+  ],
+  "want": [
+   2026,
+   2027,
+   2028,
+   2029,
+   2030,
+   2031
+  ]
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-57",
+   "2026-01-01",
+   "2027-01-01"
+  ],
+  "want": 251
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-57",
+   "2027-01-01",
+   "2028-01-01"
+  ],
+  "want": 253
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-57",
+   "2028-01-01",
+   "2029-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-57",
+   "2029-01-01",
+   "2030-01-01"
+  ],
+  "want": 250
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-57",
+   "2030-01-01",
+   "2031-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-57",
+   "2031-01-01",
+   "2032-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "FR-57",
+   "2025-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "FR-57",
+   "2032-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-57",
+   "2031-12-31",
+   "2032-01-02"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "FR-57",
+   "2031-12-31",
+   1
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "FR-57",
+   "2031-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "FR-57",
+   "2032-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.coverage",
+  "args": [
+   "FR-67"
+  ],
+  "want": [
+   2026,
+   2027,
+   2028,
+   2029,
+   2030,
+   2031
+  ]
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-67",
+   "2026-01-01",
+   "2027-01-01"
+  ],
+  "want": 251
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-67",
+   "2027-01-01",
+   "2028-01-01"
+  ],
+  "want": 253
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-67",
+   "2028-01-01",
+   "2029-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-67",
+   "2029-01-01",
+   "2030-01-01"
+  ],
+  "want": 250
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-67",
+   "2030-01-01",
+   "2031-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-67",
+   "2031-01-01",
+   "2032-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "FR-67",
+   "2025-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "FR-67",
+   "2032-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-67",
+   "2031-12-31",
+   "2032-01-02"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "FR-67",
+   "2031-12-31",
+   1
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "FR-67",
+   "2031-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "FR-67",
+   "2032-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.coverage",
+  "args": [
+   "FR-68"
+  ],
+  "want": [
+   2026,
+   2027,
+   2028,
+   2029,
+   2030,
+   2031
+  ]
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-68",
+   "2026-01-01",
+   "2027-01-01"
+  ],
+  "want": 251
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-68",
+   "2027-01-01",
+   "2028-01-01"
+  ],
+  "want": 253
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-68",
+   "2028-01-01",
+   "2029-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-68",
+   "2029-01-01",
+   "2030-01-01"
+  ],
+  "want": 250
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-68",
+   "2030-01-01",
+   "2031-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-68",
+   "2031-01-01",
+   "2032-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "FR-68",
+   "2025-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "FR-68",
+   "2032-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-68",
+   "2031-12-31",
+   "2032-01-02"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "FR-68",
+   "2031-12-31",
+   1
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "FR-68",
+   "2031-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "FR-68",
+   "2032-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.coverage",
+  "args": [
+   "FR-6AE"
+  ],
+  "want": [
+   2026,
+   2027,
+   2028,
+   2029,
+   2030,
+   2031
+  ]
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-6AE",
+   "2026-01-01",
+   "2027-01-01"
+  ],
+  "want": 251
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-6AE",
+   "2027-01-01",
+   "2028-01-01"
+  ],
+  "want": 253
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-6AE",
+   "2028-01-01",
+   "2029-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-6AE",
+   "2029-01-01",
+   "2030-01-01"
+  ],
+  "want": 250
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-6AE",
+   "2030-01-01",
+   "2031-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-6AE",
+   "2031-01-01",
+   "2032-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "FR-6AE",
+   "2025-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "FR-6AE",
+   "2032-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-6AE",
+   "2031-12-31",
+   "2032-01-02"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "FR-6AE",
+   "2031-12-31",
+   1
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "FR-6AE",
+   "2031-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "FR-6AE",
+   "2032-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.coverage",
+  "args": [
+   "FR-971"
+  ],
+  "want": [
+   2026,
+   2027,
+   2028,
+   2029,
+   2030,
+   2031
+  ]
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-971",
+   "2026-01-01",
+   "2027-01-01"
+  ],
+  "want": 251
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-971",
+   "2027-01-01",
+   "2028-01-01"
+  ],
+  "want": 253
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-971",
+   "2028-01-01",
+   "2029-01-01"
+  ],
+  "want": 251
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-971",
+   "2029-01-01",
+   "2030-01-01"
+  ],
+  "want": 252
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-971",
+   "2030-01-01",
+   "2031-01-01"
+  ],
+  "want": 250
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-971",
+   "2031-01-01",
+   "2032-01-01"
+  ],
+  "want": 250
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "FR-971",
+   "2025-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "FR-971",
+   "2032-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-971",
+   "2031-12-31",
+   "2032-01-02"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "FR-971",
+   "2031-12-31",
+   1
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "FR-971",
+   "2031-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "FR-971",
+   "2032-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.coverage",
+  "args": [
+   "FR-972"
+  ],
+  "want": [
+   2026,
+   2027,
+   2028,
+   2029,
+   2030,
+   2031
+  ]
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-972",
+   "2026-01-01",
+   "2027-01-01"
+  ],
+  "want": 251
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-972",
+   "2027-01-01",
+   "2028-01-01"
+  ],
+  "want": 254
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-972",
+   "2028-01-01",
+   "2029-01-01"
+  ],
+  "want": 250
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-972",
+   "2029-01-01",
+   "2030-01-01"
+  ],
+  "want": 251
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-972",
+   "2030-01-01",
+   "2031-01-01"
+  ],
+  "want": 250
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-972",
+   "2031-01-01",
+   "2032-01-01"
+  ],
+  "want": 251
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "FR-972",
+   "2025-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "FR-972",
+   "2032-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-972",
+   "2031-12-31",
+   "2032-01-02"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "FR-972",
+   "2031-12-31",
+   1
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "FR-972",
+   "2031-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "FR-972",
+   "2032-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.coverage",
+  "args": [
+   "FR-973"
+  ],
+  "want": [
+   2026,
+   2027,
+   2028,
+   2029,
+   2030,
+   2031
+  ]
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-973",
+   "2026-01-01",
+   "2027-01-01"
+  ],
+  "want": 251
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-973",
+   "2027-01-01",
+   "2028-01-01"
+  ],
+  "want": 253
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-973",
+   "2028-01-01",
+   "2029-01-01"
+  ],
+  "want": 251
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-973",
+   "2029-01-01",
+   "2030-01-01"
+  ],
+  "want": 252
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-973",
+   "2030-01-01",
+   "2031-01-01"
+  ],
+  "want": 251
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-973",
+   "2031-01-01",
+   "2032-01-01"
+  ],
+  "want": 250
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "FR-973",
+   "2025-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "FR-973",
+   "2032-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-973",
+   "2031-12-31",
+   "2032-01-02"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "FR-973",
+   "2031-12-31",
+   1
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "FR-973",
+   "2031-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "FR-973",
+   "2032-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.coverage",
+  "args": [
+   "FR-974"
+  ],
+  "want": [
+   2026,
+   2027,
+   2028,
+   2029,
+   2030,
+   2031
+  ]
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-974",
+   "2026-01-01",
+   "2027-01-01"
+  ],
+  "want": 252
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-974",
+   "2027-01-01",
+   "2028-01-01"
+  ],
+  "want": 253
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-974",
+   "2028-01-01",
+   "2029-01-01"
+  ],
+  "want": 250
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-974",
+   "2029-01-01",
+   "2030-01-01"
+  ],
+  "want": 251
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-974",
+   "2030-01-01",
+   "2031-01-01"
+  ],
+  "want": 250
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-974",
+   "2031-01-01",
+   "2032-01-01"
+  ],
+  "want": 251
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "FR-974",
+   "2025-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "FR-974",
+   "2032-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-974",
+   "2031-12-31",
+   "2032-01-02"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "FR-974",
+   "2031-12-31",
+   1
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "FR-974",
+   "2031-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "FR-974",
+   "2032-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.coverage",
+  "args": [
+   "FR-976"
+  ],
+  "want": [
+   2026,
+   2027,
+   2028,
+   2029,
+   2030,
+   2031
+  ]
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-976",
+   "2026-01-01",
+   "2027-01-01"
+  ],
+  "want": 251
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-976",
+   "2027-01-01",
+   "2028-01-01"
+  ],
+  "want": 253
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-976",
+   "2028-01-01",
+   "2029-01-01"
+  ],
+  "want": 250
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-976",
+   "2029-01-01",
+   "2030-01-01"
+  ],
+  "want": 251
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-976",
+   "2030-01-01",
+   "2031-01-01"
+  ],
+  "want": 251
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-976",
+   "2031-01-01",
+   "2032-01-01"
+  ],
+  "want": 251
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "FR-976",
+   "2025-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "FR-976",
+   "2032-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-976",
+   "2031-12-31",
+   "2032-01-02"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "FR-976",
+   "2031-12-31",
+   1
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "FR-976",
+   "2031-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "FR-976",
+   "2032-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.coverage",
+  "args": [
+   "FR-BL"
+  ],
+  "want": [
+   2026,
+   2027,
+   2028,
+   2029,
+   2030,
+   2031
+  ]
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-BL",
+   "2026-01-01",
+   "2027-01-01"
+  ],
+  "want": 251
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-BL",
+   "2027-01-01",
+   "2028-01-01"
+  ],
+  "want": 254
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-BL",
+   "2028-01-01",
+   "2029-01-01"
+  ],
+  "want": 250
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-BL",
+   "2029-01-01",
+   "2030-01-01"
+  ],
+  "want": 251
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-BL",
+   "2030-01-01",
+   "2031-01-01"
+  ],
+  "want": 250
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-BL",
+   "2031-01-01",
+   "2032-01-01"
+  ],
+  "want": 250
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "FR-BL",
+   "2025-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "FR-BL",
+   "2032-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-BL",
+   "2031-12-31",
+   "2032-01-02"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "FR-BL",
+   "2031-12-31",
+   1
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "FR-BL",
+   "2031-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "FR-BL",
+   "2032-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.coverage",
+  "args": [
+   "FR-MF"
+  ],
+  "want": [
+   2026,
+   2027,
+   2028,
+   2029,
+   2030,
+   2031
+  ]
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-MF",
+   "2026-01-01",
+   "2027-01-01"
+  ],
+  "want": 251
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-MF",
+   "2027-01-01",
+   "2028-01-01"
+  ],
+  "want": 253
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-MF",
+   "2028-01-01",
+   "2029-01-01"
+  ],
+  "want": 251
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-MF",
+   "2029-01-01",
+   "2030-01-01"
+  ],
+  "want": 252
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-MF",
+   "2030-01-01",
+   "2031-01-01"
+  ],
+  "want": 250
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-MF",
+   "2031-01-01",
+   "2032-01-01"
+  ],
+  "want": 250
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "FR-MF",
+   "2025-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "FR-MF",
+   "2032-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "FR-MF",
+   "2031-12-31",
+   "2032-01-02"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "FR-MF",
+   "2031-12-31",
+   1
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "FR-MF",
+   "2031-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "FR-MF",
+   "2032-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.coverage",
+  "args": [
    "GB-ENG"
   ],
   "want": [
@@ -29534,6 +30898,1944 @@
   "args": [
    "GB-WLS",
    "2030-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.coverage",
+  "args": [
+   "NZ-AUK"
+  ],
+  "want": [
+   2026,
+   2027,
+   2028,
+   2029,
+   2030
+  ]
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-AUK",
+   "2026-01-01",
+   "2027-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-AUK",
+   "2027-01-01",
+   "2028-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-AUK",
+   "2028-01-01",
+   "2029-01-01"
+  ],
+  "want": 248
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-AUK",
+   "2029-01-01",
+   "2030-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-AUK",
+   "2030-01-01",
+   "2031-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "NZ-AUK",
+   "2025-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "NZ-AUK",
+   "2031-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-AUK",
+   "2030-12-31",
+   "2031-01-02"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "NZ-AUK",
+   "2030-12-31",
+   1
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "NZ-AUK",
+   "2030-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "NZ-AUK",
+   "2031-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.coverage",
+  "args": [
+   "NZ-BOP"
+  ],
+  "want": [
+   2026,
+   2027,
+   2028,
+   2029,
+   2030
+  ]
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-BOP",
+   "2026-01-01",
+   "2027-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-BOP",
+   "2027-01-01",
+   "2028-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-BOP",
+   "2028-01-01",
+   "2029-01-01"
+  ],
+  "want": 248
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-BOP",
+   "2029-01-01",
+   "2030-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-BOP",
+   "2030-01-01",
+   "2031-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "NZ-BOP",
+   "2025-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "NZ-BOP",
+   "2031-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-BOP",
+   "2030-12-31",
+   "2031-01-02"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "NZ-BOP",
+   "2030-12-31",
+   1
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "NZ-BOP",
+   "2030-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "NZ-BOP",
+   "2031-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.coverage",
+  "args": [
+   "NZ-CAN"
+  ],
+  "want": [
+   2026,
+   2027,
+   2028,
+   2029,
+   2030
+  ]
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-CAN",
+   "2026-01-01",
+   "2027-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-CAN",
+   "2027-01-01",
+   "2028-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-CAN",
+   "2028-01-01",
+   "2029-01-01"
+  ],
+  "want": 248
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-CAN",
+   "2029-01-01",
+   "2030-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-CAN",
+   "2030-01-01",
+   "2031-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "NZ-CAN",
+   "2025-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "NZ-CAN",
+   "2031-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-CAN",
+   "2030-12-31",
+   "2031-01-02"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "NZ-CAN",
+   "2030-12-31",
+   1
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "NZ-CAN",
+   "2030-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "NZ-CAN",
+   "2031-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.coverage",
+  "args": [
+   "NZ-CIT"
+  ],
+  "want": [
+   2026,
+   2027,
+   2028,
+   2029,
+   2030
+  ]
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-CIT",
+   "2026-01-01",
+   "2027-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-CIT",
+   "2027-01-01",
+   "2028-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-CIT",
+   "2028-01-01",
+   "2029-01-01"
+  ],
+  "want": 248
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-CIT",
+   "2029-01-01",
+   "2030-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-CIT",
+   "2030-01-01",
+   "2031-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "NZ-CIT",
+   "2025-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "NZ-CIT",
+   "2031-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-CIT",
+   "2030-12-31",
+   "2031-01-02"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "NZ-CIT",
+   "2030-12-31",
+   1
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "NZ-CIT",
+   "2030-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "NZ-CIT",
+   "2031-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.coverage",
+  "args": [
+   "NZ-GIS"
+  ],
+  "want": [
+   2026,
+   2027,
+   2028,
+   2029,
+   2030
+  ]
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-GIS",
+   "2026-01-01",
+   "2027-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-GIS",
+   "2027-01-01",
+   "2028-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-GIS",
+   "2028-01-01",
+   "2029-01-01"
+  ],
+  "want": 248
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-GIS",
+   "2029-01-01",
+   "2030-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-GIS",
+   "2030-01-01",
+   "2031-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "NZ-GIS",
+   "2025-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "NZ-GIS",
+   "2031-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-GIS",
+   "2030-12-31",
+   "2031-01-02"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "NZ-GIS",
+   "2030-12-31",
+   1
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "NZ-GIS",
+   "2030-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "NZ-GIS",
+   "2031-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.coverage",
+  "args": [
+   "NZ-HKB"
+  ],
+  "want": [
+   2026,
+   2027,
+   2028,
+   2029,
+   2030
+  ]
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-HKB",
+   "2026-01-01",
+   "2027-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-HKB",
+   "2027-01-01",
+   "2028-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-HKB",
+   "2028-01-01",
+   "2029-01-01"
+  ],
+  "want": 248
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-HKB",
+   "2029-01-01",
+   "2030-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-HKB",
+   "2030-01-01",
+   "2031-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "NZ-HKB",
+   "2025-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "NZ-HKB",
+   "2031-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-HKB",
+   "2030-12-31",
+   "2031-01-02"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "NZ-HKB",
+   "2030-12-31",
+   1
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "NZ-HKB",
+   "2030-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "NZ-HKB",
+   "2031-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.coverage",
+  "args": [
+   "NZ-MBH"
+  ],
+  "want": [
+   2026,
+   2027,
+   2028,
+   2029,
+   2030
+  ]
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-MBH",
+   "2026-01-01",
+   "2027-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-MBH",
+   "2027-01-01",
+   "2028-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-MBH",
+   "2028-01-01",
+   "2029-01-01"
+  ],
+  "want": 248
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-MBH",
+   "2029-01-01",
+   "2030-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-MBH",
+   "2030-01-01",
+   "2031-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "NZ-MBH",
+   "2025-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "NZ-MBH",
+   "2031-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-MBH",
+   "2030-12-31",
+   "2031-01-02"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "NZ-MBH",
+   "2030-12-31",
+   1
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "NZ-MBH",
+   "2030-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "NZ-MBH",
+   "2031-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.coverage",
+  "args": [
+   "NZ-MWT"
+  ],
+  "want": [
+   2026,
+   2027,
+   2028,
+   2029,
+   2030
+  ]
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-MWT",
+   "2026-01-01",
+   "2027-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-MWT",
+   "2027-01-01",
+   "2028-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-MWT",
+   "2028-01-01",
+   "2029-01-01"
+  ],
+  "want": 248
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-MWT",
+   "2029-01-01",
+   "2030-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-MWT",
+   "2030-01-01",
+   "2031-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "NZ-MWT",
+   "2025-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "NZ-MWT",
+   "2031-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-MWT",
+   "2030-12-31",
+   "2031-01-02"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "NZ-MWT",
+   "2030-12-31",
+   1
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "NZ-MWT",
+   "2030-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "NZ-MWT",
+   "2031-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.coverage",
+  "args": [
+   "NZ-NSN"
+  ],
+  "want": [
+   2026,
+   2027,
+   2028,
+   2029,
+   2030
+  ]
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-NSN",
+   "2026-01-01",
+   "2027-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-NSN",
+   "2027-01-01",
+   "2028-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-NSN",
+   "2028-01-01",
+   "2029-01-01"
+  ],
+  "want": 248
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-NSN",
+   "2029-01-01",
+   "2030-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-NSN",
+   "2030-01-01",
+   "2031-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "NZ-NSN",
+   "2025-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "NZ-NSN",
+   "2031-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-NSN",
+   "2030-12-31",
+   "2031-01-02"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "NZ-NSN",
+   "2030-12-31",
+   1
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "NZ-NSN",
+   "2030-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "NZ-NSN",
+   "2031-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.coverage",
+  "args": [
+   "NZ-NTL"
+  ],
+  "want": [
+   2026,
+   2027,
+   2028,
+   2029,
+   2030
+  ]
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-NTL",
+   "2026-01-01",
+   "2027-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-NTL",
+   "2027-01-01",
+   "2028-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-NTL",
+   "2028-01-01",
+   "2029-01-01"
+  ],
+  "want": 248
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-NTL",
+   "2029-01-01",
+   "2030-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-NTL",
+   "2030-01-01",
+   "2031-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "NZ-NTL",
+   "2025-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "NZ-NTL",
+   "2031-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-NTL",
+   "2030-12-31",
+   "2031-01-02"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "NZ-NTL",
+   "2030-12-31",
+   1
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "NZ-NTL",
+   "2030-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "NZ-NTL",
+   "2031-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.coverage",
+  "args": [
+   "NZ-OTA"
+  ],
+  "want": [
+   2026,
+   2027,
+   2028,
+   2029,
+   2030
+  ]
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-OTA",
+   "2026-01-01",
+   "2027-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-OTA",
+   "2027-01-01",
+   "2028-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-OTA",
+   "2028-01-01",
+   "2029-01-01"
+  ],
+  "want": 248
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-OTA",
+   "2029-01-01",
+   "2030-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-OTA",
+   "2030-01-01",
+   "2031-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "NZ-OTA",
+   "2025-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "NZ-OTA",
+   "2031-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-OTA",
+   "2030-12-31",
+   "2031-01-02"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "NZ-OTA",
+   "2030-12-31",
+   1
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "NZ-OTA",
+   "2030-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "NZ-OTA",
+   "2031-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.coverage",
+  "args": [
+   "NZ-STL"
+  ],
+  "want": [
+   2026,
+   2027,
+   2028,
+   2029,
+   2030
+  ]
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-STL",
+   "2026-01-01",
+   "2027-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-STL",
+   "2027-01-01",
+   "2028-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-STL",
+   "2028-01-01",
+   "2029-01-01"
+  ],
+  "want": 248
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-STL",
+   "2029-01-01",
+   "2030-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-STL",
+   "2030-01-01",
+   "2031-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "NZ-STL",
+   "2025-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "NZ-STL",
+   "2031-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-STL",
+   "2030-12-31",
+   "2031-01-02"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "NZ-STL",
+   "2030-12-31",
+   1
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "NZ-STL",
+   "2030-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "NZ-STL",
+   "2031-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.coverage",
+  "args": [
+   "NZ-TAS"
+  ],
+  "want": [
+   2026,
+   2027,
+   2028,
+   2029,
+   2030
+  ]
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-TAS",
+   "2026-01-01",
+   "2027-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-TAS",
+   "2027-01-01",
+   "2028-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-TAS",
+   "2028-01-01",
+   "2029-01-01"
+  ],
+  "want": 248
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-TAS",
+   "2029-01-01",
+   "2030-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-TAS",
+   "2030-01-01",
+   "2031-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "NZ-TAS",
+   "2025-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "NZ-TAS",
+   "2031-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-TAS",
+   "2030-12-31",
+   "2031-01-02"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "NZ-TAS",
+   "2030-12-31",
+   1
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "NZ-TAS",
+   "2030-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "NZ-TAS",
+   "2031-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.coverage",
+  "args": [
+   "NZ-TKI"
+  ],
+  "want": [
+   2026,
+   2027,
+   2028,
+   2029,
+   2030
+  ]
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-TKI",
+   "2026-01-01",
+   "2027-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-TKI",
+   "2027-01-01",
+   "2028-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-TKI",
+   "2028-01-01",
+   "2029-01-01"
+  ],
+  "want": 248
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-TKI",
+   "2029-01-01",
+   "2030-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-TKI",
+   "2030-01-01",
+   "2031-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "NZ-TKI",
+   "2025-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "NZ-TKI",
+   "2031-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-TKI",
+   "2030-12-31",
+   "2031-01-02"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "NZ-TKI",
+   "2030-12-31",
+   1
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "NZ-TKI",
+   "2030-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "NZ-TKI",
+   "2031-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.coverage",
+  "args": [
+   "NZ-WGN"
+  ],
+  "want": [
+   2026,
+   2027,
+   2028,
+   2029,
+   2030
+  ]
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-WGN",
+   "2026-01-01",
+   "2027-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-WGN",
+   "2027-01-01",
+   "2028-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-WGN",
+   "2028-01-01",
+   "2029-01-01"
+  ],
+  "want": 248
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-WGN",
+   "2029-01-01",
+   "2030-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-WGN",
+   "2030-01-01",
+   "2031-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "NZ-WGN",
+   "2025-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "NZ-WGN",
+   "2031-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-WGN",
+   "2030-12-31",
+   "2031-01-02"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "NZ-WGN",
+   "2030-12-31",
+   1
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "NZ-WGN",
+   "2030-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "NZ-WGN",
+   "2031-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.coverage",
+  "args": [
+   "NZ-WKO"
+  ],
+  "want": [
+   2026,
+   2027,
+   2028,
+   2029,
+   2030
+  ]
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-WKO",
+   "2026-01-01",
+   "2027-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-WKO",
+   "2027-01-01",
+   "2028-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-WKO",
+   "2028-01-01",
+   "2029-01-01"
+  ],
+  "want": 248
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-WKO",
+   "2029-01-01",
+   "2030-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-WKO",
+   "2030-01-01",
+   "2031-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "NZ-WKO",
+   "2025-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "NZ-WKO",
+   "2031-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-WKO",
+   "2030-12-31",
+   "2031-01-02"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "NZ-WKO",
+   "2030-12-31",
+   1
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "NZ-WKO",
+   "2030-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "NZ-WKO",
+   "2031-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.coverage",
+  "args": [
+   "NZ-WTC"
+  ],
+  "want": [
+   2026,
+   2027,
+   2028,
+   2029,
+   2030
+  ]
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-WTC",
+   "2026-01-01",
+   "2027-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-WTC",
+   "2027-01-01",
+   "2028-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-WTC",
+   "2028-01-01",
+   "2029-01-01"
+  ],
+  "want": 248
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-WTC",
+   "2029-01-01",
+   "2030-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-WTC",
+   "2030-01-01",
+   "2031-01-01"
+  ],
+  "want": 249
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "NZ-WTC",
+   "2025-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "NZ-WTC",
+   "2031-01-01"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.business_days_between",
+  "args": [
+   "NZ-WTC",
+   "2030-12-31",
+   "2031-01-02"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.add_business_days",
+  "args": [
+   "NZ-WTC",
+   "2030-12-31",
+   1
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "NZ-WTC",
+   "2030-12-31"
+  ],
+  "want": null,
+  "error": "no_coverage"
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "NZ-WTC",
+   "2031-01-01"
   ],
   "want": null,
   "error": "no_coverage"
@@ -30706,6 +34008,30 @@
    "US",
    "2026-07-03"
   ],
+  "want": "2026-07-04"
+ },
+ {
+  "function": "holidays.is_holiday",
+  "args": [
+   "US",
+   "2026-07-04"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "US",
+   "2026-07-04"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "US",
+   "2026-07-04"
+  ],
   "want": "2026-09-07"
  },
  {
@@ -31540,6 +34866,30 @@
    "GB-SCT",
    "2021-01-01"
   ],
+  "want": "2021-01-02"
+ },
+ {
+  "function": "holidays.is_holiday",
+  "args": [
+   "GB-SCT",
+   "2021-01-02"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "GB-SCT",
+   "2021-01-02"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "GB-SCT",
+   "2021-01-02"
+  ],
   "want": "2021-01-04"
  },
  {
@@ -31684,6 +35034,54 @@
    "GB-SCT",
    "2021-11-30"
   ],
+  "want": "2021-12-25"
+ },
+ {
+  "function": "holidays.is_holiday",
+  "args": [
+   "GB-SCT",
+   "2021-12-25"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "GB-SCT",
+   "2021-12-25"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "GB-SCT",
+   "2021-12-25"
+  ],
+  "want": "2021-12-26"
+ },
+ {
+  "function": "holidays.is_holiday",
+  "args": [
+   "GB-SCT",
+   "2021-12-26"
+  ],
+  "want": true
+ },
+ {
+  "function": "holidays.is_business_day",
+  "args": [
+   "GB-SCT",
+   "2021-12-26"
+  ],
+  "want": false
+ },
+ {
+  "function": "holidays.next_holiday",
+  "args": [
+   "GB-SCT",
+   "2021-12-26"
+  ],
   "want": "2021-12-27"
  },
  {
@@ -31732,7 +35130,7 @@
    "GB-SCT",
    "2021-12-28"
   ],
-  "want": "2022-01-03"
+  "want": "2022-01-01"
  },
  {
   "function": "holidays.add_business_days",

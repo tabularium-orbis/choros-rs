@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "data_version": "v1.20270101.0",
+ "data_version": "v1.20270101.1",
  "upstream": {
   "source_releases": {
    "cldr-json": "49.0.0"
@@ -40,8 +40,8 @@
    "size": 275215
   },
   "conformance.json": {
-   "sha256": "97aa515f89aadeee28aee7cd5d871fc1be82b6620889030c32257ac843617891",
-   "size": 661460
+   "sha256": "555e0dc3ef0e386356dd920b21405503fdb3bee360e7f9b2c818c3777c2a5d86",
+   "size": 709954
   },
   "countries.json": {
    "sha256": "2059a235daca21c780d0aa73a9258f353cc2eb62ce4aaf014ed7c47da75648d1",
@@ -52,8 +52,8 @@
    "size": 24864
   },
   "docs/data-licenses.md": {
-   "sha256": "9c4af9fd077cd738d7478e1800722852b484403637e3a8afddfa0f33c90aac1d",
-   "size": 11746
+   "sha256": "3f16a718c511c3ae24902b5cf0af762592d43400f4d0549e008943ac1f9a0e3c",
+   "size": 11770
   },
   "geo.json": {
    "sha256": "1906be00b78746c10ecc5164750cce28db1d29271ba5df3326c57c83b8e274b6",
@@ -68,8 +68,8 @@
    "size": 5616
   },
   "holidays.json": {
-   "sha256": "669c66503c27426c81df4a36cceab991308a5ad3b192bfbb734c156eb5d34a3e",
-   "size": 2612451
+   "sha256": "7ca21c4b424be76d968abac456d86a5d3871bdd27283270855a70ebc26391ef7",
+   "size": 3224282
   },
   "locales.json": {
    "sha256": "89acae7c3001f4fc15d428d406b7b8cac25cc0c576a4557130f63db2fe265f72",
